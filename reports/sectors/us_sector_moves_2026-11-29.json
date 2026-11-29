@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 160.15,
+      "previous_close": 155.7899932861328,
+      "change_pct": 2.7986436239581636,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 119.97,
+      "previous_close": 117.48999786376953,
+      "change_pct": 2.1108197985551413,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 107.48,
+      "previous_close": 105.37999725341797,
+      "change_pct": 1.9927906636132642,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 52.15,
+      "previous_close": 51.209999084472656,
+      "change_pct": 1.835580809085302,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 165.56,
+      "previous_close": 162.9499969482422,
+      "change_pct": 1.601720221318459,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 61.67,
+      "previous_close": 60.900001525878906,
+      "change_pct": 1.2643652788643989,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 57.16,
+      "previous_close": 56.5099983215332,
+      "change_pct": 1.1502419001472752,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 44.14,
+      "previous_close": 43.86000061035156,
+      "change_pct": 0.6383934923666068,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 92.68,
+      "previous_close": 92.30000305175781,
+      "change_pct": 0.41169765512261147,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 184.2,
+      "previous_close": 183.67999267578125,
+      "change_pct": 0.283105044073384,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 43.73,
+      "previous_close": 43.61000061035156,
+      "change_pct": 0.2751648428547693,
+      "as_of": "2026-11-27"
+    }
+  ],
+  "news": [
+    {
+      "title": "Mike Love, Beach Boys' founder and vocalist on classic hits of endless summer, dies at 85",
+      "summary": "He co-wrote the lyrics for \"Fun, Fun, Fun,\" \"I Get Around,\" \"Good Vibrations\" and many other classic songs that remain embedded in American popular culture.",
+      "link": "https://www.cnbc.com/2026/11/29/mike-love-beach-boys-founder-and-vocalist-dies-at-85.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-29T07:41:20+00:00"
+    },
+    {
+      "title": "K-beauty’s global boom draws investors — but can the growth last?",
+      "summary": "From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on.",
+      "link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-29T06:00:02+00:00"
+    },
+    {
+      "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+      "summary": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
+      "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-29T06:00:02+00:00"
+    },
+    {
+      "title": "She Plans to Retire in Early 2028 With a $1.2 Million 401(k), 80% in Stocks. If Wall Street’s Record-Profit Bet Snaps Back and Stocks Fall 10%, She Loses $96,000 Just as Withdrawals Begin",
+      "summary": "Consider a hypothetical saver who plans to retire in early 2028 with $1.2 million in a Traditional 401(k), 80% of it in stocks. Her reasoning is simple. Strategists expect corporate profits to rise another 25% by the end of 2027, according to Shawn Tully at Fortune. Our future retiree wants to hold on for that growth […]",
+      "link": "https://247wallst.com/personal-finance/2026/11/28/she-plans-to-retire-in-early-2028-with-a-1-2-million-401k-80-in-stocks-if-wall-streets-record-profit-bet-snaps-back-and-stocks-fall-10-she-loses-96000-just-as-withdrawals-begin/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-11-29T02:18:59+00:00"
+    },
+    {
+      "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+      "summary": "Elon Musk became enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to the Iran war, the report said.",
+      "link": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-28T23:25:57+00:00"
+    },
+    {
+      "title": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
+      "summary": "\"He can't be a friend,\" Zelenskyy told the British broadcaster in Kyiv, likening Trump's statement to someone calling Adolf Hitler a friend during World War II.",
+      "link": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-28T22:40:57+00:00"
+    },
+    {
+      "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+      "summary": "“Our financial and healthcare situation has become increasingly concerning.”",
+      "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-11-28T22:30:00+00:00"
+    },
+    {
+      "title": "United Fidelity Bank seized in biggest U.S. bank failure since 2024",
+      "summary": "The Federal Deposit Insurance Corp. said First Citizens Bank would take over all deposits and assets of Evansville, Indiana-based United Fidelity.",
+      "link": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-28T22:28:03+00:00"
+    },
+    {
+      "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+      "summary": "“We have a house worth $450,000. Our combined annual income is $125,000.”",
+      "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-11-28T22:15:00+00:00"
+    },
+    {
+      "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
+      "summary": "The quake was centered 3 miles (5 kilometers) southwest of Manhattan Beach, a tony coastal city southwest of downtown Los Angeles.",
+      "link": "https://www.cnbc.com/2026/11/28/california-magnitude-5-earthquake.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-28T22:06:55+00:00"
+    },
+    {
+      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+      "summary": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
+      "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-28T21:25:53+00:00"
+    },
+    {
+      "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
+      "summary": "“We have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.”",
+      "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-11-28T18:15:00+00:00"
+    },
+    {
+      "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+      "summary": "“Retirement is a financial status, not an age.”",
+      "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-11-28T18:03:00+00:00"
+    },
+    {
+      "title": "Warren Buffett Told His Trustee to Put 90% of His Wife’s Inheritance in One S&P 500 Fund and Named Vanguard. On $500,000, VOO Costs $150 a Year and SPY Costs $472.50",
+      "summary": "Buffett's will tells a trustee exactly where 90% of his widow's inheritance should go, and he names the fund company but not the ticker. Two S&P 500 ETFs fit his instructions, yet one quietly costs more every year.",
+      "link": "https://247wallst.com/investing/etf/2026/11/28/warren-buffett-told-his-trustee-to-put-90-of-his-wifes-inheritance-in-one-sp-500-fund-and-named-vanguard-on-500000-voo-costs-150-a-year-and-spy-costs-472-50/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-11-28T17:23:21+00:00"
+    },
+    {
+      "title": "Nasdaq 100 Shakeup Coming: Anthropic, GM In; CoreWeave Out. What About Strategy?",
+      "summary": "More bad news for the embattled neoclouds.",
+      "link": "https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nasdaq-100-shakeup-coming%3A.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-11-28T16:31:53+00:00"
+    },
+    {
+      "title": "Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+      "summary": "The Supreme Court will hear arguments Wednesday over whether state and local assault weapons bans violate the Second Amendment's right \"to keep and bear arms.\"",
+      "link": "https://www.cnbc.com/2026/11/28/supreme-court-to-decide-if-assault-weapons-bans-violate-2nd-amendment.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-28T16:25:40+00:00"
+    },
+    {
+      "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
+      "summary": "Why did a futurist with Huang’s prescient vision build a company where all roads lead to him?",
+      "link": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-11-28T16:00:00+00:00"
+    },
+    {
+      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+      "summary": "“My wife stopped working outside the home in 1970.”",
+      "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-11-28T15:30:00+00:00"
+    },
+    {
+      "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+      "summary": "“Given my age, I never make a major new purchase without thinking about the future.”",
+      "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-11-28T15:00:00+00:00"
+    },
+    {
+      "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
+      "summary": "After the Education Department cut his PSLF count, Nicholas Yund fought to restore it, documenting his payments and seeking help from lawmakers.",
+      "link": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-28T14:34:57+00:00"
+    }
+  ]
+}
