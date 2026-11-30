@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 160.15,
+      "previous_close": 155.7899932861328,
+      "change_pct": 2.7986436239581636,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 119.97,
+      "previous_close": 117.48999786376953,
+      "change_pct": 2.1108197985551413,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 107.48,
+      "previous_close": 105.37999725341797,
+      "change_pct": 1.9927906636132642,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 52.15,
+      "previous_close": 51.209999084472656,
+      "change_pct": 1.835580809085302,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 165.56,
+      "previous_close": 162.9499969482422,
+      "change_pct": 1.601720221318459,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 61.67,
+      "previous_close": 60.900001525878906,
+      "change_pct": 1.2643652788643989,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 57.16,
+      "previous_close": 56.5099983215332,
+      "change_pct": 1.1502419001472752,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 44.14,
+      "previous_close": 43.86000061035156,
+      "change_pct": 0.6383934923666068,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 92.68,
+      "previous_close": 92.30000305175781,
+      "change_pct": 0.41169765512261147,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 184.2,
+      "previous_close": 183.67999267578125,
+      "change_pct": 0.283105044073384,
+      "as_of": "2026-11-27"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 43.73,
+      "previous_close": 43.61000061035156,
+      "change_pct": 0.2751648428547693,
+      "as_of": "2026-11-27"
+    }
+  ],
+  "news": [
+    {
+      "title": "Nasdaq futures rise as Wall Street tries to build on last week’s bounce: Live updates",
+      "summary": "The Nasdaq Composite surged 6.7% last week.",
+      "link": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-30T09:09:21+00:00"
+    },
+    {
+      "title": "Consumer ETFs Wrapped Up A Green Week As ANF, KSS, DKS Lead Gains: URBN, BJ, MTN Lag",
+      "summary": "Strong earnings and improved outlooks boosted some retail stocks, while slowing comparable sales and internal board disputes hurt others.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/consumer-et-fs-wrapped-up-a-green-week-as-anf-kss-dks-lead-gains-urbn-bj-mtn-lag/cNR4etSR9FB?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-11-30T08:44:41+00:00"
+    },
+    {
+      "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+      "summary": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
+      "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-30T07:27:33+00:00"
+    },
+    {
+      "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+      "summary": "Sakana AI CEO David Ha said foundation models depreciate rapidly and that AI advances could sharply reduce the cost of training large models.",
+      "link": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-30T07:20:26+00:00"
+    },
+    {
+      "title": "Chinese banks to cut rate on interbank demand deposits: Reuters",
+      "summary": "Some Chinese banks will lower the rate paid on demand deposits from other financial institutions, in a move to ease lenders' cost pressure and free up capital.",
+      "link": "https://www.cnbc.com/2026/11/30/china-banks-rates-cut-demand-federal-reserve.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-30T07:11:55+00:00"
+    },
+    {
+      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+      "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+      "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-30T06:43:14+00:00"
+    },
+    {
+      "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+      "summary": "North Korean leader Kim Jong Un will pay a state visit to China at the invitation of Chinese President Xi Jinping, according to state media reports.",
+      "link": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-30T05:28:42+00:00"
+    },
+    {
+      "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
+      "summary": "In July last year, Trump had called the Indian economy 'dead' in a post on Truth Social and lifted tariffs on Indian goods to 50%.",
+      "link": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-30T05:11:28+00:00"
+    },
+    {
+      "title": "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
+      "summary": "Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027.",
+      "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-11-30T05:01:00+00:00"
+    },
+    {
+      "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+      "summary": "Spain’s election toppled Sánchez, a leading leftist and vocal Trump critic, drawing cheers from right-wing leaders including Trump.",
+      "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-30T04:12:00+00:00"
+    },
+    {
+      "title": "‘Another Moment of Truth’: Dan Ives Says Nvidia CEO Jensen Huang’s Washington Trip Could Clear the ‘Black Cloud’ Over Tech Stocks",
+      "summary": "Tech analyst Dan Ives expects Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang‘s trip to Washington this week to help clear the cloud over tech stocks and answer questions about the company’s China ties. ‘Moment of Truth’ for Tech In a post on X, the Yorkville Ives analyst said that the week is “another moment of truth for tech stocks to prove out the next stage of the growth thesis into 2027 one by one,” starting with Huang “swapping out the black leather jacket for a suit and tie as he heads to DC.",
+      "link": "https://finance.yahoo.com/technology/articles/another-moment-truth-dan-ives-040953085.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-11-30T04:09:53+00:00"
+    },
+    {
+      "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+      "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing.",
+      "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-11-30T03:30:00+00:00"
+    },
+    {
+      "title": "China's factory activity contracts for a second month in November as economy falters",
+      "summary": "China's factory activity contracted for a second straight month in November, as weak domestic demand and elevated production costs weighed on manufacturers.",
+      "link": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-30T02:47:28+00:00"
+    },
+    {
+      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+      "summary": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
+      "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-30T02:34:00+00:00"
+    },
+    {
+      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+      "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+      "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-29T23:43:42+00:00"
+    },
+    {
+      "title": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
+      "summary": "The Israeli cabinet approved the entry into Gaza of an initial pilot of the International Stabilization Force to disarm the Palestinian militant group Hamas.",
+      "link": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-29T23:17:06+00:00"
+    },
+    {
+      "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+      "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+      "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-29T23:03:44+00:00"
+    },
+    {
+      "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+      "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+      "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-29T22:26:45+00:00"
+    },
+    {
+      "title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+      "summary": "A couple of things happened that should make you think twice about the doom and gloom that brought us to this place.",
+      "link": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-29T21:37:56+00:00"
+    },
+    {
+      "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
+      "summary": "The Nvidia CEO is heading to Washington.",
+      "link": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-11-29T20:22:01+00:00"
+    }
+  ]
+}
