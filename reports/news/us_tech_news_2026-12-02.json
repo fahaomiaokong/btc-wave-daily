@@ -1,0 +1,93 @@
+[
+  {
+    "title": "The New Tariffs Spare Taiwan’s Chips. What It Means for Taiwan Semiconductor and Apple Stock",
+    "summary": "Washington's new tariff list skips Taiwan's chips, yet one stock slid nearly 18% in a month while its biggest customer flirts with a record high. A single unannounced rate could decide which of the two pulls ahead.",
+    "link": "https://247wallst.com/investing/2026/12/01/the-new-tariffs-spare-taiwans-chips-what-it-means-for-taiwan-semiconductor-and-apple-stock/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-01T16:33:08+00:00",
+    "tickers": [
+      "AAPL",
+      "TSM"
+    ],
+    "score": 12
+  },
+  {
+    "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+    "summary": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
+    "link": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+    "source": "TechCrunch",
+    "published": "2026-12-01T16:15:38+00:00",
+    "tickers": [
+      "AAPL",
+      "GOOGL"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+    "summary": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services.",
+    "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+    "source": "Tech",
+    "published": "2026-11-30T23:39:36+00:00",
+    "tickers": [
+      "MSFT",
+      "AMZN"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Nebius Group (NBIS) Opens AI Cloud Sales to Partners Worldwide",
+    "summary": "Nebius Group (NasdaqGS:NBIS) is rolling out a global partner ecosystem to broaden enterprise access to its AI Cloud services. The new program allows corporate clients to buy Nebius AI Cloud capacity through their preferred third party technology and channel providers. Partners are being offered technical support and market development resources that align Nebius infrastructure closely with NVIDIA based AI offerings. Nebius expanding enterprise access to its AI Cloud through a global partner...",
+    "link": "https://finance.yahoo.com/technology/ai/articles/nebius-group-nbis-opens-ai-161426814.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-01T16:14:26+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 7
+  },
+  {
+    "title": "Nebius Soars 12% After Making Nasdaq-100 Cut, Expanding Enterprise Reach: Nvidia Hails “A Strong Model”",
+    "summary": "Key TakeawaysNebius jumped 12% after keeping its Nasdaq-100 spot, while CoreWeave looks set to drop out. CDW, World Wide Technology and TD SYNNEX will now sell Nebius’s AI cloud, which an Nvidia executive called “a strong model.",
+    "link": "https://www.tikr.com/blog/nebius-soars-12-after-making-nasdaq-100-cut-expanding-enterprise-reach-nvidia-hails-a-strong-model?ref=yahoofinance&tlnk=yf-261201-r5536wvx&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-01T16:12:41+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 7
+  },
+  {
+    "title": "Huang defends China chip strategy, denies national security violations",
+    "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+    "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+    "source": "TechCrunch",
+    "published": "2026-12-01T15:10:22+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 7
+  },
+  {
+    "title": "Investors await Huang's hearing with stock futures cautiously higher",
+    "summary": "Anthropic shares dip in premarket trading after topping $100 a share.",
+    "link": "https://www.cnbc.com/2026/12/01/investors-await-huangs-hearing-with-stock-futures-cautiously-higher.html",
+    "source": "Tech",
+    "published": "2026-12-01T12:22:21+00:00",
+    "tickers": [
+      "AMZN"
+    ],
+    "score": 7
+  },
+  {
+    "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+    "summary": "Nvidia is expanding security safeguards for AI chips as scrutiny grows over Chinese access.",
+    "link": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+    "source": "Tech",
+    "published": "2026-11-30T16:01:13+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 7
+  }
+]
