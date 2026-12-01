@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 63.45,
+      "previous_close": 62.220001220703125,
+      "change_pct": 1.976854315598442,
+      "as_of": "2026-12-01"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 164.7,
+      "previous_close": 161.85000610351562,
+      "change_pct": 1.7608858751982925,
+      "as_of": "2026-12-01"
+    },
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 110.85,
+      "previous_close": 109.26000213623047,
+      "change_pct": 1.455242387591249,
+      "as_of": "2026-12-01"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 169.36,
+      "previous_close": 166.9499969482422,
+      "change_pct": 1.4435478261823453,
+      "as_of": "2026-12-01"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 57.105,
+      "previous_close": 56.869998931884766,
+      "change_pct": 0.41322502642684444,
+      "as_of": "2026-12-01"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 120.615,
+      "previous_close": 120.29000091552734,
+      "change_pct": 0.27017963421653857,
+      "as_of": "2026-12-01"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 43.675,
+      "previous_close": 43.560001373291016,
+      "change_pct": 0.2640005121292255,
+      "as_of": "2026-12-01"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 51.85,
+      "previous_close": 51.84000015258789,
+      "change_pct": 0.019289829056079455,
+      "as_of": "2026-12-01"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 182.86,
+      "previous_close": 183.3000030517578,
+      "change_pct": -0.24004530520033152,
+      "as_of": "2026-12-01"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 90.695,
+      "previous_close": 91.20999908447266,
+      "change_pct": -0.564630073064365,
+      "as_of": "2026-12-01"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 43.37,
+      "previous_close": 43.689998626708984,
+      "change_pct": -0.7324299308019699,
+      "as_of": "2026-12-01"
+    }
+  ],
+  "news": [
+    {
+      "title": "Cramer says stick with this industrial AI stock. Plus, his thoughts on Jensen Huang's testimony",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/01/cramer-on-this-industrial-ai-stock-plus-his-thoughts-on-jensen-huang.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-01T16:45:23+00:00"
+    },
+    {
+      "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
+      "summary": "These 15 stocks trade at less than half the S&P 500’s forward price-to-sales valuation, and analysts are unanimously bullish.",
+      "link": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-01T16:39:00+00:00"
+    },
+    {
+      "title": "Jensen Huang repeated his apologies before Congress—here’s what a truly accountable leader would do, says expert",
+      "summary": "Jensen Huang’s all-hands ‘apology’ sounded more like a victory speech, says Minda Zetlin. Here are three steps she says a truly accountable leader would take.",
+      "link": "https://www.cnbc.com/make-it/2026/12/01/jensen-huang-apology-accountability.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-01T16:36:16+00:00"
+    },
+    {
+      "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+      "summary": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.",
+      "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-01T16:36:08+00:00"
+    },
+    {
+      "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
+      "summary": "It comes two weeks after Trump withdrew the nomination of Heidi Overton for FDA commissioner due to insufficient support among Senate Republicans.",
+      "link": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-01T16:30:18+00:00"
+    },
+    {
+      "title": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
+      "summary": "IRMAA sneaks up on a lot of people when notices come around the holidays.",
+      "link": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-01T16:13:00+00:00"
+    },
+    {
+      "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
+      "summary": "Markets are looking ahead to data on job openings and manufacturing orders.",
+      "link": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-01T16:11:14+00:00"
+    },
+    {
+      "title": "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
+      "summary": "Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027.",
+      "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-01T16:08:00+00:00"
+    },
+    {
+      "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+      "summary": "Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year.",
+      "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-01T16:04:12+00:00"
+    },
+    {
+      "title": "More dads are using paternity leave to save their families thousands of dollars — but they still have to win the ‘boss lottery’",
+      "summary": "Fathers are staggering their time off to save money on childcare and maximize bonding time with their children.",
+      "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-01T16:03:00+00:00"
+    },
+    {
+      "title": "Job openings rose in October to highest level in more than two years",
+      "summary": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
+      "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-01T16:01:39+00:00"
+    },
+    {
+      "title": "TD Cowen says Cava is a top idea for the new year. Here's why",
+      "summary": "Cava is likely to see its shares surge as its executives put more focus on improving operations and guest experiences, per TD Cowen.",
+      "link": "https://www.cnbc.com/2026/12/01/cava-stock-td-cowen-best-idea-2027.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-01T16:00:01+00:00"
+    },
+    {
+      "title": "This Vanguard ETF Might Be Even Better For Investors Using Warren Buffett’s 90/10 Portfolio Than An S&P 500 Index Fund",
+      "summary": "Buffett told his trustee to buy a Vanguard S&P 500 fund, yet a sibling fund holds nearly every same stock plus thousands more for the identical 0.03% fee. Does owning the whole market actually beat the Oracle's pick, or just look smarter?",
+      "link": "https://247wallst.com/investing/etf/2026/12/01/this-vanguard-etf-might-be-even-better-for-investors-using-warren-buffetts-90-10-portfolio-than-an-sp-500-index-fund/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-01T15:49:41+00:00"
+    },
+    {
+      "title": "Job openings hit 2½-year high. Is hiring also on the upswing?",
+      "summary": "The U.S. labor market is by no means great, but companies are posting more job openings, and they are adding new employees at the fastest pace in a few years.",
+      "link": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-01T15:45:00+00:00"
+    },
+    {
+      "title": "Stocks making the biggest moves early Tuesday: Infleqtion, Hut 8, Robinhood, Nvidia & more",
+      "summary": "Follow along as CNBC highlights the big stock market moves of the day.",
+      "link": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-01T15:42:10+00:00"
+    },
+    {
+      "title": "Nvidia is coming up on a key financial filing deadline that investors are watching closely",
+      "summary": "If Nvidia doesn’t submit its 10-Q filing by Dec. 4, it could further fuel uncertainty, experts say",
+      "link": "https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-01T15:42:00+00:00"
+    },
+    {
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "summary": "The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas.",
+      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-01T15:37:08+00:00"
+    },
+    {
+      "title": "Top Economist Warns a ‘Meaningful Correction’ Looms for AI Stocks, Says They Could Be Spending Far More Than They Can Earn by 2030",
+      "summary": "Mark Zandi, Chief Economist at Moody’s Analytics, says the AI industry faces a widening gap between revenue and the cost of its massive infrastructure buildout, which could lead to a stock market correction. Zandi published his assessment on X on...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-economist-warns-meaningful-correction-153005562.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-01T15:30:05+00:00"
+    },
+    {
+      "title": "Meta is skirting the tech slide. Here’s why Muse could be key",
+      "summary": "The combination of Muse and Meta's digital advertising base could be a major win.",
+      "link": "https://www.cnbc.com/2026/12/01/meta-muse-ai-agent-advertising.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-01T15:29:57+00:00"
+    },
+    {
+      "title": "Cerebras’s stock soars toward best day ever following Nvidia partnership",
+      "summary": "Shares of the chip maker remain well below their IPO price.",
+      "link": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-01T15:24:00+00:00"
+    }
+  ]
+}
