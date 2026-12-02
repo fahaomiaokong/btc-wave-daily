@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 183.84,
+      "previous_close": 180.7899932861328,
+      "change_pct": 1.6870439886791821,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 44.5,
+      "previous_close": 43.88999938964844,
+      "change_pct": 1.3898396419103953,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 91.67,
+      "previous_close": 90.5199966430664,
+      "change_pct": 1.2704412279954225,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 63.64,
+      "previous_close": 63.09000015258789,
+      "change_pct": 0.8717702426405127,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 57.21,
+      "previous_close": 56.84000015258789,
+      "change_pct": 0.6509497649874074,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 43.79,
+      "previous_close": 43.560001373291016,
+      "change_pct": 0.5280041769007093,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 170.88,
+      "previous_close": 170.02000427246094,
+      "change_pct": 0.5058203187437327,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 121.36,
+      "previous_close": 121.41000366210938,
+      "change_pct": -0.041185784203201514,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 51.56,
+      "previous_close": 51.70000076293945,
+      "change_pct": -0.2707945084592933,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 110.57,
+      "previous_close": 110.88999938964844,
+      "change_pct": -0.2885737139595612,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 164.07,
+      "previous_close": 165.5399932861328,
+      "change_pct": -0.887998879879115,
+      "as_of": "2026-12-02"
+    }
+  ],
+  "news": [
+    {
+      "title": "2026 CNBC CFO Summit takeaways: The outlook for AI, the economy and U.S. policy",
+      "summary": "Follow the CNBC CFO Council Summit as business leaders and lawmakers discuss AI, jobs, regulation, the national debt and the 2027 economic outlook.",
+      "link": "https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-02T22:11:43+00:00"
+    },
+    {
+      "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+      "summary": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
+      "link": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-02T22:11:06+00:00"
+    },
+    {
+      "title": "Stocks making the biggest moves Wednesday: Salesforce, Five Below, American Eagle, Netskope & more",
+      "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
+      "link": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-02T22:06:19+00:00"
+    },
+    {
+      "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
+      "summary": "Snowflake accelerated product-revenue growth for a fourth straight quarter, though less profitable AI workloads weighed on earnings.",
+      "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-02T21:53:00+00:00"
+    },
+    {
+      "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
+      "summary": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
+      "link": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-02T21:49:00+00:00"
+    },
+    {
+      "title": "Sandisk’s stock may be ‘underestimated’ even after this year’s big rally",
+      "summary": "A Rosenblatt analyst says investors underappreciate the durability of Sandisk’s demand and earnings.",
+      "link": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-02T21:40:00+00:00"
+    },
+    {
+      "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
+      "summary": "Snowflake is expanding in artificial intelligence, and it's bringing its software to the Oracle cloud next.",
+      "link": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-02T21:37:38+00:00"
+    },
+    {
+      "title": "I found three magic beans to grow my finances. Warren Buffett would approve.",
+      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-02T21:30:00+00:00"
+    },
+    {
+      "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+      "summary": "NSA urges faster post-quantum cryptography upgrades as frontier AI research raises new questions about long-term encryption security",
+      "link": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-02T21:28:43+00:00"
+    },
+    {
+      "title": "The 'VIX' just did something it hasn't done in 40 years",
+      "summary": "The VIX just has an historic decline. Here's what the market has done under previous collapses",
+      "link": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-02T21:20:04+00:00"
+    },
+    {
+      "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+      "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
+      "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-02T21:12:07+00:00"
+    },
+    {
+      "title": "Dow posts longest win streak since May 2025; Nasdaq slips as tech sector falters: Live updates",
+      "summary": "Selling pressure resumed in key stocks related to the artificial intelligence trade after they kicked off December's trading on a winning note.",
+      "link": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-02T21:10:46+00:00"
+    },
+    {
+      "title": "Sector Update: Financial Stocks Advance Late Afternoon",
+      "summary": "Financial stocks were higher in late Wednesday afternoon trading, with the NYSE Financial Index risi",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-afternoon-210801847.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-02T21:08:01+00:00"
+    },
+    {
+      "title": "Sector Update: Energy Stocks Rise Wednesday",
+      "summary": "Energy stocks advanced Wednesday with the NYSE Energy Sector Index rising 1% and the State Street En",
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-wednesday-210618016.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-02T21:06:18+00:00"
+    },
+    {
+      "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
+      "summary": "Twitch CEO Dan Clancy said he plans to step down from the role but will remain until his successor joins.",
+      "link": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-02T21:05:01+00:00"
+    },
+    {
+      "title": "Inflation Is Heating Up Again. Five Investing Pros Share Where to Put Your Money Now.",
+      "summary": "Investment advisors name their favorite inflation-fighting investments suited to the current environment.",
+      "link": "https://finance.yahoo.com/m/d84fc0eb-021a-3445-b68e-1fe7529d12df/inflation-is-heating-up.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-02T21:05:00+00:00"
+    },
+    {
+      "title": "Why Boeing is rising again — and what could drive its next leg higher",
+      "summary": "After a bruising stretch for the stock, it has started to dawn on investors \"that the orders are huge,\" Jim Cramer said.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/02/why-boeing-is-rising-again-and-what-could-drive-its-next-leg-higher.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-02T21:04:05+00:00"
+    },
+    {
+      "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+      "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
+      "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-02T21:04:02+00:00"
+    },
+    {
+      "title": "Tech Stocks Are the Real Bargains Now. They’re Cheaper Than During the Dot-Com Bust.",
+      "summary": "Tech and consumer staples stocks have been moving inversely this fall, and it looks like there’s a reversal on the way. What to watch.",
+      "link": "https://finance.yahoo.com/m/4e907eb8-4e9a-3fb6-9eef-262570872001/tech-stocks-are-the-real.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-02T21:02:00+00:00"
+    },
+    {
+      "title": "Sector Update: Consumer Stocks Rise Late Afternoon",
+      "summary": "Consumer stocks were higher late Wednesday afternoon, with the State Street Consumer Staples Select",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-205425254.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-02T20:54:25+00:00"
+    }
+  ]
+}
