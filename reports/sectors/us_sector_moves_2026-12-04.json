@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 44.65,
+      "previous_close": 43.88999938964844,
+      "change_pct": 1.7316031463213255,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 172.3,
+      "previous_close": 170.02000427246094,
+      "change_pct": 1.3410161570666324,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 91.7,
+      "previous_close": 90.5199966430664,
+      "change_pct": 1.303583076330117,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 52.2,
+      "previous_close": 51.70000076293945,
+      "change_pct": 0.9671164984178748,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 182.52,
+      "previous_close": 180.7899932861328,
+      "change_pct": 0.9569150827552386,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 167.09,
+      "previous_close": 165.5399932861328,
+      "change_pct": 0.9363336817273193,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 43.89,
+      "previous_close": 43.560001373291016,
+      "change_pct": 0.7575725810498257,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 62.83,
+      "previous_close": 63.09000015258789,
+      "change_pct": -0.4121099254383642,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 56.6,
+      "previous_close": 56.84000015258789,
+      "change_pct": -0.4222381279796017,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 120.77,
+      "previous_close": 121.41000366210938,
+      "change_pct": -0.5271424452720885,
+      "as_of": "2026-12-02"
+    },
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 108.63,
+      "previous_close": 110.88999938964844,
+      "change_pct": -2.038055191710475,
+      "as_of": "2026-12-02"
+    }
+  ],
+  "news": [
+    {
+      "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+      "summary": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
+      "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-04T01:33:10+00:00"
+    },
+    {
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-04T01:30:00+00:00"
+    },
+    {
+      "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+      "summary": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
+      "link": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-04T00:38:44+00:00"
+    },
+    {
+      "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
+      "summary": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
+      "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-04T00:17:00+00:00"
+    },
+    {
+      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+      "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-04T00:16:13+00:00"
+    },
+    {
+      "title": "S&P 500 futures are flat as traders await big November jobs report: Live updates",
+      "summary": "Traders looked ahead to November's payrolls report, which is due on Friday morning.",
+      "link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-04T00:15:08+00:00"
+    },
+    {
+      "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+      "summary": "The Dow Industrials ended a seven-session rally on Thursday. Nvidia shares ended slightly lower as a Senate panel grilled CEO Jensen Huang.",
+      "link": "https://www.cnbc.com/2026/12/03/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-04T00:07:12+00:00"
+    },
+    {
+      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+      "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+      "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-03T23:47:56+00:00"
+    },
+    {
+      "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+      "summary": "Elon Musk discusses robot hands, “magic cats” and the Cybercab, but the company doesn’t share much new detail on SpaceX merger prospects.",
+      "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-03T23:23:00+00:00"
+    },
+    {
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-03T23:15:00+00:00"
+    },
+    {
+      "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
+      "summary": "A man who once lectured lawmakers about export controls was reduced to begging for just a few more words.",
+      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-03T23:12:17+00:00"
+    },
+    {
+      "title": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony — NVDA, COIN, AI, TSLA In Focus",
+      "summary": "Nvidia CEO Jensen Huang acknowledged on Thursday that computers containing the company’s chips are being smuggled.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-higher-as-investors-digest-jensen-huang-s-public-testimony-nvda-coin-ai-tsla-in-focus/cN5ddSUR9Ap?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03T23:08:27+00:00"
+    },
+    {
+      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+      "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”",
+      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-03T23:00:00+00:00"
+    },
+    {
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "summary": "Trump said the pair discussed the economy and the labor market.",
+      "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-03T22:50:01+00:00"
+    },
+    {
+      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+      "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-03T22:46:00+00:00"
+    },
+    {
+      "title": "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are angry",
+      "summary": "GameStop has put a vast collection of consoles, games and other gear up for auction on eBay. As bids reach $100 million, some fans say the collection belongs in a museum instead.",
+      "link": "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-03T22:45:00+00:00"
+    },
+    {
+      "title": "Jensen Huang Testimony Analysis",
+      "summary": "an analysis of Jensen Huang's testimony at of the Senate Banking Committee hearing.",
+      "link": "https://www.cnbc.com/jensen-huang-testimony-analysis/",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-03T22:37:36+00:00"
+    },
+    {
+      "title": "Hackers could steal your data and unlock it years later — unless a Y2K-style tech overhaul happens",
+      "summary": "AI is coming for encryption, and the fix will be costly.",
+      "link": "https://www.marketwatch.com/story/hackers-could-steal-your-data-and-unlock-it-years-later-unless-a-y2k-style-tech-overhaul-takes-place-d82e094e?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-03T22:26:00+00:00"
+    },
+    {
+      "title": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers",
+      "summary": "While AI giants dragged the headline index lower, investors quietly piled into grocery chains, toothpaste makers, and old-fashioned utilities.",
+      "link": "https://www.fool.com/investing/2026/12/03/the-average-s-and-p-500-stock-is-up-6-this-quarter-the-index-is-down-these-are-the-best-and-worst-performers/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03T22:23:39+00:00"
+    },
+    {
+      "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+      "summary": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
+      "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-03T22:08:09+00:00"
+    }
+  ]
+}
