@@ -1,0 +1,98 @@
+[
+  {
+    "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+    "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",
+    "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+    "source": "The Verge",
+    "published": "2026-12-04T22:57:28+00:00",
+    "tickers": [
+      "AAPL",
+      "AMD",
+      "AVGO",
+      "TSM"
+    ],
+    "score": 19
+  },
+  {
+    "title": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks — But Loads Up On This Biotech Company Working On CRISPR Tech",
+    "summary": "The latest trading activity involved some familiar names across ARK's portfolios, with the investment manager making changes to its holdings across established and emerging companies.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-sells-pltr-amzn-shop-net-buys-beam/cN5JpPIR9sY?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-05T03:59:12+00:00",
+    "tickers": [
+      "AMZN",
+      "PLTR",
+      "NET"
+    ],
+    "score": 14
+  },
+  {
+    "title": "Is Broadcom Stock a Buy After OpenAI Reportedly Fell Short of Its Sales Target?",
+    "summary": "The chip designer's plan for next year leans much less on OpenAI than its plan for fiscal 2028 does.",
+    "link": "https://www.fool.com/investing/2026/12/04/is-broadcom-stock-a-buy-after-openai-reportedly-fell-short-of-its-sales-target/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-05T04:01:02+00:00",
+    "tickers": [
+      "MSFT",
+      "AVGO"
+    ],
+    "score": 11
+  },
+  {
+    "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+    "summary": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
+    "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-05T02:58:01+00:00",
+    "tickers": [
+      "NVDA",
+      "MSFT"
+    ],
+    "score": 11
+  },
+  {
+    "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+    "summary": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
+    "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+    "source": "Tech",
+    "published": "2026-12-04T22:04:37+00:00",
+    "tickers": [
+      "MSFT"
+    ],
+    "score": 11
+  },
+  {
+    "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
+    "summary": "Chips and neocloud stocks in the red as tech comes back under pressure.",
+    "link": "https://www.cnbc.com/2026/12/04/fears-over-openais-revenue-target-weighs-on-nasdaq-futures.html",
+    "source": "Tech",
+    "published": "2026-12-04T15:19:13+00:00",
+    "tickers": [
+      "MSFT"
+    ],
+    "score": 11
+  },
+  {
+    "title": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?",
+    "summary": "The chipmakers at the heart of AI are fueling nearly 40% of S&P profit growth. Why that could be a problem.",
+    "link": "https://www.cnbc.com/2026/12/04/nvidia-broadcom-micron-profit-growth.html",
+    "source": "Tech",
+    "published": "2026-12-04T20:07:45+00:00",
+    "tickers": [
+      "NVDA",
+      "AVGO"
+    ],
+    "score": 10
+  },
+  {
+    "title": "3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure",
+    "summary": "Nvidia’s surprise disclosure of accounting control “material weaknesses” and an internal probe into senior leadership has cracked open a story that runs far beyond one ticker. When confidence wobbles around a market leader, attention often shifts quickly to other places capital can flow. This piece walks through three AI and semiconductor stocks exposed to the same headlines that could either benefit from, or be challenged by, the fallout. The stocks covered below are just a small sample, and...",
+    "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-investors-041321943.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-05T04:13:21+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 9
+  }
+]
