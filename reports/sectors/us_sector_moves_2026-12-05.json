@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 185.38,
+      "previous_close": 182.52000427246094,
+      "change_pct": 1.5669491894541698,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 44.36,
+      "previous_close": 43.88999938964844,
+      "change_pct": 1.0708603711268472,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 92.62,
+      "previous_close": 91.69999694824219,
+      "change_pct": 1.0032748989916351,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 52.59,
+      "previous_close": 52.20000076293945,
+      "change_pct": 0.7471249642920341,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 62.91,
+      "previous_close": 62.83000183105469,
+      "change_pct": 0.127324791682204,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 56.45,
+      "previous_close": 56.599998474121094,
+      "change_pct": -0.2650149790899281,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 44.41,
+      "previous_close": 44.650001525878906,
+      "change_pct": -0.537517396813092,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 108.03,
+      "previous_close": 108.62999725341797,
+      "change_pct": -0.55233109508257,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 119.95,
+      "previous_close": 120.7699966430664,
+      "change_pct": -0.6789738062922157,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 170.65,
+      "previous_close": 172.3000030517578,
+      "change_pct": -0.957633791371526,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 160.81,
+      "previous_close": 167.08999633789062,
+      "change_pct": -3.758451418714004,
+      "as_of": "2026-12-04"
+    }
+  ],
+  "news": [
+    {
+      "title": "U.S. F-16 pilot in good condition after fighter downed near Iran, U.S. military says",
+      "summary": "Centcom said the F-16 pilot was rescued following an emergency ejection near the coast of Oman, adding that the incident was under investigation.",
+      "link": "https://www.cnbc.com/2026/12/05/us-pilot-in-good-condition-after-jet-downed-near-iran-us-military.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-05T08:21:56+00:00"
+    },
+    {
+      "title": "Trump names Michael Waltz as White House press secretary",
+      "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
+      "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-05T06:23:33+00:00"
+    },
+    {
+      "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+      "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+      "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-05T06:00:01+00:00"
+    },
+    {
+      "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
+      "summary": "Some consumers are opting in to \"granny core\" hobbies as a trade-off for more expensive leisure activities like traveling or eating at restaurants.",
+      "link": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-05T06:00:01+00:00"
+    },
+    {
+      "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
+      "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
+      "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-05T03:07:00+00:00"
+    },
+    {
+      "title": "Huang transcript shows Nvidia CEO unaware of key company details, unsure why Megaspeed was blacklisted",
+      "summary": "Highlights of the transcript from Nvidia CEO Jensen Huang's closed-door House testimony",
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-05T03:02:33+00:00"
+    },
+    {
+      "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+      "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
+      "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-05T02:02:00+00:00"
+    },
+    {
+      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-05T01:45:00+00:00"
+    },
+    {
+      "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+      "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-04T23:38:00+00:00"
+    },
+    {
+      "title": "Buying SPY At Once Won 38 Of 47 Dips",
+      "summary": "If you're holding $1 million in cash, you're probably asking whether to buy stocks now or wait. SPY, a fund that tracks the S&P 500, sits about 5% under the record it set in early October, so prices are lower than they were but nobody knows whether the dip is over. History does show how best to put the money in: buying all at once usually ended the year richer, and spreading it out mostly bought a calmer ride.",
+      "link": "https://www.trefis.com/stock/spy/articles/631316/buying-spy-at-once-won-38-of-47-dips/2026-12-04?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T23:36:11+00:00"
+    },
+    {
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-04T23:30:00+00:00"
+    },
+    {
+      "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+      "summary": "The company says senior leaders “failed to set an appropriate tone.”",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-04T23:08:00+00:00"
+    },
+    {
+      "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+      "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
+      "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-04T23:07:00+00:00"
+    },
+    {
+      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-04T23:01:00+00:00"
+    },
+    {
+      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+      "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-04T23:00:00+00:00"
+    },
+    {
+      "title": "S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin — NVDA, TSLA, IBM, ANT In Focus",
+      "summary": "Bitcoin prices hit a two-year low as an appeal from U.S. officials and tech firms to upgrade cyber defenses rattled the sector.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T22:58:08+00:00"
+    },
+    {
+      "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+      "summary": "Nvidia CEO Jensen Huang is embroiled in a scandal over an affair with a suspected Chinese spy who was an executive at Megaspeed, a Nvidia customer.",
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-04T22:49:55+00:00"
+    },
+    {
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-04T22:30:00+00:00"
+    },
+    {
+      "title": "Jim Cramer Says Investors Should Take “Tons of Risk” Until Their Late 20s",
+      "summary": "Jim Cramer wants twentysomethings to gamble bigger than feels comfortable, yet he also warns retirees that playing it safe can leave them broke. His age-by-age playbook explains why both pieces of advice hold together, and where the real danger sits.",
+      "link": "https://247wallst.com/investing/2026/12/04/jim-cramer-says-investors-should-take-tons-of-risk-until-their-late-20s/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-04T22:19:12+00:00"
+    },
+    {
+      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
+      "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-04T22:03:36+00:00"
+    }
+  ]
+}
