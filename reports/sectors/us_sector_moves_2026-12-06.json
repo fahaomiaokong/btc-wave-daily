@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 185.38,
+      "previous_close": 182.52000427246094,
+      "change_pct": 1.5669491894541698,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 44.36,
+      "previous_close": 43.88999938964844,
+      "change_pct": 1.0708603711268472,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 92.62,
+      "previous_close": 91.69999694824219,
+      "change_pct": 1.0032748989916351,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 52.59,
+      "previous_close": 52.20000076293945,
+      "change_pct": 0.7471249642920341,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 62.91,
+      "previous_close": 62.83000183105469,
+      "change_pct": 0.127324791682204,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 56.45,
+      "previous_close": 56.599998474121094,
+      "change_pct": -0.2650149790899281,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 44.41,
+      "previous_close": 44.650001525878906,
+      "change_pct": -0.537517396813092,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 108.03,
+      "previous_close": 108.62999725341797,
+      "change_pct": -0.55233109508257,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 119.95,
+      "previous_close": 120.7699966430664,
+      "change_pct": -0.6789738062922157,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 170.65,
+      "previous_close": 172.3000030517578,
+      "change_pct": -0.957633791371526,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 160.81,
+      "previous_close": 167.08999633789062,
+      "change_pct": -3.758451418714004,
+      "as_of": "2026-12-04"
+    }
+  ],
+  "news": [
+    {
+      "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+      "summary": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
+      "link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-06T06:00:01+00:00"
+    },
+    {
+      "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+      "summary": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
+      "link": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-06T06:00:01+00:00"
+    },
+    {
+      "title": "Jim Cramer Says Put Half Your Savings in Index Funds as a Hedge Against Your Own Mistakes",
+      "summary": "Jim Cramer built his name on stock picking, yet he admits you probably won't get rich from the market's most popular fund. So why does he still want a big slice of your savings parked there, and who should hold even more?",
+      "link": "https://247wallst.com/investing/2026/12/05/jim-cramer-says-put-half-your-savings-in-index-funds-as-a-hedge-against-your-own-mistakes/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-06T00:17:56+00:00"
+    },
+    {
+      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-05T22:00:00+00:00"
+    },
+    {
+      "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+      "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
+      "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-05T21:33:46+00:00"
+    },
+    {
+      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-05T20:00:00+00:00"
+    },
+    {
+      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "summary": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-05T19:16:29+00:00"
+    },
+    {
+      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+      "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-05T19:00:00+00:00"
+    },
+    {
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-05T18:00:00+00:00"
+    },
+    {
+      "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
+      "summary": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
+      "link": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-05T17:47:58+00:00"
+    },
+    {
+      "title": "IWM Charges 0.19% for Small Caps. BNY Sells a 600-Stock Small-Cap ETF for 0.04%, and It Holds Under $100 Million",
+      "summary": "A small-cap fund that trades only a few thousand shares a day has quietly outrun the industry giant. Before you rush to switch, there are a few catches that could erase the savings.",
+      "link": "https://247wallst.com/investing/etf/2026/12/05/iwm-charges-0-19-for-small-caps-bny-sells-a-600-stock-small-cap-etf-for-0-04-and-it-holds-under-100-million/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-05T17:33:52+00:00"
+    },
+    {
+      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+      "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+      "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-05T16:58:33+00:00"
+    },
+    {
+      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-05T16:30:00+00:00"
+    },
+    {
+      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”",
+      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-05T16:16:00+00:00"
+    },
+    {
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-05T16:01:00+00:00"
+    },
+    {
+      "title": "A Government Shutdown Could Hit Dec. 11, the Same Week as the Fed Decision and CPI",
+      "summary": "A rate hike, a CPI report, and a funding deadline all land within 72 hours, yet only one of them threatens airline earnings directly. Find out why the same shutdown could barely touch SPY while it squeezes JETS.",
+      "link": "https://247wallst.com/investing/2026/12/05/a-government-shutdown-could-hit-dec-11-the-same-week-as-the-fed-decision-and-cpi/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-05T15:47:34+00:00"
+    },
+    {
+      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+      "summary": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
+      "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-05T15:23:35+00:00"
+    },
+    {
+      "title": "Trump names Michael Waltz as White House press secretary",
+      "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
+      "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-05T15:01:02+00:00"
+    },
+    {
+      "title": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
+      "summary": "My cousin recovered nearly $30,000 in unclaimed funds, which kick-started my new passion for helping people find missing money.",
+      "link": "https://www.cnbc.com/2026/12/05/unclaimed-money-state-databases.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-05T15:00:01+00:00"
+    },
+    {
+      "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
+      "summary": "AI may be used to develop chemical, biological or autonomous weapons, attacks on critical infrastructure and cryptography that underpins the economy, she said.",
+      "link": "https://www.cnbc.com/2026/12/05/british-spy-chief-warns-of-ai-catastrophic-risks-cyber-disruption.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-05T14:45:08+00:00"
+    }
+  ]
+}
