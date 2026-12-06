@@ -1,0 +1,95 @@
+[
+  {
+    "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+    "summary": "Eight tech giants, rivals on almost everything, just backed an urgent U.S. push to replace the encryption that guards your bank logins.",
+    "link": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-06T02:03:00+00:00",
+    "tickers": [
+      "MSFT",
+      "AAPL",
+      "GOOGL"
+    ],
+    "score": 12
+  },
+  {
+    "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+    "summary": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
+    "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-06T03:47:20+00:00",
+    "tickers": [
+      "NVDA",
+      "MSFT"
+    ],
+    "score": 11
+  },
+  {
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+    "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+    "source": "TechCrunch",
+    "published": "2026-12-05T20:22:40+00:00",
+    "tickers": [
+      "MSFT",
+      "AMZN"
+    ],
+    "score": 10
+  },
+  {
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "source": "The Verge",
+    "published": "2026-12-05T19:52:40+00:00",
+    "tickers": [
+      "MSFT",
+      "AMZN"
+    ],
+    "score": 10
+  },
+  {
+    "title": "Nvidia Is Now the Cheapest of the \"Magnificent Seven\" Stocks. Is This a Once-in-a-Generation Buying Opportunity?",
+    "summary": "Nvidia is in the bargain bin. Should you buy?",
+    "link": "https://www.fool.com/investing/2026/12/06/nvidia-is-now-the-cheapest-of-the-magnificent-seven-stocks-is-this-a-once-in-a-generation-buying-opportunity/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-06T06:58:02+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 7
+  },
+  {
+    "title": "Tesla Said Little About a SpaceX Merger. Bettors Still Give It 90% Odds, Gene Munster Says",
+    "summary": "Quick Read Elon Musk says Optimus robots could eventually generate 80% of Tesla’s revenue, with Cybercabs contributing another 15%—a radical shift from the company’s car business. Analyst Gene Munster called Tesla’s shareholder meeting a \"non-event,\" but pointed to a rapid...",
+    "link": "https://finance.yahoo.com/technology/articles/tesla-said-little-spacex-merger-013006591.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-06T01:30:06+00:00",
+    "tickers": [
+      "TSLA"
+    ],
+    "score": 7
+  },
+  {
+    "title": "Tesla Stock Climbed About 23% From Nov. 20 to Dec. 3. Here's the Price at Which I Think It's a Buy.",
+    "summary": "My number comes from the EV maker's own earnings, and it's well below the Dec. 3 close.",
+    "link": "https://www.fool.com/investing/2026/12/05/tesla-stock-climbed-about-23-from-nov-20-to-dec-3-here-s-the-price-at-which-i-think-it-s-a-buy/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-06T04:37:01+00:00",
+    "tickers": [
+      "TSLA"
+    ],
+    "score": 6
+  },
+  {
+    "title": "Will SpaceX Buy Tesla? Gary Black Sees a Year-End Deal, Warns SpaceX Stock Could Fall Up to 20%",
+    "summary": "Quick Read Investor Gary Black expects SpaceX to announce a stock-for-stock acquisition of Tesla by year-end, potentially valuing Tesla at $480–$500 per share. But Black warns SpaceX shares could drop 15%–20% before the deal closes as new shares are issued...",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-buy-tesla-gary-black-043006436.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-06T04:30:06+00:00",
+    "tickers": [
+      "TSLA"
+    ],
+    "score": 6
+  }
+]
