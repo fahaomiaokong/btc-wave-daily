@@ -1,0 +1,94 @@
+[
+  {
+    "title": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD",
+    "summary": "Analyst Paul Meeks highlighted Nvidia's link in the broader technology ecosystem and strong demand.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/nvda-vs-amd-nvidia-its-ai-chip-dominance-jensen-huang-demand/cN5WE0KR9t1?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-07T05:15:49+00:00",
+    "tickers": [
+      "NVDA",
+      "AMD"
+    ],
+    "score": 11
+  },
+  {
+    "title": "Musk Says the World Makes “Around 20 Gigawatts of AI Chips” a Year. He Wants 50 Times That",
+    "summary": "Key TakeawaysElon Musk estimates global AI chip production at 20 to 25 gigawatts in 2026, while Terafab targets one terawatt annually, creating significant capital requirements for SpaceX (SPCX). NVIDIA (NVDA) and Broadcom (AVGO) are already generating substantial revenue growth from AI chip demand.",
+    "link": "https://www.tikr.com/blog/musk-says-the-world-makes-around-20-gigawatts-of-ai-chips-a-year-he-wants-50-times-that?ref=yahoofinance&tlnk=yf-261207-ph5crqx9&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-07T05:10:42+00:00",
+    "tickers": [
+      "NVDA",
+      "AVGO"
+    ],
+    "score": 11
+  },
+  {
+    "title": "AI chip pullback risks: the stocks most exposed to further downside",
+    "summary": "Investing.com -- Artificial intelligence stocks faced a major reckoning in October and November, as a widening scandal at Nvidia, fears of more U.S. regulatory scrutiny, and concerns over rising interest rates battered the sector.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/ai-chip-pullback-risks-stocks-053446954.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-07T05:34:46+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 10
+  },
+  {
+    "title": "Jensen Huang Returns To Washington As Nvidia Risks Loom; Adobe And Broadcom Earnings To Keep Investors Clued In",
+    "summary": "Nvidia continues to be at the center of tech news, with its CEO under scanner for risks related to China and a delayed quarterly filing.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-returns-to-washington-as-nvidia-risks-loom-adobe-and-broadcom-earnings-to-keep-investors-clued-in/cN5WaRUR9tu?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-07T08:07:17+00:00",
+    "tickers": [
+      "NVDA",
+      "AVGO"
+    ],
+    "score": 9
+  },
+  {
+    "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+    "summary": "They said their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models.",
+    "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+    "source": "Tech",
+    "published": "2026-12-06T10:24:14+00:00",
+    "tickers": [
+      "MSFT",
+      "AMZN"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
+    "summary": "Investing.com -- Taiwan stocks tumbled on Monday, extending pressure on the technology-heavy market after Nvidia said it was reviewing certain product shipments in Taiwan for compliance with U.S. regulations, while a downgrade to forecasts for global AI server shipments added to concerns.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-slide-nvidia-reviews-062338674.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-07T06:23:38+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 8
+  },
+  {
+    "title": "3 AI Infrastructure Stocks Retail Investors May Watch as Nvidia China Pressure Grows",
+    "summary": "Regulators are circling Nvidia’s China business, FBI agents are asking hard questions, and Washington is rethinking how far high end AI chips should travel. This kind of scrutiny can reshuffle where AI and data center spending goes next, creating both openings and traps for investors who move too slowly. This article unpacks three stocks exposed to the same crosswinds and examines what the current backdrop might mean for each one. The stocks covered next are only a small sample of what export...",
+    "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-retail-051750684.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-07T05:17:50+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 8
+  },
+  {
+    "title": "Broadcom And 2 More Top Value Stocks To Watch",
+    "summary": "US stock exchanges have just moved to near round-the-clock trading, which means prices can react to headlines almost instantly rather than waiting for the opening bell. That kind of always-on market can leave slower investors playing catch up. Cash-rich businesses that already look cheap on discounted cash flow work gain extra appeal in this setting. This article highlights three such undervalued stocks from the screen. The three stocks below are just a small sample, and the full screen...",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-2-more-top-value-081057469.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-07T08:10:57+00:00",
+    "tickers": [
+      "AVGO"
+    ],
+    "score": 7
+  }
+]
