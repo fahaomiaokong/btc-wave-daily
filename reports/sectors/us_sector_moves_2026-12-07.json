@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 185.38,
+      "previous_close": 182.52000427246094,
+      "change_pct": 1.5669491894541698,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 44.36,
+      "previous_close": 43.88999938964844,
+      "change_pct": 1.0708603711268472,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 92.62,
+      "previous_close": 91.69999694824219,
+      "change_pct": 1.0032748989916351,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 52.59,
+      "previous_close": 52.20000076293945,
+      "change_pct": 0.7471249642920341,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 62.91,
+      "previous_close": 62.83000183105469,
+      "change_pct": 0.127324791682204,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 56.45,
+      "previous_close": 56.599998474121094,
+      "change_pct": -0.2650149790899281,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 44.41,
+      "previous_close": 44.650001525878906,
+      "change_pct": -0.537517396813092,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 108.03,
+      "previous_close": 108.62999725341797,
+      "change_pct": -0.55233109508257,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 119.95,
+      "previous_close": 120.7699966430664,
+      "change_pct": -0.6789738062922157,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 170.65,
+      "previous_close": 172.3000030517578,
+      "change_pct": -0.957633791371526,
+      "as_of": "2026-12-04"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 160.81,
+      "previous_close": 167.08999633789062,
+      "change_pct": -3.758451418714004,
+      "as_of": "2026-12-04"
+    }
+  ],
+  "news": [
+    {
+      "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
+      "summary": "Analysts say the cryptocurrency is primed for a short-term relief rally after plunging to its most oversold levels on record last week.",
+      "link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-07T07:26:07+00:00"
+    },
+    {
+      "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+      "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+      "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-07T06:47:44+00:00"
+    },
+    {
+      "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+      "summary": "U.S. stock futures are pointing lower early Monday as Wall Street enters a pivotal week featuring a Federal Reserve policy decision and November CPI inflation data, while major exchanges roll out 23-hour weekday trading. Polymarket traders on Polygon (CRYPTO: POL),...",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63903538/stock-market-will-sp-500-open-up-or-down-today-89?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T06:25:16+00:00"
+    },
+    {
+      "title": "Elon Musk’s ‘solar tool shop’ deal could push SpaceX supplier 249% higher, Deutsche Bank says",
+      "summary": "Deutsche Bank sees 249% upside for an engineering company which won a SpaceX order for solar-cell manufacturing equipment.",
+      "link": "https://www.cnbc.com/2026/12/07/singulus-spacex-solar-deutsche.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-07T06:10:11+00:00"
+    },
+    {
+      "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
+      "summary": "The payment was reportedly routed to a National Park Service account as lawmakers press for answers over hundreds of millions in undisclosed donations.",
+      "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-07T05:49:05+00:00"
+    },
+    {
+      "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
+      "summary": "The battle for global capital is not confined to traditional market hours anymore, as U.S. stock exchanges extend trading to reach investors across time zones.",
+      "link": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-07T04:36:05+00:00"
+    },
+    {
+      "title": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says",
+      "summary": "The U.S. Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations, CBS reported.",
+      "link": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-07T03:54:38+00:00"
+    },
+    {
+      "title": "Is Invesco QQQ a Buy After the Tech Sell-Off?",
+      "summary": "One industry is behind most of the fund's 14% drop.",
+      "link": "https://www.fool.com/investing/2026/12/06/is-invesco-qqq-a-buy-after-the-tech-sell-off/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T03:14:02+00:00"
+    },
+    {
+      "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+      "summary": "The U.S. disabled a commercial tanker for trying to breach its blockade of Iranian ports, as Gulf mediators struggled to revive stalled peace talks.",
+      "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-07T02:47:29+00:00"
+    },
+    {
+      "title": "Biotech Stocks Open December Strong — Arrowhead’s Obesity Bet, Lilly’s Cancer Test And Vanda’s FDA Deadline Are Up Next",
+      "summary": "J&J will outline its growth plans, and Sanofi will update investors after agreeing to buy Insmed for $41 billion.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-december-strong-arrowhead-obesity-bet-lilly-cancer-test-vanda-fda-deadline-next/cN5WT0SR9tX?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T02:46:43+00:00"
+    },
+    {
+      "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+      "summary": "Micron’s relatively high exposure to conventional dynamic random-access memory has worked in its favor. But soon it could become a disadvantage, according to an analyst.",
+      "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-07T02:37:00+00:00"
+    },
+    {
+      "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+      "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
+      "link": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-07T02:20:00+00:00"
+    },
+    {
+      "title": "Cyberattack disrupts Bain-backed software firm WHI's IPO plan, sources say",
+      "summary": "WHI Holdings is unlikely to be ready to announce pricing for its IPO on Monday as scheduled, instead focusing on its response to a cyberattack.",
+      "link": "https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-07T01:06:48+00:00"
+    },
+    {
+      "title": "They Move $800,000 Into a Medicaid Trust at the Market’s October Peak. Stocks Fall 11.6%, but if He Needs a Nursing Home Within Five Years, Medicaid’s Penalty Runs on the Full $800,000",
+      "summary": "A couple funds a trust at the market's peak, then watch stocks tumble. When one spouse needs a nursing home, Medicaid ignores the loss and reaches for a number that no longer exists in their account. Here is how the penalty clock really works.",
+      "link": "https://247wallst.com/personal-finance/2026/12/06/they-move-800000-into-a-medicaid-trust-at-the-markets-october-peak-stocks-fall-11-6-but-if-he-needs-a-nursing-home-within-five-years-medicaids-penalty-runs-on-the-full-800000/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-07T01:04:16+00:00"
+    },
+    {
+      "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
+      "summary": "Modern China's first generation of entrepreneurs face a business transition test.",
+      "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-07T00:52:54+00:00"
+    },
+    {
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-06T23:30:00+00:00"
+    },
+    {
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-06T23:15:00+00:00"
+    },
+    {
+      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-06T23:00:00+00:00"
+    },
+    {
+      "title": "NSA is weighing restrictions on AI-powered cryptography work",
+      "summary": "Alphabet's Google, ​OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, Reuters reported.",
+      "link": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-06T22:50:16+00:00"
+    },
+    {
+      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+      "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-06T22:46:00+00:00"
+    }
+  ]
+}
