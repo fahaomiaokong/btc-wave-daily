@@ -1,0 +1,94 @@
+[
+  {
+    "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+    "summary": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
+    "link": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+    "source": "Tech",
+    "published": "2026-12-07T19:34:51+00:00",
+    "tickers": [
+      "NVDA",
+      "AMD"
+    ],
+    "score": 12
+  },
+  {
+    "title": "Update: Market Chatter: Nvidia, Microsoft, OpenAI Form Consortium to Boost Data Sharing Across AI Agents",
+    "summary": "(Updates with response from OpenAI in the fifth paragraph.) Nvidia (NVDA), Microsoft (MSFT), and",
+    "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-microsoft-openai-110905623.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-08T11:09:05+00:00",
+    "tickers": [
+      "NVDA",
+      "MSFT"
+    ],
+    "score": 9
+  },
+  {
+    "title": "US Stock Futures Rise as Investors Monitor Nvidia Filing Uncertainty, Federal Reserve Decision and Falling Oil Prices: Dow Jones, S&P, Nasdaq, Wall Street",
+    "summary": "US stock index futures advanced on Tuesday, supported by a recovery in technology and semiconductor shares, although investors remained cautious ahead of Wednesday’s Federal Reserve interest rate decision. Market participants are also monitoring uncertainty surrounding Nvidia’s delayed quarterly financial report, reports of potential changes to US military support for Ukraine and declining crude oil prices despite continued attacks on commercial shipping in the Middle East.",
+    "link": "https://investorshub.advfn.com/market-news/article/41383/us-stock-futures-rise-as-investors-monitor-nvidia-filing-uncertainty-federal-reserve-decision-and-falling-oil-prices-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-08T10:11:46+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+    "summary": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
+    "link": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+    "source": "Tech",
+    "published": "2026-12-08T02:17:56+00:00",
+    "tickers": [
+      "NVDA",
+      "SMCI"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+    "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+    "link": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+    "source": "TechCrunch",
+    "published": "2026-12-07T18:37:57+00:00",
+    "tickers": [
+      "NVDA",
+      "MSFT"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Tesla stock slides again as Elon Musk's SpaceX merger dream falls apart",
+    "summary": "Tesla shares are still under pressure following a failed SpaceX merger.",
+    "link": "https://finance.yahoo.com/markets/stocks/article/tesla-stock-slides-again-as-elon-musks-spacex-merger-dream-falls-apart-100741499.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-08T10:07:41+00:00",
+    "tickers": [
+      "TSLA"
+    ],
+    "score": 7
+  },
+  {
+    "title": "Anthropic's Latest Announcement Set Off a Crypto Panic. Here's What to Buy.",
+    "summary": "With crypto security suddenly under an intense spotlight, it's clear that many coins are not prepared for the impacts of AI.",
+    "link": "https://www.fool.com/investing/2026/12/08/anthropic-s-latest-announcement-sent-crypto-into-a-fearful-frenzy-here-s-what-to-buy/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-08T11:05:02+00:00",
+    "tickers": [
+      "AMZN"
+    ],
+    "score": 6
+  },
+  {
+    "title": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
+    "summary": "Which of these massive new stocks has a brighter future?",
+    "link": "https://www.fool.com/investing/2026/12/08/anthropic-vs-spacex-which-stock-is-the-better-buy/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-08T10:40:02+00:00",
+    "tickers": [
+      "AMZN"
+    ],
+    "score": 6
+  }
+]
