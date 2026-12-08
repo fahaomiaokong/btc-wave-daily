@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 109.91,
+      "previous_close": 108.02999877929688,
+      "change_pct": 1.7402584855563452,
+      "as_of": "2026-12-07"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 185.34,
+      "previous_close": 185.3800048828125,
+      "change_pct": -0.021579934059112738,
+      "as_of": "2026-12-07"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 92.45,
+      "previous_close": 92.62000274658203,
+      "change_pct": -0.18354863046935455,
+      "as_of": "2026-12-07"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 56.25,
+      "previous_close": 56.45000076293945,
+      "change_pct": -0.3542971837668385,
+      "as_of": "2026-12-07"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 44.19,
+      "previous_close": 44.36000061035156,
+      "change_pct": -0.3832295040859246,
+      "as_of": "2026-12-07"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 44.16,
+      "previous_close": 44.40999984741211,
+      "change_pct": -0.5629359339587636,
+      "as_of": "2026-12-07"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 62.49,
+      "previous_close": 62.90999984741211,
+      "change_pct": -0.6676201691794836,
+      "as_of": "2026-12-07"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 51.72,
+      "previous_close": 52.59000015258789,
+      "change_pct": -1.6543071877992421,
+      "as_of": "2026-12-07"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 117.33,
+      "previous_close": 119.94999694824219,
+      "change_pct": -2.184240946144167,
+      "as_of": "2026-12-07"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 166.91,
+      "previous_close": 170.64999389648438,
+      "change_pct": -2.1916167771755313,
+      "as_of": "2026-12-07"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 157.23,
+      "previous_close": 160.80999755859375,
+      "change_pct": -2.2262282276879763,
+      "as_of": "2026-12-07"
+    }
+  ],
+  "news": [
+    {
+      "title": "Stock futures tick higher as Wall Street tries to rebound following losing session: Live updates",
+      "summary": "U.S. stock futures rose Tuesday as the S&P 500 tried to recover following back-to-back losses.",
+      "link": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-08T11:17:47+00:00"
+    },
+    {
+      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+      "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”",
+      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-08T11:15:00+00:00"
+    },
+    {
+      "title": "The U.S. government has aggressively sought rare earths for AI and defense. It’s reportedly now seeking copper.",
+      "summary": "The U.S. is reportedly in discussions with Glencore and a Canadian mining and exploration company to build a third copper smelter in the U.S.",
+      "link": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-08T11:06:00+00:00"
+    },
+    {
+      "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+      "summary": "A CNBC analysis finds Trump stood to lose up to $104 million in Nvidia-linked stocks, while his sons have financial ties to the chipmaker through AI startups.",
+      "link": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-08T11:00:01+00:00"
+    },
+    {
+      "title": "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
+      "summary": "While JPMorgan remains ‘constructive’ on the global AI cycle, it acknowledges that risks are present, and the persistent threat of an AI capex slowdown is affecting how investors value markets",
+      "link": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-08T10:18:00+00:00"
+    },
+    {
+      "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+      "summary": "Trump threatened to cut military aid to Ukraine and pull U.S. troops from overseas if Congress fails to reach a funding deal and the government shuts down.",
+      "link": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-08T10:10:20+00:00"
+    },
+    {
+      "title": "The real reason ‘Sister, Sister’ star Tamera Mowry-Housley is building her dream farm in Napa Valley",
+      "summary": "“Sister, Sister” star Tamera Mowry-Housley is in the midst of a major home project in Napa Valley, Calif., where she’s building a farm for her family.",
+      "link": "https://www.marketwatch.com/story/the-real-reason-sister-sister-star-tamera-mowry-housley-is-building-her-dream-farm-in-napa-valley-d6544d5f?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-08T10:04:00+00:00"
+    },
+    {
+      "title": "Joe Jonas has sold his luxury condo in Brooklyn’s Olympia Dumbo tower for $6.5 million",
+      "summary": "Joe Jonas is saying goodbye to his speakeasy-inspired Brooklyn, N.Y., home after selling the 2,654-square-foot condominium for $6.5 million.",
+      "link": "https://www.marketwatch.com/story/joe-jonas-has-sold-his-luxury-condo-in-brooklyns-olympia-dumbo-tower-for-6-5-million-a9275bd5?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-08T10:02:00+00:00"
+    },
+    {
+      "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+      "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+      "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-08T10:00:01+00:00"
+    },
+    {
+      "title": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
+      "summary": "EU antitrust regulators designated Amazon's and Microsoft's cloud computing services as \"gatekeepers\", subjecting them to rules to rein in Big Tech.",
+      "link": "https://www.cnbc.com/2026/12/08/amazon-microsoft-eu-tech-gatekeeper-rules.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-08T09:57:31+00:00"
+    },
+    {
+      "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
+      "summary": "The research service Citrini finds late filers subsequently see their stock struggle",
+      "link": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-08T09:06:00+00:00"
+    },
+    {
+      "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
+      "summary": "Bitcoin fell to a nearly three-year low as AI security fears added to pressure from record ETF outflows and high Treasury yields, Deutsche Bank says.",
+      "link": "https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-08T07:14:13+00:00"
+    },
+    {
+      "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+      "summary": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
+      "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-08T06:31:53+00:00"
+    },
+    {
+      "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+      "summary": "U.S. stock futures are trending higher early Tuesday, led by a rebound in semiconductor stocks during overnight 23/5 trading, as Wall Street awaits the start of the Federal Reserve’s two-day policy meeting and digests fresh diplomatic signals from Iran. Polymarket...",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63942003/stock-market-will-sp-500-open-up-or-down-today-90?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T06:01:26+00:00"
+    },
+    {
+      "title": "GE Vernova Stock: Is GEV Outperforming the Industrial Sector?",
+      "summary": "Although GE Vernova has outpaced the industrial sector over the past year, Wall Street analysts maintain a cautiously optimistic outlook on the stock’s prospects.",
+      "link": "https://www.barchart.com/story/news/9179221/ge-vernova-stock-is-gev-outperforming-the-industrial-sector?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-08T04:57:57+00:00"
+    },
+    {
+      "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
+      "summary": "SpiceJet airline said it plans to raise 55 billion rupees ($593 million) to restore its operations and is actively engaged with potential investors.",
+      "link": "https://www.cnbc.com/2026/12/08/india-airline-grounded-iran-war-spicejet.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-08T04:48:03+00:00"
+    },
+    {
+      "title": "China’s November import growth hit five-year high, outpacing exports for second month",
+      "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
+      "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-08T04:22:53+00:00"
+    },
+    {
+      "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
+      "summary": "Australia kept its benchmark cash rate at an 18-year high, pausing a run of five hikes as policymakers weigh stubborn inflation against a slowing economy.",
+      "link": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-08T04:08:35+00:00"
+    },
+    {
+      "title": "U.S. State Department payment system hacked, shut down: NBC",
+      "summary": "A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.",
+      "link": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-08T02:33:29+00:00"
+    },
+    {
+      "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+      "summary": "Nvidia blocked several deals involving Supermicro after looking into who would buy the servers, general counsel Tim Teter told two House committees.",
+      "link": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-08T02:17:56+00:00"
+    }
+  ]
+}
