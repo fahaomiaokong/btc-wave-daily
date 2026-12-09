@@ -1,0 +1,99 @@
+[
+  {
+    "title": "A data center trade group set new standards for companies",
+    "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now […]",
+    "link": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+    "source": "The Verge",
+    "published": "2026-12-08T18:46:52+00:00",
+    "tickers": [
+      "MSFT",
+      "GOOGL",
+      "AMZN",
+      "META"
+    ],
+    "score": 17
+  },
+  {
+    "title": "Axios Co-Founder: “97% of the Country Right Now Doesn’t Pay a Penny for AI.” That’s Microsoft’s Real Problem",
+    "summary": "Key TakeawaysJim VandeHei says 97% of the country pays nothing for AI, while Microsoft, Alphabet and Meta spent about $277 billion on capex. Microsoft has the most riding on paid adoption, since OpenAI was about 45% of its backlog.",
+    "link": "https://www.tikr.com/blog/axios-co-founder-97-of-the-country-right-now-doesnt-pay-a-penny-for-ai-thats-microsofts-real-problem?ref=yahoofinance&tlnk=yf-261209-jrmv9prc&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-09T11:20:24+00:00",
+    "tickers": [
+      "MSFT",
+      "GOOGL",
+      "META"
+    ],
+    "score": 13
+  },
+  {
+    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
+    "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+    "source": "The Verge",
+    "published": "2026-12-08T20:23:37+00:00",
+    "tickers": [
+      "NVDA",
+      "SMCI"
+    ],
+    "score": 10
+  },
+  {
+    "title": "Apple’s robot HomeView may launch next year",
+    "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The […]",
+    "link": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
+    "source": "The Verge",
+    "published": "2026-12-08T21:25:51+00:00",
+    "tickers": [
+      "AAPL",
+      "ARM"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+    "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
+    "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+    "source": "Tech",
+    "published": "2026-12-08T19:52:12+00:00",
+    "tickers": [
+      "MSFT",
+      "AMZN"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Meta Up 6%, Chipmakers Down 4%. AI Spending Slowing?",
+    "summary": "Today's big story: Fed Hike, Shutdown Risk: Last Time, Stocks Fell 8.",
+    "link": "https://www.trefis.com/stock/meta/articles/632283/meta-up-6-chipmakers-down-4-ai-spending-slowing/2026-12-09?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-09T11:34:48+00:00",
+    "tickers": [
+      "META"
+    ],
+    "score": 8
+  },
+  {
+    "title": "EU designates AWS and Azure gatekeepers under Digital Markets Act",
+    "summary": "Amazon and Microsoft have six months to bring AWS and Azure into full compliance with the relevant DMA obligations.",
+    "link": "https://www.verdict.co.uk/eu-aws-azure-gatekeepers-digital-markets-act/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-09T11:32:52+00:00",
+    "tickers": [
+      "MSFT",
+      "AMZN"
+    ],
+    "score": 8
+  },
+  {
+    "title": "Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'",
+    "summary": "A rebound for tech stocks lifts sentiment despite government shutdown concerns.",
+    "link": "https://www.cnbc.com/2026/12/08/nvidia-is-bouncing-but-analyst-says-shares-are-stuck-in-the-penalty-box.html",
+    "source": "Tech",
+    "published": "2026-12-08T11:52:24+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 8
+  }
+]
