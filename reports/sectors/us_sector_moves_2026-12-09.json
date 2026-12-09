@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 111.77,
+      "previous_close": 109.91000366210938,
+      "change_pct": 1.6922903065390793,
+      "as_of": "2026-12-08"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 159.55,
+      "previous_close": 157.22999572753906,
+      "change_pct": 1.4755481368079693,
+      "as_of": "2026-12-08"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 62.66,
+      "previous_close": 62.4900016784668,
+      "change_pct": 0.2720408336807312,
+      "as_of": "2026-12-08"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 56.37,
+      "previous_close": 56.25,
+      "change_pct": 0.21333333333333204,
+      "as_of": "2026-12-08"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 166.77,
+      "previous_close": 166.91000366210938,
+      "change_pct": -0.08387973101527946,
+      "as_of": "2026-12-08"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 117.19,
+      "previous_close": 117.33000183105469,
+      "change_pct": -0.11932313037570363,
+      "as_of": "2026-12-08"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 185.1,
+      "previous_close": 185.33999633789062,
+      "change_pct": -0.12948977157262176,
+      "as_of": "2026-12-08"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 44.07,
+      "previous_close": 44.189998626708984,
+      "change_pct": -0.2715515511160338,
+      "as_of": "2026-12-08"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 91.98,
+      "previous_close": 92.44999694824219,
+      "change_pct": -0.5083796254804707,
+      "as_of": "2026-12-08"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 43.72,
+      "previous_close": 44.15999984741211,
+      "change_pct": -0.9963764695028576,
+      "as_of": "2026-12-08"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 51.13,
+      "previous_close": 51.720001220703125,
+      "change_pct": -1.1407602605913114,
+      "as_of": "2026-12-08"
+    }
+  ],
+  "news": [
+    {
+      "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
+      "summary": "In the 10 weeks since President Trump hosted a lunch for leaders in AI, the regulatory outlook for those in attendance has dramatically stiffened.",
+      "link": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-09T12:00:02+00:00"
+    },
+    {
+      "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+      "summary": "Mortgage rates moved higher again last week, but demand held steady. Refinance demand did rise week-to-week, but is still around a historically low level.",
+      "link": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-09T12:00:02+00:00"
+    },
+    {
+      "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
+      "summary": "French bond yields swung as David Lisnard gained in 2027 election polls and investors watched France’s budget fight and no-confidence risk.",
+      "link": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-09T11:39:59+00:00"
+    },
+    {
+      "title": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
+      "summary": "The famed investor says post-quantum fears may not be so great for cybersecurity stocks either.",
+      "link": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-09T11:24:00+00:00"
+    },
+    {
+      "title": "One of Wall Street’s Best-Known Bears Says a New Bull Market Started in November",
+      "summary": "November looked like a market rout, yet a famous former bear sees something very different underneath the fear. One stubborn number in the bond market could decide whether his bold call holds or falls apart.",
+      "link": "https://247wallst.com/investing/2026/12/09/one-of-wall-streets-best-known-bears-says-a-new-bull-market-started-in-november/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T11:17:34+00:00"
+    },
+    {
+      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-09T11:15:00+00:00"
+    },
+    {
+      "title": "Microsoft runs 1 million AI agents against 200,000 employees. Its security chief says frontier AI labs won’t win the cybersecurity battle.",
+      "summary": "Frontier artificial-intelligence labs aren’t going to win on cybersecurity, according to Microsoft’s top cybersecurity official, because they lack the understanding and ability to fully protect corporate networks.",
+      "link": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-09T11:08:00+00:00"
+    },
+    {
+      "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+      "summary": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
+      "link": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-09T11:06:49+00:00"
+    },
+    {
+      "title": "Children with galactosemia saw gains from a potential treatment that fell short of FDA approval. Now they can't access it",
+      "summary": "Families found hope in a rare disease treatment. But after the FDA rejected the drug over trial concerns, families lost access to it.",
+      "link": "https://www.cnbc.com/2026/12/09/families-found-hope-in-a-rare-disease-drug-now-they-cant-access-it.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-09T11:00:01+00:00"
+    },
+    {
+      "title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
+      "summary": "If Nvidia misses the Wednesday deadline to file its 10-Q , the company will be found in noncompliance, an expert says",
+      "link": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-09T11:00:00+00:00"
+    },
+    {
+      "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
+      "summary": "Moody’s recently lowered its outlook on Stellantis’ bond ratings to negative, warning that continued cash burn in 2027 could strain its balance sheet.",
+      "link": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-09T10:48:36+00:00"
+    },
+    {
+      "title": "This Stock Market Is a Muddle. How to Profit Anyway.",
+      "summary": "We favor an options approach that benefits from the market’s fear.",
+      "link": "https://finance.yahoo.com/m/a18b4bba-b46d-3610-b38e-dd464caf61a4/this-stock-market-is-a.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T10:30:00+00:00"
+    },
+    {
+      "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
+      "summary": "The offer is part of a push to cut costs in Germany as Volkswagen faces fierce competition from Chinese carmakers and high production and energy costs.",
+      "link": "https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-09T10:27:38+00:00"
+    },
+    {
+      "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+      "summary": "“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”",
+      "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-09T10:15:00+00:00"
+    },
+    {
+      "title": "Kristen Wiig sells striking Pasadena home at a loss for $4.6 million",
+      "summary": "Kristen Wiig has bid farewell to her picturesque Pasadena, Calif., retreat for $4.675 million, less than a year after snapping it up.",
+      "link": "https://www.marketwatch.com/story/kristen-wiig-sells-striking-pasadena-home-at-a-loss-for-4-6-million-2cbba5d5?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-09T10:00:00+00:00"
+    },
+    {
+      "title": "Ramsey: ‘Most News Outlets Are Run by Drama Queens Who Think It’s Their Job to Change Your Heart Rate’",
+      "summary": "Dave Ramsey says fear is a terrible investment advisor, and he has a point. But a $10,000 test on two very different stocks reveals the risk he skipped, and it decides whether staying calm pays or costs you.",
+      "link": "https://247wallst.com/personal-finance/2026/12/09/ramsey-most-news-outlets-are-run-by-drama-queens-who-think-its-their-job-to-change-your-heart-rate/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-09T09:31:34+00:00"
+    },
+    {
+      "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+      "summary": "President Donald Trump reportedly took a new tack in his efforts to sway Federal Reserve interest-rate policy by directly emailing board members of his monetary-policy views.",
+      "link": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-09T09:19:00+00:00"
+    },
+    {
+      "title": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
+      "summary": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
+      "link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-09T08:47:51+00:00"
+    },
+    {
+      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+      "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-09T08:47:35+00:00"
+    },
+    {
+      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+      "summary": "A Houthi projectile struck Riyadh's landmark Kingdom Centre tower in the latest escalation in their fight with Saudi Arabia.",
+      "link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-09T06:24:15+00:00"
+    }
+  ]
+}
