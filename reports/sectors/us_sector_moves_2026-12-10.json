@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 111.805,
+      "previous_close": 111.33999633789062,
+      "change_pct": 0.4176429651553182,
+      "as_of": "2026-12-10"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 161.41,
+      "previous_close": 160.8699951171875,
+      "change_pct": 0.3356778138888572,
+      "as_of": "2026-12-10"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 116.49,
+      "previous_close": 116.70999908447266,
+      "change_pct": -0.18850063079293156,
+      "as_of": "2026-12-10"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 55.97,
+      "previous_close": 56.20000076293945,
+      "change_pct": -0.40925402102686137,
+      "as_of": "2026-12-10"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 62.43,
+      "previous_close": 62.81999969482422,
+      "change_pct": -0.6208209116822849,
+      "as_of": "2026-12-10"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 43.92,
+      "previous_close": 44.20000076293945,
+      "change_pct": -0.6334858780686403,
+      "as_of": "2026-12-10"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 43.38,
+      "previous_close": 43.720001220703125,
+      "change_pct": -0.777678891148148,
+      "as_of": "2026-12-10"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 90.295,
+      "previous_close": 91.38999938964844,
+      "change_pct": -1.1981610646257024,
+      "as_of": "2026-12-10"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 181.5,
+      "previous_close": 183.80999755859375,
+      "change_pct": -1.2567311839810968,
+      "as_of": "2026-12-10"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 166.05,
+      "previous_close": 168.5800018310547,
+      "change_pct": -1.5007722170926052,
+      "as_of": "2026-12-10"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 50.915,
+      "previous_close": 51.779998779296875,
+      "change_pct": -1.670526843740927,
+      "as_of": "2026-12-10"
+    }
+  ],
+  "news": [
+    {
+      "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+      "summary": "Trump's latest comments on the Fed's interest rate decision show him standing by chairman Kevin Warsh, even as he hints at new shades of discontent.",
+      "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-10T14:49:43+00:00"
+    },
+    {
+      "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
+      "summary": "Bitcoin was built on lack of trust in banks and faith in a new decentralized finance era. That's being tested by the crypto price decline, including in ETFs.",
+      "link": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-10T14:47:26+00:00"
+    },
+    {
+      "title": "Bristol Myers strikes more than $1.8 billion Halia deal in blood disorder push",
+      "summary": "Bristol ⁠Myers Squibb agreed to buy privately held Halia for $1.8 billion in cash plus additional payments, gaining an experimental bone marrow disorder drug.",
+      "link": "https://www.cnbc.com/2026/12/10/bristol-myers-strikes-about-2-billion-deal-for-halia-therapeutics.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-10T14:39:02+00:00"
+    },
+    {
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-10T14:38:40+00:00"
+    },
+    {
+      "title": "When Small Caps Stumble, These Industrial Dividend Stocks Hold Up",
+      "summary": "Small caps have slid 4.5% in a month, and industrial names usually take the first hit. Yet a few payers keep their dividends covered many times over, while one tempting candidate failed the cash test.",
+      "link": "https://247wallst.com/investing/2026/12/10/when-small-caps-stumble-these-industrial-dividend-stocks-hold-up/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T14:34:47+00:00"
+    },
+    {
+      "title": "Billionaire David Shaw’s D.E. Shaw Reported a $209 Billion 13F Portfolio, Down Less Than 1% From the Prior Quarter",
+      "summary": "D.E. Shaw's portfolio barely moved on paper, but underneath, the quant giant doubled down on one chipmaker, trimmed two tech titans, and dropped a hot private bet. Here is why that headline number hides the real story.",
+      "link": "https://247wallst.com/investing/2026/12/10/billionaire-david-shaws-d-e-shaw-reported-a-209-billion-13f-portfolio-down-less-than-1-from-the-prior-quarter/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T14:31:58+00:00"
+    },
+    {
+      "title": "Sector Update: Energy Stocks Lean Lower Pre-Bell Thursday",
+      "summary": "Energy stocks were leaning lower pre-bell Thursday, with the State Street Energy Select Sector SPDR",
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-lean-lower-142653853.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T14:26:53+00:00"
+    },
+    {
+      "title": "Sector Update: Financial Stocks Decline Pre-Bell Thursday",
+      "summary": "Financial stocks were declining pre-bell Thursday, with the State Street Financial Select Sector SPD",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-pre-142251763.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T14:22:51+00:00"
+    },
+    {
+      "title": "Trump Says the Fed Is Doing “Everything Possible to Kill” the Economy",
+      "summary": "Trump wants lower rates to shrink the national debt, and the Fed just moved the other way. His math holds up for short-term bills, but a bigger risk may be lurking for stock investors, and for the bond market.",
+      "link": "https://247wallst.com/investing/2026/12/10/trump-says-the-fed-is-doing-everything-possible-to-kill-the-economy/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T14:22:11+00:00"
+    },
+    {
+      "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
+      "summary": "The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.",
+      "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-10T14:17:00+00:00"
+    },
+    {
+      "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Fed's Interest Rate Hike",
+      "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.4% and the actively tr",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141618662.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T14:16:18+00:00"
+    },
+    {
+      "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+      "summary": "Stock futures are lower across the board this morning. Broadcom posts an amazing quarter.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/10/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-10T14:16:14+00:00"
+    },
+    {
+      "title": "Stock Market Today: Dow Sells Off 600 Points On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+      "summary": "The Dow Jones index sells off 600 points Thursday on the CPI inflation report. Broadcom and Nvidia are key movers.",
+      "link": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-sells.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T14:10:46+00:00"
+    },
+    {
+      "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+      "summary": "The Swiss National Bank held its key interest rate at 0% in its final monetary policy decision of 2026.",
+      "link": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-10T14:05:17+00:00"
+    },
+    {
+      "title": "If You Invested $10,000 Alongside Warren Buffett in Moody’s in 2000, You’d Have This Much Today",
+      "summary": "Berkshire got its Moody's stake through a corporate breakup, then held it for more than 25 years. The long-term payoff dwarfs the market, but recent years tell a different story, and one weak quarter has the bulls rethinking.",
+      "link": "https://247wallst.com/investing/2026/12/10/if-you-invested-10000-alongside-warren-buffett-in-moodys-in-2000-youd-have-this-much-today/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T13:52:38+00:00"
+    },
+    {
+      "title": "As Congress grills Nvidia’s CEO, these lawmakers are estimated to be the biggest owners of the company’s stock",
+      "summary": "Some U.S. representatives and senators have holdings worth millions of dollars in the chip company.",
+      "link": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-10T13:46:00+00:00"
+    },
+    {
+      "title": "Gold failed as a safe haven in 2026 — Morgan Stanley still calls it the top commodity pick for 2027",
+      "summary": "Central bank buying, cleaner positioning and government debt concerns all favor gold, say Morgan Stanley commodity strategists.",
+      "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-10T13:45:00+00:00"
+    },
+    {
+      "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
+      "summary": "Follow along as CNBC highlights the biggest moves in the stock market.",
+      "link": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-10T13:34:15+00:00"
+    },
+    {
+      "title": "Split $1 Million Across These 3 REIT ETFs and Collect an Average of $2,680 a Month",
+      "summary": "REIT funds finally beat the S&P 500 this year, but a five-year look reveals a gap that should give income seekers pause. Even the paychecks arrive in lopsided quarterly chunks, and one spring check can leave you short.",
+      "link": "https://247wallst.com/investing/etf/2026/12/10/split-1-million-across-these-3-reit-etfs-and-collect-an-average-of-2680-a-month/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-10T13:33:11+00:00"
+    },
+    {
+      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+      "summary": "“He was with a man in a black suit, asking her to sign a document.”",
+      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-10T13:30:00+00:00"
+    }
+  ]
+}
