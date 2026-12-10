@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Nvidia, AMD, and now Broadcom show how much demand there is just to run AI",
+    "summary": "Broadcom's (AVGO) earnings report is the latest from a chipmaker to show why a slowdown at the frontier may matter less than investors feared. There's already plenty of demand for inference, the computing that happens when an already-trained model runs to answer a chatbot question or help fix someone's code.",
+    "link": "https://finance.yahoo.com/technology/article/nvidia-amd-and-now-broadcom-show-how-much-demand-there-is-just-to-run-ai-144521547.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-10T14:45:21+00:00",
+    "tickers": [
+      "NVDA",
+      "AMD",
+      "AVGO"
+    ],
+    "score": 15
+  },
+  {
+    "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+    "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+    "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+    "source": "TechCrunch",
+    "published": "2026-12-09T17:47:47+00:00",
+    "tickers": [
+      "AAPL",
+      "GOOGL",
+      "META"
+    ],
+    "score": 13
+  },
+  {
+    "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+    "summary": "The Gemini AI \"minis\" agents work across Microsoft 365 and Slack, and Google will support models from OpenAI and Anthropic alongside its own models.",
+    "link": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+    "source": "Tech",
+    "published": "2026-12-09T17:40:51+00:00",
+    "tickers": [
+      "MSFT",
+      "GOOGL",
+      "AMZN"
+    ],
+    "score": 13
+  },
+  {
+    "title": "Cathie Wood makes a $10.8 million bet on AMD as she trims Nvidia",
+    "summary": "ARK Invest increases its exposure to AMD, Rocket Lab and Tesla while reducing holdings in Nvidia and other technology companies.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-makes-10-8-142844407.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-10T14:28:44+00:00",
+    "tickers": [
+      "NVDA",
+      "TSLA",
+      "AMD"
+    ],
+    "score": 12
+  },
+  {
+    "title": "Generative AI Server Market Forecast to Grow from $79.81 Billion (2026) to $204.75 Billion by 2030, Profiling NVIDIA, Dell Technologies, Super Micro Computer, Lenovo & 19 Other Key Players",
+    "summary": "Large language model training, specialized AI accelerators and cloud infrastructure investment are driving demand, with North America the dominant region in 2025 and Asia-Pacific expected to record rapid growth through 2030.Dublin, Dec. 10, 2026 (GLOBE NEWSWIRE) -- \"Generative Artificial Intelligence (AI) Server Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. Generative AI Server Market to Reach $204.75 Billion by 2030 as Cloud and AI Infrastructure Investments Ac",
+    "link": "https://finance.yahoo.com/technology/ai/articles/generative-ai-server-market-forecast-144200510.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-10T14:42:00+00:00",
+    "tickers": [
+      "NVDA",
+      "SMCI"
+    ],
+    "score": 11
+  },
+  {
+    "title": "Nscale pauses West Virginia data center, awaiting Nvidia credit backstop",
+    "summary": "The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss Neocloud company Nscale pausing construction of a West Virginia data center meant to support Anthropic (ANT) as financing has not been fully secured and a credit backstop from Nvidia (NVDA) is pending.",
+    "link": "https://finance.yahoo.com/video/nscale-pauses-west-virginia-data-center-awaiting-nvidia-credit-backstop-142945933.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-10T14:29:45+00:00",
+    "tickers": [
+      "NVDA",
+      "AMZN"
+    ],
+    "score": 11
+  },
+  {
+    "title": "Nvidia’s Software Moat Is Eroding, Says AWS CEO, as Amazon’s Chips Beat Blackwell on Cost Efficiency",
+    "summary": "Amazon Web Services CEO Matt Garman says switching from Nvidia (NASDAQ:NVDA) to rival AI chips is becoming much easier, potentially threatening Nvidia’s ability to charge premium prices. Garman said Wednesday on the Big Technology Podcast that adapting AI models to...",
+    "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64030201/nvidia-software-moat-amazon-ai-chips?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-10T14:22:42+00:00",
+    "tickers": [
+      "NVDA",
+      "AMZN"
+    ],
+    "score": 11
+  },
+  {
+    "title": "AI-Powered Personalized Learning and EdTech Tutoring Platforms Market Forecast to Grow from $10.03 Billion (2026) to $23.42 Billion by 2030, Profiling Alphabet, Microsoft, Pearson & 22 Other Key Players",
+    "summary": "Demand for personalized learning, intelligent tutoring systems and learning analytics is driving adoption across schools, universities and enterprises, with North America dominant in 2025 and Asia-Pacific forecast to grow fastest.Dublin, Dec. 10, 2026 (GLOBE NEWSWIRE) -- \"Artificial Intelligence (AI)-Powered Personalized Learning And Education Technology (EdTech) Tutoring Platforms Market Global Report 2026\" has been added to ResearchAndMarkets.com's offering. AI-Powered Personalized Learning an",
+    "link": "https://finance.yahoo.com/technology/ai/articles/ai-powered-personalized-learning-edtech-144300721.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-10T14:43:00+00:00",
+    "tickers": [
+      "MSFT",
+      "GOOGL"
+    ],
+    "score": 10
+  }
+]
