@@ -1,0 +1,98 @@
+[
+  {
+    "title": "Super Micro Falls 4% as Nvidia Will Own Systems “for Their Entire Useful Life”",
+    "summary": "Key TakeawaysSuper Micro shares fell 4% after Jensen Huang said Nvidia will keep owning systems it supplies to some regional cloud providers. Super Micro booked 70.",
+    "link": "https://www.tikr.com/blog/super-micro-falls-4-as-nvidia-will-own-systems-for-their-entire-useful-life?ref=yahoofinance&tlnk=yf-261211-3jmrpr84&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-11T15:20:24+00:00",
+    "tickers": [
+      "NVDA",
+      "SMCI"
+    ],
+    "score": 11
+  },
+  {
+    "title": "Stock Market Tumbles Amid Hawkish Fed, Nvidia Woes; Tesla Dives As SpaceX Talks End: Weekly Review",
+    "summary": "The stock market suffered sharp, damaging losses on a hawkish Fed rate outlook along with Nvidia and other AI woes. Tesla-SpaceX merger talks ended.",
+    "link": "https://finance.yahoo.com/m/915a284a-6ae1-31b2-ac39-a59f0e578abf/stock-market-tumbles-amid.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-11T15:35:29+00:00",
+    "tickers": [
+      "NVDA",
+      "TSLA"
+    ],
+    "score": 10
+  },
+  {
+    "title": "Why AMD's biggest AI customers could become a problem",
+    "summary": "AMD stock has roughly doubled in 2026, but OpenAI’s stalled sales show how much a few buyers could affect its growth.",
+    "link": "https://www.thestreet.com/investing/stocks/why-amd-biggest-ai-customers-could-become-a-problem?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-11T15:17:00+00:00",
+    "tickers": [
+      "MSFT",
+      "AMD"
+    ],
+    "score": 10
+  },
+  {
+    "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+    "summary": "Bills to block AI chips from Nvidia and AMD being sold to China are stuck as Congress struggles to pass defense bill.",
+    "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+    "source": "Tech",
+    "published": "2026-12-10T21:36:33+00:00",
+    "tickers": [
+      "NVDA",
+      "AMD"
+    ],
+    "score": 10
+  },
+  {
+    "title": "Anthropic CEO Takes Aim at Nvidia CEO With Stark AI Warning",
+    "summary": "The AI spending boom faces a growing technological dilemma.",
+    "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-takes-aim-nvidia-151830533.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-11T15:18:30+00:00",
+    "tickers": [
+      "NVDA",
+      "AMZN"
+    ],
+    "score": 9
+  },
+  {
+    "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+    "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "source": "TechCrunch",
+    "published": "2026-12-11T07:41:20+00:00",
+    "tickers": [
+      "META",
+      "AMD"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+    "summary": "A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.",
+    "link": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+    "source": "Tech",
+    "published": "2026-12-11T02:39:55+00:00",
+    "tickers": [
+      "NVDA",
+      "SMCI"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Instinct brings its AI agent to Google Messages with RCS support",
+    "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+    "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+    "source": "TechCrunch",
+    "published": "2026-12-10T16:39:55+00:00",
+    "tickers": [
+      "GOOGL",
+      "AMD"
+    ],
+    "score": 9
+  }
+]
