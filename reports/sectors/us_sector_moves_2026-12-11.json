@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 116.48,
+      "previous_close": 114.36000061035156,
+      "change_pct": 1.8537944896237946,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 111.075,
+      "previous_close": 109.52999877929688,
+      "change_pct": 1.4105735761180016,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 50.45,
+      "previous_close": 49.75,
+      "change_pct": 1.407035175879412,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 164.63,
+      "previous_close": 162.4600067138672,
+      "change_pct": 1.3357092185492192,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 43.92,
+      "previous_close": 43.369998931884766,
+      "change_pct": 1.268160206734259,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 155.79,
+      "previous_close": 154.1999969482422,
+      "change_pct": 1.0311304041669356,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 180.94,
+      "previous_close": 179.63999938964844,
+      "change_pct": 0.7236699035674032,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 90.375,
+      "previous_close": 89.91000366210938,
+      "change_pct": 0.5171797563685132,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 54.875,
+      "previous_close": 54.66999816894531,
+      "change_pct": 0.37498049738573513,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 42.624,
+      "previous_close": 42.880001068115234,
+      "change_pct": -0.597017401442157,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 59.08,
+      "previous_close": 61.790000915527344,
+      "change_pct": -4.385824365389102,
+      "as_of": "2026-12-11"
+    }
+  ],
+  "news": [
+    {
+      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+      "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-11T15:49:38+00:00"
+    },
+    {
+      "title": "Nasdaq rises as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
+      "summary": "The artificial intelligence trade came under pressure again on Thursday, with Nvidia losing more than 5%.",
+      "link": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-11T15:49:15+00:00"
+    },
+    {
+      "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+      "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
+      "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-11T15:47:00+00:00"
+    },
+    {
+      "title": "Stocks making the biggest moves Friday: AppLovin, Stitch Fix, RH & more",
+      "summary": "Follow along as CNBC highlights the biggest stock market moves of the day.",
+      "link": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-11T15:41:27+00:00"
+    },
+    {
+      "title": "IBM's big quantum leap is taking shape, and could occur quicker than imagined",
+      "summary": "Wall Street came away with a constructive financial framework following IBM's investor day, but the company still needs execute its plans.",
+      "link": "https://www.cnbc.com/2026/12/11/ibms-big-quantum-leap-is-taking-shape-and-could-occur-quicker-than-imagined.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-11T15:31:02+00:00"
+    },
+    {
+      "title": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
+      "summary": "“I have a $700,000 investment account.”",
+      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-11T15:30:00+00:00"
+    },
+    {
+      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-11T15:30:00+00:00"
+    },
+    {
+      "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+      "summary": "Football lovers are using the third quarter of the year to plug back into TV — and overturn historical cord-cutting trends.",
+      "link": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-11T15:18:52+00:00"
+    },
+    {
+      "title": "Is It Too Late to Buy the Invesco QQQ? Here's What History Actually Shows.",
+      "summary": "Has the QQQ already bottomed out from its peak?",
+      "link": "https://www.fool.com/investing/2026/12/11/is-it-too-late-to-buy-the-invesco-qqq-heres-what-history-actually-shows/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T15:05:02+00:00"
+    },
+    {
+      "title": "The S&P 500 just had its worst day of 2026 by one measure. What it means for investors",
+      "summary": "Just 29 S&P 500 stocks were left in positive territory after Thursday's massive rout.",
+      "link": "https://www.cnbc.com/2026/12/11/sp-500-market-breadth-selloff.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-11T14:57:39+00:00"
+    },
+    {
+      "title": "Value investing has a huge lead over growth stocks in 2026 market. Is there still time to make a shift?",
+      "summary": "The multi-year run for growth stocks has ended in 2026. Is value investing back in a way that should stick with investors?",
+      "link": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-11T14:56:56+00:00"
+    },
+    {
+      "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
+      "summary": "There are a few things to watch for when you are the beneficiary of a Roth.",
+      "link": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-11T14:55:00+00:00"
+    },
+    {
+      "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+      "summary": "House Intelligence Committee member Rep. Josh Gottheimer said he was concerned about Nvidia's chips being in compliance with U.S. export controls.",
+      "link": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-11T14:46:51+00:00"
+    },
+    {
+      "title": "Trump Media’s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal.",
+      "summary": "Truth Social’s parent company on Monday will hold a shareholder vote on a merger with a nuclear-fusion company.",
+      "link": "https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-11T14:46:00+00:00"
+    },
+    {
+      "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+      "summary": "Nicky Hilton Rothschild has apologized for complaining about her nanny’s order in ‘lobster salad gate.’ It still raises the question: how should you handle lunch with your boss?",
+      "link": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-11T14:39:00+00:00"
+    },
+    {
+      "title": "Senate set to take up funding bill, hours before government shutdown deadline",
+      "summary": "House and Senate Republicans had been at odds over whether to include additional priorities, like the NDAA and the farm bill, in the funding package.",
+      "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-11T14:32:17+00:00"
+    },
+    {
+      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-11T14:30:00+00:00"
+    },
+    {
+      "title": "Who is Gadi Eisenkot, Israel’s new prime minister?",
+      "summary": "Former military chief Gadi Eisenkot is Israel’s new prime minister, replacing Benjamin Netanyahu after a narrow Knesset vote.",
+      "link": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-11T14:28:19+00:00"
+    },
+    {
+      "title": "Sector Update: Energy Stocks Fall Premarket Friday",
+      "summary": "Energy stocks were falling premarket Friday, with the State Street Energy Select Sector SPDR ETF (XL",
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-fall-premarket-142507468.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T14:25:07+00:00"
+    },
+    {
+      "title": "Pre-Markets Fight for Gains After Big Thursday Selloff",
+      "summary": "Concerns over AI buildouts in general and NVIDIA in specific helped stock holders sell - sell - sell yesterday.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pre-markets-fight-gains-big-142300088.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-11T14:23:00+00:00"
+    }
+  ]
+}
