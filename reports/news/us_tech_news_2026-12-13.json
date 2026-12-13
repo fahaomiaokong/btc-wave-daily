@@ -1,0 +1,104 @@
+[
+  {
+    "title": "Nvidia, Microsoft Reportedly Rally Big Tech to Fight Washington’s Potential Open-Weight AI Crackdown: ‘Too Much Money on the Line’",
+    "summary": "Quick Read Nvidia and Microsoft are reportedly coordinating a lobbying campaign with Meta, Amazon, AMD and other tech companies to oppose potential restrictions on open-weight AI models. The group is concerned that proposed AI safety requirements, including potential kill switches,...",
+    "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-microsoft-reportedly-rally-big-123005853.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-13T12:30:05+00:00",
+    "tickers": [
+      "NVDA",
+      "MSFT",
+      "AMZN",
+      "META",
+      "AMD"
+    ],
+    "score": 21
+  },
+  {
+    "title": "“We Are Currently in a Bubble,” Says Former SEC Chair Gary Gensler. Microsoft’s Stock Is More at Risk Than Its Business",
+    "summary": "Key TakeawaysFormer SEC Chair Gary Gensler says the market is in an AI bubble, and that Microsoft, Alphabet and Meta may hold up as businesses even if their stocks don’t. Microsoft’s business backs up that split, with analysts expecting normalized EPS to climb to $30.",
+    "link": "https://www.tikr.com/blog/we-are-currently-in-a-bubble-says-former-sec-chair-gary-gensler-microsofts-stock-is-more-at-risk-than-its-business?ref=yahoofinance&tlnk=yf-261213-77rx77hp&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-13T12:27:44+00:00",
+    "tickers": [
+      "MSFT",
+      "GOOGL",
+      "META"
+    ],
+    "score": 17
+  },
+  {
+    "title": "Opinion: AI Business Will “Move to the Bigger Companies,” per Alex Kantrowitz. Amazon, Alphabet and Microsoft Take the Spoils",
+    "summary": "Key TakeawaysNscale paused the campus behind its $45 billion Anthropic deal until it lines up financing, and neocloud stocks like CoreWeave fell. Alex Kantrowitz expects much of the neoclouds’ business to move to Amazon, Alphabet and Microsoft, and the numbers back him up.",
+    "link": "https://www.tikr.com/blog/opinion-ai-business-will-move-to-the-bigger-companies-per-alex-kantrowitz-amazon-alphabet-and-microsoft-take-the-spoils?ref=yahoofinance&tlnk=yf-261213-mrj2jc2j&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-13T13:21:04+00:00",
+    "tickers": [
+      "MSFT",
+      "GOOGL",
+      "AMZN"
+    ],
+    "score": 16
+  },
+  {
+    "title": "Dow Jones Futures Due For Damaged Market With Oracle, Micron Earnings Ahead",
+    "summary": "Tech stocks bounced Friday but it was an ugly market week. Anthropic and Meta lead seven strong stocks. Oracle and Micron earnings loom.",
+    "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-due-for.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-13T13:32:04+00:00",
+    "tickers": [
+      "AMZN",
+      "META",
+      "ORCL"
+    ],
+    "score": 15
+  },
+  {
+    "title": "What OpenAI's Revenue Shortfall Means for Amazon and Alphabet",
+    "summary": "One cloud giant is both an investor and a landlord to the stalling AI lab.",
+    "link": "https://www.fool.com/investing/2026/12/13/what-openai-revenue-shortfall-means-for-amazon-and-alphabet/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-13T12:25:01+00:00",
+    "tickers": [
+      "MSFT",
+      "GOOGL",
+      "AMZN"
+    ],
+    "score": 15
+  },
+  {
+    "title": "Anthropic Has Committed at Least $121.3 Billion to Google Cloud. That’s Great News for Alphabet",
+    "summary": "Key TakeawaysIn its IPO filing, Anthropic commits to spend at least $121. 3 billion on Google Cloud through July 2033.",
+    "link": "https://www.tikr.com/blog/anthropic-has-committed-at-least-121-3-billion-to-google-cloud-thats-great-news-for-alphabet?ref=yahoofinance&tlnk=yf-261213-rqcwxmf5&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-13T13:07:20+00:00",
+    "tickers": [
+      "GOOGL",
+      "AMZN"
+    ],
+    "score": 10
+  },
+  {
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+    "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "source": "TechCrunch",
+    "published": "2026-12-12T18:00:00+00:00",
+    "tickers": [
+      "MSFT",
+      "AMZN"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Opinion: Chips Will “Beat the S&P 500” Over Any 2 to 5 Years, per Adam Parker. Time to Buy Nvidia?",
+    "summary": "Key TakeawaysAdam Parker of Trivariate Research said he “couldn’t be more confident” chip stocks will beat the S&P 500 over any two- to five-year stretch. Nvidia traded at 8.",
+    "link": "https://www.tikr.com/blog/opinion-chips-will-beat-the-sp-500-over-any-2-to-5-years-per-adam-parker-time-to-buy-nvidia?ref=yahoofinance&tlnk=yf-261213-98c2xgwj&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-13T13:06:08+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 8
+  }
+]
