@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 110.98,
+      "previous_close": 109.52999877929688,
+      "change_pct": 1.3238393470859755,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 156.07,
+      "previous_close": 154.1999969482422,
+      "change_pct": 1.2127127683313033,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 115.27,
+      "previous_close": 114.36000061035156,
+      "change_pct": 0.7957322357394769,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 163.53,
+      "previous_close": 162.4600067138672,
+      "change_pct": 0.6586195013627894,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 43.57,
+      "previous_close": 43.369998931884766,
+      "change_pct": 0.46115073331993717,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 49.86,
+      "previous_close": 49.75,
+      "change_pct": 0.22110552763818792,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 179.46,
+      "previous_close": 179.63999938964844,
+      "change_pct": -0.10020006137830828,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 54.31,
+      "previous_close": 54.66999816894531,
+      "change_pct": -0.6584931059130716,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 89.28,
+      "previous_close": 89.91000366210938,
+      "change_pct": -0.7007047452439075,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 41.81,
+      "previous_close": 42.880001068115234,
+      "change_pct": -2.4953382496785026,
+      "as_of": "2026-12-11"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 58.82,
+      "previous_close": 61.790000915527344,
+      "change_pct": -4.806604420653127,
+      "as_of": "2026-12-11"
+    }
+  ],
+  "news": [
+    {
+      "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+      "summary": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
+      "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-13T13:40:54+00:00"
+    },
+    {
+      "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+      "summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
+      "link": "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-13T13:37:55+00:00"
+    },
+    {
+      "title": "A surprising boost: How receivables factoring helped turn Celestica’s cash flow positive",
+      "summary": "Celestica had $700.8 million of sold receivables outstanding at the end of Q3, creating a sizable cash-flow tailwind that investors should understand.",
+      "link": "https://www.cnbc.com/2026/12/13/celestica-cash-flow-receivables.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-13T13:33:42+00:00"
+    },
+    {
+      "title": "Real estate stocks are outperforming the S&P 500. These are Morgan Stanley's top picks",
+      "summary": "Morgan Stanley sees more upside ahead for these real estate investment trusts.",
+      "link": "https://www.cnbc.com/2026/12/13/morgan-stanley-top-reit-plays.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-13T13:30:56+00:00"
+    },
+    {
+      "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+      "summary": "Democrats have homed in on Trump and his family's financial dealings, including the president's unprecedented volume of stock trades.",
+      "link": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-13T13:00:01+00:00"
+    },
+    {
+      "title": "AI is changing how shoppers find gifts this holiday season",
+      "summary": "As more consumers shop using artificial intelligence, it's changing the way they're interacting with retailers and their products.",
+      "link": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-13T13:00:01+00:00"
+    },
+    {
+      "title": "Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’",
+      "summary": "What exactly happens in your brain when you ask \"Chat\" for help, even with simple tasks like what to wear? Cognitive neuroscientist Adam Green has some answers.",
+      "link": "https://www.cnbc.com/make-it/2026/12/13/ai-chatbots-brain-creativity.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-13T13:00:01+00:00"
+    },
+    {
+      "title": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 13",
+      "summary": "The blast sent a ball of flame and a mushroom cloud high into the night sky, images on social media showed.",
+      "link": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-13T12:38:21+00:00"
+    },
+    {
+      "title": "Republicans win 2 Louisiana runoffs, the last House contests of the midterms",
+      "summary": "The runoffs were triggered because no candidate won a majority of the vote in November, when candidates from all parties appeared on the same ballot.",
+      "link": "https://www.cnbc.com/2026/12/13/republicans-louisiana-runoffs-midterms.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-13T11:30:42+00:00"
+    },
+    {
+      "title": "Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal",
+      "summary": "In a post on X, Zelenskyy wrote that he had a 50-minute conversation with Trump and had accepted holiday ceasefires proposed by the U.S. president.",
+      "link": "https://www.cnbc.com/2026/12/13/trump-on-eve-of-g20-summit-urges-zelenskyy-to-agree-to-peace-deal.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-13T09:51:57+00:00"
+    },
+    {
+      "title": "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports",
+      "summary": "The companies are discussing a sweetened deal compared with AstraZeneca's $10 billion October offer to buy Rhythm, the newspaper reported.",
+      "link": "https://www.cnbc.com/2026/12/13/astrazeneca-nears-deal-to-buy-obesity-drugmaker-for-10-billion-ft.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-13T08:50:28+00:00"
+    },
+    {
+      "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
+      "summary": "Canadian Prime Minister Mark Carney said the two sides have completed negotiations on a deal that will eliminate or reduce tariffs on 95% of bilateral trade.",
+      "link": "https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-13T07:50:02+00:00"
+    },
+    {
+      "title": "How Is Delta Air Lines' Stock Performance Compared to Other Industrial Stocks?",
+      "summary": "As Delta Air Lines has outpaced its industry peers over the past year, Wall Street analysts maintain a strongly optimistic outlook on the stock’s prospects.",
+      "link": "https://www.barchart.com/story/news/9262438/how-is-delta-air-lines-stock-performance-compared-to-other-industrial-stocks?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-13T06:07:28+00:00"
+    },
+    {
+      "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+      "summary": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
+      "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-13T06:00:01+00:00"
+    },
+    {
+      "title": "Auto industry slump gives booming defense sector a hiring boost",
+      "summary": "Germany’s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC.",
+      "link": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-13T06:00:01+00:00"
+    },
+    {
+      "title": "Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration",
+      "summary": "Vance also used the speech to rail against socialism and Democrats calling for higher taxes on wealthier Americans to boost the social safety net.",
+      "link": "https://www.cnbc.com/2026/12/12/trump-vance-g20-leaders-summit.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-12T23:51:51+00:00"
+    },
+    {
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-12T23:00:00+00:00"
+    },
+    {
+      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-12T22:45:00+00:00"
+    },
+    {
+      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+      "summary": "“I finally decided on two separate brokerage accounts.”",
+      "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-12T22:30:00+00:00"
+    },
+    {
+      "title": "Trump signs funding bill to avoid government shutdown",
+      "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
+      "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-12T22:01:53+00:00"
+    }
+  ]
+}
