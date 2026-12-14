@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 158.0,
+      "previous_close": 156.07000732421875,
+      "change_pct": 1.2366198405898032,
+      "as_of": "2026-12-14"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 42.22,
+      "previous_close": 41.810001373291016,
+      "change_pct": 0.9806233275345022,
+      "as_of": "2026-12-14"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 43.925,
+      "previous_close": 43.56999969482422,
+      "change_pct": 0.814781518619001,
+      "as_of": "2026-12-14"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 116.2,
+      "previous_close": 115.2699966430664,
+      "change_pct": 0.8068043584779083,
+      "as_of": "2026-12-14"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 58.965,
+      "previous_close": 58.81999969482422,
+      "change_pct": 0.2465153109964202,
+      "as_of": "2026-12-14"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 54.415,
+      "previous_close": 54.310001373291016,
+      "change_pct": 0.19333202735034583,
+      "as_of": "2026-12-14"
+    },
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 111.06,
+      "previous_close": 110.9800033569336,
+      "change_pct": 0.07208203338138208,
+      "as_of": "2026-12-14"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 89.27,
+      "previous_close": 89.27999877929688,
+      "change_pct": -0.011199349724000385,
+      "as_of": "2026-12-14"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 163.13,
+      "previous_close": 163.52999877929688,
+      "change_pct": -0.2446026920337241,
+      "as_of": "2026-12-14"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 178.95,
+      "previous_close": 179.4600067138672,
+      "change_pct": -0.2841896215240669,
+      "as_of": "2026-12-14"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 49.701,
+      "previous_close": 49.86000061035156,
+      "change_pct": -0.3188941203473461,
+      "as_of": "2026-12-14"
+    }
+  ],
+  "news": [
+    {
+      "title": "Nasdaq climbs nearly 1% as tech stocks rebound from last week’s rout led by Anthropic: Live updates",
+      "summary": "The 30-stock Dow dropped 3.5% last week, clocking its second straight weekly decline. The S&P 500 also posted back-to-back weekly losses, sliding 3.2%.",
+      "link": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-14T14:59:27+00:00"
+    },
+    {
+      "title": "Should you add gold to your portfolio in 2027?",
+      "summary": "A strong dollar and higher interest rates can weigh on gold prices. Here’s what investors should consider before adding gold to their portfolios.",
+      "link": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-14T14:58:23+00:00"
+    },
+    {
+      "title": "Inside Marc Benioff’s race to save Salesforce from existential software doom",
+      "summary": "‘We are bigger and better’: As the AI labs threaten traditional enterprise software, Benioff is reshaping his business.",
+      "link": "https://www.marketwatch.com/story/inside-marc-benioffs-race-to-save-salesforce-from-existential-software-doom-822cb488?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-14T14:55:00+00:00"
+    },
+    {
+      "title": "Tech stocks triggered a signal that could mean more selling into year-end, BTIG says",
+      "summary": "It’ll likely get worse for tech before it gets better.",
+      "link": "https://www.cnbc.com/2026/12/14/tech-stocks-triggered-a-signal-that-could-mean-more-selling-into-year-end-btig-says.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-14T14:52:23+00:00"
+    },
+    {
+      "title": "Stock Market Today: Dow Wavers; Anthropic Falls Ahead Of IPO Lockup Expiration (Live Coverage)",
+      "summary": "The Dow Jones index wavers Monday, as Anthropic stock pulls back before its IPO lockup expiration.",
+      "link": "https://finance.yahoo.com/m/32c1ddf2-7aa5-3449-a8c2-a2e159308967/stock-market-today%3A-dow.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T14:46:30+00:00"
+    },
+    {
+      "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
+      "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
+      "link": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-14T14:44:39+00:00"
+    },
+    {
+      "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+      "summary": "CNBC is now accepting nominations for its 15th annual Disruptor 50 list.",
+      "link": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-14T14:40:55+00:00"
+    },
+    {
+      "title": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
+      "summary": "The Nasdaq-100 has done this before — and it meant a selloff each time.",
+      "link": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-14T14:38:00+00:00"
+    },
+    {
+      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "summary": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
+      "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-14T14:35:08+00:00"
+    },
+    {
+      "title": "Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next",
+      "summary": "Bitcoin's fragile bounce just ran into geopolitical headlines, a hawkish Fed, and a quantum scare, while sentiment sits near rock bottom. A handful of data points this week could decide whether buyers hold the line or flee again.",
+      "link": "https://247wallst.com/investing/2026/12/14/bitcoin-btc-usd-today-whats-driving-the-cryptocurrencys-price-and-what-investors-should-watch-next-2/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T14:30:51+00:00"
+    },
+    {
+      "title": "XLC ETF Owners: What Followed Past Days Like Today?",
+      "summary": "The State Street Communication Services Select Sector SPDR ETF (XLC) holds the companies behind search, social media, entertainment and phone networks. Counting dividends, it sits about 7% below its highest close of the past 12 months, after rising about 2% over the past month. Nine times before, since mid-2019, it stood about as far below its high after a similar month. Those earlier cases did better than the fund's usual record, but there are few of them, they overlap, and none came at the sta",
+      "link": "https://www.trefis.com/stock/xlc/articles/634711/xlc-etf-owners-what-followed-past-days-like-today/2026-12-14?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T14:28:06+00:00"
+    },
+    {
+      "title": "Bristol Myers' next blockbuster hopes dented by stroke drug trial failure",
+      "summary": "Bristol ⁠Myers ​Squibb said on Monday its experimental blood thinner, milvexian, failed in a late-stage trial to prevent repeat strokes better than a placebo.",
+      "link": "https://www.cnbc.com/2026/12/14/bristol-myers-jj-drug-fails-to-prevent-repeat-strokes-in-late-stage-trial.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-14T14:23:20+00:00"
+    },
+    {
+      "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+      "summary": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
+      "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-14T14:21:00+00:00"
+    },
+    {
+      "title": "Russell 2000 Today: What Small-Cap Investors Need to Know Before the Opening Bell",
+      "summary": "A Fed rate hike sent small caps tumbling, yet the Russell 2000 still beats the big names this year. One factor on company balance sheets may decide which small caps survive the Fed's next moves.",
+      "link": "https://247wallst.com/investing/2026/12/14/russell-2000-today-what-small-cap-investors-need-to-know-before-the-opening-bell-3/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T14:17:56+00:00"
+    },
+    {
+      "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
+      "summary": "Futures are modestly in the green, pointing to a higher open after last week's rough ride.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-14T14:15:49+00:00"
+    },
+    {
+      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+      "summary": "After the worst December start since 2018, Wall Street is waiting on one software giant's earnings tonight. Oracle's stock is down nearly half this year, and its numbers could decide whether the AI trade steadies or cracks again.",
+      "link": "https://247wallst.com/investing/2026/12/14/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-8/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T14:15:46+00:00"
+    },
+    {
+      "title": "Sector Update: Energy Stocks Mostly Higher Pre-Bell Monday",
+      "summary": "Energy stocks were mostly higher pre-bell Monday, with the Energy Select Sector SPDR Fund (XLE) up 0",
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mostly-higher-141512798.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T14:15:12+00:00"
+    },
+    {
+      "title": "1 Simple Idea To Cut The Deficit 30%. The Catch: 2072",
+      "summary": "For questions about this article or underlying research, email help@trefis.com.",
+      "link": "https://www.trefis.com/stock/spy/articles/634434/1-simple-idea-to-cut-the-deficit-30-the-catch-2072/2026-12-14?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T13:56:38+00:00"
+    },
+    {
+      "title": "Does The $2.1 Trillion Deficit Make Inflation Worse?",
+      "summary": "For questions about this article or underlying research, email help@trefis.com.",
+      "link": "https://www.trefis.com/stock/spy/articles/634432/does-the-2-1-trillion-deficit-make-inflation-worse/2026-12-14?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-14T13:54:25+00:00"
+    },
+    {
+      "title": "Apple has more room to run as resilient iPhone demand overcomes sluggish smartphone market",
+      "summary": "Apple will benefit even as the wider market for smartphone sales shows signs of slowing down in 2027, according to Citigroup.",
+      "link": "https://www.cnbc.com/2026/12/14/apple-to-gain-as-resilient-iphone-demand-overcomes-sluggish-smartphone-sales.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-14T13:49:49+00:00"
+    }
+  ]
+}
