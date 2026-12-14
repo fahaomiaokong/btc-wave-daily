@@ -1,0 +1,99 @@
+[
+  {
+    "title": "Broadcom Says XPUs Are “Rapidly Gaining Share” From GPUs. AMD Has the Most to Lose",
+    "summary": "Key TakeawaysBroadcom’s AI semiconductor revenue rose 245%, and CEO Hock Tan said its custom XPUs are “rapidly gaining share” from merchant GPUs. AMD has more to lose than Nvidia, since its 2027 growth leans on Helios GPU deals with OpenAI, Meta and Anthropic.",
+    "link": "https://www.tikr.com/blog/broadcom-says-xpus-are-rapidly-gaining-share-from-gpus-amd-has-the-most-to-lose?ref=yahoofinance&tlnk=yf-261214-f3qv5h6w&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-14T14:33:21+00:00",
+    "tickers": [
+      "NVDA",
+      "MSFT",
+      "AMZN",
+      "META",
+      "AMD",
+      "AVGO"
+    ],
+    "score": 27
+  },
+  {
+    "title": "Global AR/VR/MR Market Report 2027-2037: Industry Shifts from VR Headsets to AI Smart Glasses and AR Display Glasses as Meta, Google/Samsung, Apple and Chinese Brands Compete",
+    "summary": "Report forecasts revenue, shipments and prices across 12 end-use industries and five regions, assesses waveguide, display and optics technologies, and profiles 128 companies.Dublin, Dec. 14, 2026 (GLOBE NEWSWIRE) -- \"The Global AR/VR/MR Market 2027-2037\" has been added to ResearchAndMarkets.com's offering. AR, VR and MR Market Outlook Highlights Shift Toward AI Smart Glasses and AR Display Glasses Through 2037 The report provides a comprehensive assessment of the global augmented reality, virtua",
+    "link": "https://finance.yahoo.com/technology/articles/global-ar-vr-mr-market-144100666.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-14T14:41:00+00:00",
+    "tickers": [
+      "AAPL",
+      "GOOGL",
+      "META"
+    ],
+    "score": 14
+  },
+  {
+    "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+    "summary": "Nvidia cutting its forecast for 2027 revenue growth from 75% to between 55% and 60% could reset investor expectations and help the chip stocks find a bottom.",
+    "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+    "source": "Tech",
+    "published": "2026-12-14T06:49:05+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 12
+  },
+  {
+    "title": "Oracle and Anthropic divide the tech trade",
+    "summary": "The AI trade is in focus as the G20 meets to discuss tech safety",
+    "link": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html",
+    "source": "Tech",
+    "published": "2026-12-14T11:49:05+00:00",
+    "tickers": [
+      "AMZN",
+      "ORCL"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Outages hit Meta and Microsoft Azure. Neither was a cyberattack.",
+    "summary": "The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss outages at Meta (META) and Microsoft (MSFT) Azure caused by internal glitches and aging infrastructure, as well as the mounting real-world impact.",
+    "link": "https://finance.yahoo.com/video/outages-hit-meta-and-microsoft-azure-neither-was-a-cyberattack-143025704.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-14T14:30:25+00:00",
+    "tickers": [
+      "MSFT",
+      "META"
+    ],
+    "score": 8
+  },
+  {
+    "title": "Why Did Cloudflare Stock Move On Friday?",
+    "summary": "Cloudflare stock fell 6.5% on Friday, December 11. The S&P 500 rose 0.3% the same day. It was Cloudflare's third drop of 5% or more in three sessions. The earnings calendar and S&P's index-change announcements showed nothing for the company from December 8 to December 11, and the other large systems software companies held up far better. So what does Friday's fall tell you about Cloudflare.",
+    "link": "https://www.trefis.com/stock/net/articles/634575/why-did-cloudflare-stock-move-on-friday/2026-12-14?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-14T14:38:37+00:00",
+    "tickers": [
+      "NET"
+    ],
+    "score": 7
+  },
+  {
+    "title": "MNGU Update: Anthropic Exposure Added to the First U.S. MANGOS-Themed Exchange-Traded Product",
+    "summary": "Bank of Montreal (\"BMO\") and REX Shares, LLC (\"REX\") today announced that the newly public Class A common stock of Anthropic, PBC (\"Anthropic\") was added to the NYSE® MANGoS+ Index (the \"Index\") under its Fast Entry rule, effective after the close of trading on December 8, 2026, giving the MicroSectors™ 3× Long MANGOS+ ex Private Companies ETNs due July 31, 2046 (NYSE Arca: MNGU) (the \"ETNs\") exposure to Anthropic for the first time.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/mngu-anthropic-exposure-added-first-143500043.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-14T14:35:00+00:00",
+    "tickers": [
+      "AMZN"
+    ],
+    "score": 7
+  },
+  {
+    "title": "Stock Market Today: Dow Wavers; Anthropic Falls Ahead Of IPO Lockup Expiration (Live Coverage)",
+    "summary": "The Dow Jones index wavers Monday, as Anthropic stock pulls back before its IPO lockup expiration.",
+    "link": "https://finance.yahoo.com/m/32c1ddf2-7aa5-3449-a8c2-a2e159308967/stock-market-today%3A-dow.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-14T14:46:30+00:00",
+    "tickers": [
+      "AMZN"
+    ],
+    "score": 6
+  }
+]
