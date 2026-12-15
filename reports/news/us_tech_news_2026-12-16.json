@@ -1,0 +1,96 @@
+[
+  {
+    "title": "Muse AI now has a Windows app",
+    "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
+    "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+    "source": "The Verge",
+    "published": "2026-12-15T18:46:25+00:00",
+    "tickers": [
+      "MSFT",
+      "AAPL",
+      "META"
+    ],
+    "score": 13
+  },
+  {
+    "title": "Is Broadcom a Smarter AI Chip Bet Than Nvidia Right Now?",
+    "summary": "Broadcom offers faster AI chip growth and a broader business, but at about twice Nvidia's price for each dollar of expected earnings.",
+    "link": "https://www.fool.com/investing/2026/12/15/is-broadcom-a-smarter-ai-chip-bet-than-nvidia-right-now/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-15T19:20:02+00:00",
+    "tickers": [
+      "NVDA",
+      "AVGO"
+    ],
+    "score": 11
+  },
+  {
+    "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+    "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+    "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+    "source": "TechCrunch",
+    "published": "2026-12-15T01:06:42+00:00",
+    "tickers": [
+      "MSFT",
+      "ORCL"
+    ],
+    "score": 10
+  },
+  {
+    "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+    "summary": "Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally.",
+    "link": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-15T19:16:03+00:00",
+    "tickers": [
+      "AMZN"
+    ],
+    "score": 9
+  },
+  {
+    "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+    "summary": "Irregular, a 3-year-old startup at the center of AI testing, sees a major market amid global safety push",
+    "link": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+    "source": "Tech",
+    "published": "2026-12-15T13:30:01+00:00",
+    "tickers": [
+      "MSFT",
+      "AMZN"
+    ],
+    "score": 9
+  },
+  {
+    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+    "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "source": "TechCrunch",
+    "published": "2026-12-15T12:41:58+00:00",
+    "tickers": [
+      "META",
+      "AMD"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+    "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as capital costs are rising.",
+    "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+    "source": "Tech",
+    "published": "2026-12-14T23:51:05+00:00",
+    "tickers": [
+      "ORCL"
+    ],
+    "score": 8
+  },
+  {
+    "title": "Nvidia Dips Below $120 as Polymarket’s ‘AI Bubble Burst’ Odds Hit 86%",
+    "summary": "Nvidia (NASDAQ:NVDA) shares fell as much as 3% to $119.76 Tuesday, slipping below the $121.68 threshold that could decide a Polymarket bet on whether the AI bubble has burst. The dip alone isn’t enough, though. The bet is judged on...",
+    "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64182051/nvidia-ai-bubble-odds?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-15T19:30:07+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 7
+  }
+]
