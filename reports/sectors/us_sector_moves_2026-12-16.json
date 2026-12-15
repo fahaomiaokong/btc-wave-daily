@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 43.791,
+      "previous_close": 43.540000915527344,
+      "change_pct": 0.5764792815682762,
+      "as_of": "2026-12-15"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 153.373,
+      "previous_close": 153.19000244140625,
+      "change_pct": 0.11945789913003768,
+      "as_of": "2026-12-15"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 42.155,
+      "previous_close": 42.150001525878906,
+      "change_pct": 0.011858775658701859,
+      "as_of": "2026-12-15"
+    },
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 108.63,
+      "previous_close": 108.8499984741211,
+      "change_pct": -0.2021116005558765,
+      "as_of": "2026-12-15"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 88.275,
+      "previous_close": 89.05000305175781,
+      "change_pct": -0.8703009828167629,
+      "as_of": "2026-12-15"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 114.38,
+      "previous_close": 115.43000030517578,
+      "change_pct": -0.9096424693751826,
+      "as_of": "2026-12-15"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 53.055,
+      "previous_close": 53.65999984741211,
+      "change_pct": -1.127468969684109,
+      "as_of": "2026-12-15"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 176.325,
+      "previous_close": 178.39999389648438,
+      "change_pct": -1.1631132104681474,
+      "as_of": "2026-12-15"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 159.98,
+      "previous_close": 162.14999389648438,
+      "change_pct": -1.338263322951272,
+      "as_of": "2026-12-15"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 48.265,
+      "previous_close": 49.099998474121094,
+      "change_pct": -1.7006079431167276,
+      "as_of": "2026-12-15"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 57.241,
+      "previous_close": 58.279998779296875,
+      "change_pct": -1.782770763656849,
+      "as_of": "2026-12-15"
+    }
+  ],
+  "news": [
+    {
+      "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+      "summary": "",
+      "link": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-15T19:52:57+00:00"
+    },
+    {
+      "title": "How falling oil prices can take pressure off the Fed and help stocks",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/15/how-falling-oil-prices-can-take-pressure-off-the-fed-and-help-stocks.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-15T19:51:50+00:00"
+    },
+    {
+      "title": "Dow falls 500 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
+      "summary": "Stocks are coming off a losing session, with the Dow Industrials falling almost 500 points on Monday.",
+      "link": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-15T19:48:32+00:00"
+    },
+    {
+      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+      "summary": "“My career was in finance, so I am savvier than many about money.”",
+      "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-15T19:45:00+00:00"
+    },
+    {
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-15T19:39:56+00:00"
+    },
+    {
+      "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
+      "summary": "Every single demographic has increased its use of artificial intelligence in the past year, a new CNBC survey finds",
+      "link": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-15T19:37:12+00:00"
+    },
+    {
+      "title": "Stocks making the biggest moves Tuesday: Nvidia, Oracle, Cloudflare, Kodiak Sciences & more",
+      "summary": "Follow along as CNBC highlights the biggest moves on Wall Street.",
+      "link": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-15T19:31:53+00:00"
+    },
+    {
+      "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
+      "summary": "The final tally of his estate reads much like his investment decisions.",
+      "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-15T19:30:00+00:00"
+    },
+    {
+      "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
+      "summary": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
+      "link": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-15T19:27:27+00:00"
+    },
+    {
+      "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+      "summary": "There is a seven-in-10 chance that the S&P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.",
+      "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-15T19:25:23+00:00"
+    },
+    {
+      "title": "Tesla’s stock gains as investors cheer a big milestone in Europe",
+      "summary": "The approval of assisted-driving software in Europe could improve Tesla’s financials.",
+      "link": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-15T19:24:00+00:00"
+    },
+    {
+      "title": "A blood test that screens for several cancers could soon be covered by Medicare",
+      "summary": "The Galleri test just received approval from the Food and Drug Administration.",
+      "link": "https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-15T19:23:00+00:00"
+    },
+    {
+      "title": "Principal's 401(k) outage shows how retirement savers are 'at the mercy' of their providers—here's what you can do",
+      "summary": "There's little you can do to prevent a 401(k) outage like the one at Principal, but experts say you can take steps to limit the financial fallout.",
+      "link": "https://www.cnbc.com/make-it/2026/12/15/principal-401k-outage-what-to-do.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-15T19:10:30+00:00"
+    },
+    {
+      "title": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes",
+      "summary": "Splitting up core stock market exposure between domestic and world ETFs like Vanguard's VTI and VXUS can lead to tax savings, but don't expect a windfall.",
+      "link": "https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-15T19:09:55+00:00"
+    },
+    {
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
+      "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-15T19:05:34+00:00"
+    },
+    {
+      "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+      "summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
+      "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-15T18:51:00+00:00"
+    },
+    {
+      "title": "WSJ Says Retirees Are 60% in Stocks. It’s Really a Handful of Tech Giants, and 4 of Them Are in Bear Markets",
+      "summary": "Your retirement account may say 60% stocks, but your S&P 500 fund tells a more concentrated story. A handful of tech giants now drive the risk just as withdrawals begin, and the math on a $600,000 balance gets uncomfortable fast.",
+      "link": "https://247wallst.com/investing/2026/12/15/wsj-says-retirees-are-60-in-stocks-its-really-a-handful-of-tech-giants-and-4-of-them-are-in-bear-markets/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T18:41:39+00:00"
+    },
+    {
+      "title": "Sector Update: Financial Stocks Fall Tuesday Afternoon",
+      "summary": "Financial stocks were lower in Tuesday afternoon trading, with the NYSE Financial Index falling 1.5%",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-fall-tuesday-184132719.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T18:41:32+00:00"
+    },
+    {
+      "title": "Sector Update: Energy Stocks Fall Tuesday Afternoon",
+      "summary": "Energy stocks fell Tuesday afternoon with the NYSE Energy Sector Index dropping 1.6% and the State S",
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-fall-tuesday-183907299.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T18:39:07+00:00"
+    },
+    {
+      "title": "Nasdaq-100 Flashes 'Death Cross' Signal. Is It Time To Flee The Stock Market?",
+      "summary": "The Nasdaq 100 index made a \"death cross\" Tuesday, an ominous chart signal.",
+      "link": "https://finance.yahoo.com/m/588b7ec3-d7e5-377b-a3d4-c2bdf8d7237c/nasdaq-100-flashes-%27death.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-15T18:35:43+00:00"
+    }
+  ]
+}
