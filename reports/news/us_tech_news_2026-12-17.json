@@ -1,0 +1,96 @@
+[
+  {
+    "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+    "summary": "The AGs are seeking mandatory independent safety oversight and protections for whistleblowers, among other safety measures.",
+    "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+    "source": "Tech",
+    "published": "2026-12-16T19:15:44+00:00",
+    "tickers": [
+      "MSFT",
+      "GOOGL",
+      "AMZN",
+      "META"
+    ],
+    "score": 17
+  },
+  {
+    "title": "What Could Intel (INTC) Gain From Its AI Packaging And Arizona Fab Moves?",
+    "summary": "Intel (NasdaqGS: INTC) agreed a packaging partnership with Toray Engineering to work on advanced AI chip assembly constraints for major cloud clients. The collaboration targets throughput limits in high bandwidth AI packages that affect deployment schedules for customers such as Google and Microsoft. Intel selected engineering firm Bechtel to complete its Fab 62 manufacturing facility in Arizona as part of its U.S. capacity build out. Intel's Toray packaging collaboration and Bechtel Fab 62...",
+    "link": "https://finance.yahoo.com/technology/ai/articles/could-intel-intc-gain-ai-051250179.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-17T05:12:50+00:00",
+    "tickers": [
+      "MSFT",
+      "GOOGL"
+    ],
+    "score": 12
+  },
+  {
+    "title": "Anthropic in talks to buy $17 bln Nvidia chips- Bloomberg",
+    "summary": "Investing.com-- Anthropic is in talks with lenders to raise $17 billion to buy advanced artificial intelligence chips from Nvidia, Bloomberg reported on Wednesday, citing people familiar with the matter.",
+    "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-talks-buy-17-bln-054520701.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-17T05:45:20+00:00",
+    "tickers": [
+      "NVDA",
+      "AMZN"
+    ],
+    "score": 11
+  },
+  {
+    "title": "Coinbase takes on Wall Street with stock perpetuals",
+    "summary": "Scott Melker discusses Coinbase (COIN) launch of stock perpetual futures for US traders, expanding its offerings to include 57 stocks, including Tesla (TSLA), Nvidia (NVDA), and JPMorgan Chase (JPM), as well as ETFs.\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.",
+    "link": "https://finance.yahoo.com/video/coinbase-takes-wall-street-stock-040000340.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-17T04:00:00+00:00",
+    "tickers": [
+      "NVDA",
+      "TSLA"
+    ],
+    "score": 11
+  },
+  {
+    "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+    "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+    "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+    "source": "Tech",
+    "published": "2026-12-17T01:22:57+00:00",
+    "tickers": [
+      "MSFT",
+      "AMZN"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+    "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "source": "TechCrunch",
+    "published": "2026-12-17T00:21:58+00:00",
+    "tickers": [
+      "MSFT",
+      "AMZN"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Cerebras (CBRS) Shares Take Off 17% as Analyst Goes Bullish",
+    "summary": "Cerebras Systems Inc. (NASDAQ:CBRS) is one of the 10 Stocks Racking Up Double-Digit Gains. Cerebras Systems rallied for a second day on Wednesday, jumping 17.11 percent to close at $127.61 apiece, as investor sentiment was boosted by an investment firm’s bullish coverage for the stock. In a market note, Susquehanna initiated a price target of […]",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/cerebras-cbrs-shares-off-17-042529789.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-17T04:25:29+00:00",
+    "tickers": [],
+    "score": 8
+  },
+  {
+    "title": "Nvidia Stock Has Dropped 48%. Is it Time to Buy?",
+    "summary": "The world's leading AI chipmaker is now relatively cheap.",
+    "link": "https://www.fool.com/investing/2026/12/16/nvidia-stock-has-dropped-48-is-it-time-to-buy/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-17T04:50:02+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 7
+  }
+]
