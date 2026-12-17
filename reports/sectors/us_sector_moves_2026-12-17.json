@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 156.54,
+      "previous_close": 152.0,
+      "change_pct": 2.9868421052631433,
+      "as_of": "2026-12-16"
+    },
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 108.8,
+      "previous_close": 108.01000213623047,
+      "change_pct": 0.7314117657114094,
+      "as_of": "2026-12-16"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 53.17,
+      "previous_close": 52.810001373291016,
+      "change_pct": 0.6816864558747415,
+      "as_of": "2026-12-16"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 160.12,
+      "previous_close": 159.19000244140625,
+      "change_pct": 0.584206008122945,
+      "as_of": "2026-12-16"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 43.76,
+      "previous_close": 43.5099983215332,
+      "change_pct": 0.5745844360170116,
+      "as_of": "2026-12-16"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 57.19,
+      "previous_close": 56.959999084472656,
+      "change_pct": 0.4037937486379706,
+      "as_of": "2026-12-16"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 176.34,
+      "previous_close": 175.88999938964844,
+      "change_pct": 0.25584206715167923,
+      "as_of": "2026-12-16"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 41.96,
+      "previous_close": 41.88999938964844,
+      "change_pct": 0.16710578030914025,
+      "as_of": "2026-12-16"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 47.94,
+      "previous_close": 48.0,
+      "change_pct": -0.12500000000000844,
+      "as_of": "2026-12-16"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 87.72,
+      "previous_close": 87.9000015258789,
+      "change_pct": -0.2047798893677122,
+      "as_of": "2026-12-16"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 113.33,
+      "previous_close": 113.66000366210938,
+      "change_pct": -0.2903428219925286,
+      "as_of": "2026-12-16"
+    }
+  ],
+  "news": [
+    {
+      "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+      "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
+      "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T06:00:01+00:00"
+    },
+    {
+      "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
+      "summary": "Traders are digesting the tech-led rebound while concerns about rate hikes and cybersecurity continued to weigh on sentiment.",
+      "link": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T05:41:55+00:00"
+    },
+    {
+      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+      "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+      "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T05:07:40+00:00"
+    },
+    {
+      "title": "Shaires CEO says AI could create a $100 trillion company within five years",
+      "summary": "Shaires CEO Vick Seth joins Arjun Kharpal to discuss the outlook for AI investing in 2027. They explore whether the AI supercycle can continue, risks around data-centre financing, Nvidia’s role in the ecosystem, China’s AI ambitions and the next big opportunities in technology.",
+      "link": "https://www.cnbc.com/video/2026/12/17/shaires-ceo-vick-seth-ai-investing-2027-outlook.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T05:00:01+00:00"
+    },
+    {
+      "title": "A 44-Year-Old Put $50,000 Into Gold in January 2000, When It Cost $281.50 an Ounce. Now 71, She Has More Than $600,000 and Beat the S&P 500",
+      "summary": "Gold's first London fix of 2000 was $281.50 an ounce. $50,000 put in then was worth more than $600,000 at the Dec. 11, 2026 close, ahead of the S&P 500 with dividends.",
+      "link": "https://247wallst.com/personal-finance/2026/12/16/a-44-year-old-put-50000-into-gold-in-january-2000-when-it-cost-281-50-an-ounce-now-71-she-has-more-than-600000-and-beat-the-sp-500/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T04:19:00+00:00"
+    },
+    {
+      "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
+      "summary": "At least four Nepalese peacekeepers were killed and several were injured when a shell fired by the IDF hit a UN facility in southern Syria on Wednesday.",
+      "link": "https://www.cnbc.com/2026/12/17/israel-strike-un-syria-nepal.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T04:08:45+00:00"
+    },
+    {
+      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+      "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
+      "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T03:52:12+00:00"
+    },
+    {
+      "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+      "summary": "Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout.",
+      "link": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T03:40:41+00:00"
+    },
+    {
+      "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+      "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
+      "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T01:39:29+00:00"
+    },
+    {
+      "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+      "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
+      "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T01:34:16+00:00"
+    },
+    {
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "summary": "“I cannot get my head around spending.”",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-17T01:30:00+00:00"
+    },
+    {
+      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+      "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+      "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T01:22:57+00:00"
+    },
+    {
+      "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+      "summary": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.",
+      "link": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T01:16:01+00:00"
+    },
+    {
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "summary": "“My wife loves it and calls it her happy place.”",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-17T01:16:00+00:00"
+    },
+    {
+      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+      "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-17T01:15:00+00:00"
+    },
+    {
+      "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+      "summary": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
+      "link": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T01:14:18+00:00"
+    },
+    {
+      "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+      "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+      "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T00:52:38+00:00"
+    },
+    {
+      "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
+      "summary": "Anthropic PBC is reportedly in talks with lenders to raise about $17 billion to buy chips from Nvidia Corp, Bloomberg reported.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-gain-amid-uptick-in-chipmaker-stocks-meta-ant-nvda-avgo-in-focus/cNdTUWSRac5?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T00:34:19+00:00"
+    },
+    {
+      "title": "The S&P 500 Is Fighting to Stay Positive for 2026 and Joe Terranova Sees One Source of Selling Pressure Fading",
+      "summary": "Tax-loss selling is about to loosen its grip on the market, according to one CNBC regular. But a bigger force may keep pushing stocks down after the calendar flips, and one IRS rule could quietly cost retirement savers.",
+      "link": "https://247wallst.com/investing/2026/12/16/the-sp-500-is-fighting-to-stay-positive-for-2026-and-joe-terranova-sees-one-source-of-selling-pressure-fading/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-17T00:07:49+00:00"
+    },
+    {
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+      "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T00:01:01+00:00"
+    }
+  ]
+}
