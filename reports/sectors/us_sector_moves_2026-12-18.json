@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 165.48,
+      "previous_close": 156.5399932861328,
+      "change_pct": 5.711004917143514,
+      "as_of": "2026-12-17"
+    },
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 111.12,
+      "previous_close": 108.01000213623047,
+      "change_pct": 2.8793609871861303,
+      "as_of": "2026-12-16"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 58.69,
+      "previous_close": 57.189998626708984,
+      "change_pct": 2.622838624427737,
+      "as_of": "2026-12-17"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 163.64,
+      "previous_close": 160.1199951171875,
+      "change_pct": 2.1983543530814442,
+      "as_of": "2026-12-17"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 54.25,
+      "previous_close": 53.16999816894531,
+      "change_pct": 2.031224126852571,
+      "as_of": "2026-12-17"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 42.72,
+      "previous_close": 41.959999084472656,
+      "change_pct": 1.8112510298137208,
+      "as_of": "2026-12-17"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 115.36,
+      "previous_close": 113.33000183105469,
+      "change_pct": 1.7912275091740648,
+      "as_of": "2026-12-17"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 44.21,
+      "previous_close": 43.5099983215332,
+      "change_pct": 1.6088294770638223,
+      "as_of": "2026-12-16"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 48.47,
+      "previous_close": 47.939998626708984,
+      "change_pct": 1.1055514986930692,
+      "as_of": "2026-12-17"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 177.8,
+      "previous_close": 176.33999633789062,
+      "change_pct": 0.8279481073095951,
+      "as_of": "2026-12-17"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 88.02,
+      "previous_close": 87.72000122070312,
+      "change_pct": 0.3419958676722734,
+      "as_of": "2026-12-17"
+    }
+  ],
+  "news": [
+    {
+      "title": "How managers can coach their teams as AI changes the job",
+      "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
+      "link": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-18T05:01:01+00:00"
+    },
+    {
+      "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
+      "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
+      "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-18T05:00:52+00:00"
+    },
+    {
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+      "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-18T03:58:03+00:00"
+    },
+    {
+      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+      "summary": "Revenue drops again, with particular weakness in Greater China.",
+      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-18T02:46:00+00:00"
+    },
+    {
+      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+      "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-18T01:48:52+00:00"
+    },
+    {
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "summary": "“I cannot get my head around spending.”",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-18T01:45:00+00:00"
+    },
+    {
+      "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
+      "summary": "Major indices were up big with the Nasdaq Composite gaining more than 4% on Thursday.",
+      "link": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-18T01:39:40+00:00"
+    },
+    {
+      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+      "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+      "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-18T01:07:00+00:00"
+    },
+    {
+      "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
+      "summary": "Micron Technologies’ revenue forecasts for the upcoming second quarter failed to meet the higher end of Wall Street expectations.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T00:29:22+00:00"
+    },
+    {
+      "title": "CNBC’s Scott Wapner Says the Nasdaq Just Did Something It Hasn’t Done Since 2008",
+      "summary": "Three straight days of morning rallies fizzled by the closing bell, a pattern that has surfaced only a handful of times in 36 years. Each earlier case landed in a brutal market, so what does it mean for your Nasdaq-heavy funds now?",
+      "link": "https://247wallst.com/investing/2026/12/17/cnbcs-scott-wapner-says-the-nasdaq-just-did-something-it-hasnt-done-since-2008/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-18T00:07:50+00:00"
+    },
+    {
+      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+      "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+      "summary": "The Dow Industrials rose more than 1,000 points and the Nasdaq Composite leapt 4% as a tech-driven rally lifted the major averages on Thursday.",
+      "link": "https://www.cnbc.com/2026/12/17/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T23:53:32+00:00"
+    },
+    {
+      "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
+      "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
+      "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T23:33:36+00:00"
+    },
+    {
+      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+      "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T23:21:06+00:00"
+    },
+    {
+      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "summary": "“He’s promised to pay me back in full by the end of March.”",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-17T23:18:00+00:00"
+    },
+    {
+      "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+      "summary": "CNBC’s Jim Cramer said Thursday’s market rally was driven less by positive developments than by the absence of bad news.",
+      "link": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T23:15:50+00:00"
+    },
+    {
+      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+      "summary": "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.",
+      "link": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T23:15:12+00:00"
+    },
+    {
+      "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
+      "summary": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
+      "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-17T23:11:00+00:00"
+    },
+    {
+      "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+      "summary": "Glemway, Novo’s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin.",
+      "link": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-17T23:07:00+00:00"
+    },
+    {
+      "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+      "summary": "Netflix has confirmed it has purchased the media rights to the 2030 and 2034 U.S. men's World Cups.",
+      "link": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-17T22:55:07+00:00"
+    }
+  ]
+}
