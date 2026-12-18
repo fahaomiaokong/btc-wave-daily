@@ -1,0 +1,98 @@
+[
+  {
+    "title": "Chamath Palihapitiya Warns AI ‘Downward Spiral’ Risks Recession — But Nvidia’s Chip Demand Defies Dot-Com Fears",
+    "summary": "He cautioned against abandoning AI too soon, highlighting how Google and Amazon shares averaged 146 times their August 2004 prices at their respective 2026 peaks.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/chamath-palihapitiya-ai-downward-spiral-risks-recession-nvidia-chip-demand-defies-dot-com-fears/cNddaWbRaPJ?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-18T04:51:13+00:00",
+    "tickers": [
+      "NVDA",
+      "GOOGL",
+      "AMZN"
+    ],
+    "score": 15
+  },
+  {
+    "title": "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge",
+    "summary": "Nvidia led a huge Nasdaq rally Thursday, with Palantir leading new buys. Micron earnings beat views, but shares fell late.",
+    "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures-fall%2C.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-18T04:05:05+00:00",
+    "tickers": [
+      "NVDA",
+      "PLTR"
+    ],
+    "score": 11
+  },
+  {
+    "title": "Rich TV: Four stocks to watch heading into 2027",
+    "summary": "Key highlights Year-end market weakness across equities, Bitcoin and precious metals could present potential buying opportunities heading into 2027. Disney, Bank of America, Arm and Oracle feature among Rich TV’s final stocks to watch in 2026.",
+    "link": "https://investorshub.advfn.com/market-news/article/42144/rich-tv-four-stocks-to-watch-heading-into-2027?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-18T04:00:00+00:00",
+    "tickers": [
+      "ORCL",
+      "ARM"
+    ],
+    "score": 10
+  },
+  {
+    "title": "Advanced Micro Devices (AMD) Gets 20% Faster AI Math On Existing GPUs",
+    "summary": "Pathway reported a new software method that speeds up core AI math operations by over 20% on existing Advanced Micro Devices (NasdaqGS:AMD) GPUs. The approach targets AI training and inference workloads in data centers using current AMD GPU deployments without requiring new hardware. Pathway indicated that the gains can be realized through software and potentially firmware updates, aimed at improving efficiency and resource usage. Pathway's 20% plus math acceleration on AMD GPUs only tells...",
+    "link": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-032016301.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-18T03:20:16+00:00",
+    "tickers": [
+      "NVDA",
+      "AMD"
+    ],
+    "score": 10
+  },
+  {
+    "title": "Nvidia Reportedly Puts Finishing Touches On Chip Rental Plan — NVDA Stock Falls After Secretary Lutnick Testimony, Micron Results",
+    "summary": "Nvidia has reportedly proposed taking roughly the first $5 per hour and the overseas cloud providers would keep revenue above that level, Bloomberg reported.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-puts-finishing-touches-on-chip-rental-plan/cNdd9nxRaPI?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-18T04:22:54+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Lovable now lets you vibe-code native iOS and Android apps",
+    "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+    "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+    "source": "TechCrunch",
+    "published": "2026-12-17T18:09:35+00:00",
+    "tickers": [
+      "AAPL",
+      "GOOGL"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+    "summary": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.",
+    "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+    "source": "Tech",
+    "published": "2026-12-17T18:01:52+00:00",
+    "tickers": [
+      "MSFT",
+      "AMZN"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+    "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+    "link": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+    "source": "Tech",
+    "published": "2026-12-17T01:22:57+00:00",
+    "tickers": [
+      "MSFT",
+      "AMZN"
+    ],
+    "score": 9
+  }
+]
