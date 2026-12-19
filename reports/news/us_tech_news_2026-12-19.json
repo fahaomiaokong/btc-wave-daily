@@ -1,0 +1,94 @@
+[
+  {
+    "title": "‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal",
+    "summary": "Quick Read Elon Musk publicly rejected a Reuters report that SpaceX was working with Broadcom to develop a custom AI chip, responding simply: \"Not true.\" Reuters had reported that the potential chip could reduce SpaceX’s reliance on Nvidia, with manufacturing...",
+    "link": "https://finance.yahoo.com/technology/ai/articles/not-true-elon-musk-shuts-043004049.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-19T04:30:04+00:00",
+    "tickers": [
+      "NVDA",
+      "AVGO"
+    ],
+    "score": 10
+  },
+  {
+    "title": "Elon Musk's $500 million Nvidia chip claim still hangs over Tesla",
+    "summary": "Tesla investors are still looking for a clear answer.",
+    "link": "https://www.thestreet.com/investing/stocks/elon-musk-500-million-nvidia-chip-claim-still-hangs-over-tesla?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-19T04:17:00+00:00",
+    "tickers": [
+      "NVDA",
+      "TSLA"
+    ],
+    "score": 10
+  },
+  {
+    "title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+    "summary": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
+    "link": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-market-has.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-19T02:49:45+00:00",
+    "tickers": [
+      "TSLA",
+      "CRWD"
+    ],
+    "score": 10
+  },
+  {
+    "title": "OpenAI, Oracle’s Natural Gas Pipeline For Project Jupiter Data Center In New Mexico Delayed Again",
+    "summary": "The Green Chile pipeline, being developed by Energy Transfer, now has a targeted in-service date of May 17, 2027.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/openai-oracle-natural-gas-pipeline-for-project-jupiter-new-mexico-delayed/cNdIjjXRa5y?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-19T05:27:58+00:00",
+    "tickers": [
+      "MSFT",
+      "ORCL"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Wells Fargo rethinks AMD, Micron stocks ahead of 2027",
+    "summary": "One sharp reset just split two chip giants.",
+    "link": "https://www.thestreet.com/investing/stocks/wells-fargo-rethinks-amd-micron-stocks-2027?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-19T04:33:00+00:00",
+    "tickers": [
+      "AMD"
+    ],
+    "score": 7
+  },
+  {
+    "title": "Rapid7 (RPD) AI Security Push Puts Its Valuation Story Back In Focus",
+    "summary": "Rapid7’s AI Security Collaboration With NVIDIA Rapid7 (RPD) is drawing fresh attention after announcing a collaboration with NVIDIA that plugs AI security testing directly into the Metasploit Framework through NVIDIA’s open source garak vulnerability scanner. Rapid7’s announcement has landed on a strong upswing, with a 1-day share price return of 7.39% and a 30-day share price return of 32.59% lifting the stock to US$20.34, while the 1-year total shareholder return of 31.31% contrasts sharply...",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/rapid7-rpd-ai-security-push-041607705.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-19T04:16:07+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 7
+  },
+  {
+    "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+    "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+    "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+    "source": "Tech",
+    "published": "2026-12-18T22:13:40+00:00",
+    "tickers": [
+      "AMZN"
+    ],
+    "score": 7
+  },
+  {
+    "title": "Palantir Technologies (PLTR) Alumni Built AI Firm Acquired To Scale Federal Projects",
+    "summary": "Palantir Technologies (NasdaqGS:PLTR) alumni founded Foxtrot Professional Services, which has been acquired by Washington Harbour Partners. The deal centers on Foxtrot's AI engineering services used in commercial and federal projects built by former Palantir engineers. Washington Harbour Partners plans to scale Foxtrot's deployment capabilities for complex, mission driven data and AI programs. The Foxtrot acquisition by Washington Harbour Partners is only one piece of the wider Palantir...",
+    "link": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-alumni-built-051223070.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-19T05:12:23+00:00",
+    "tickers": [
+      "PLTR"
+    ],
+    "score": 6
+  }
+]
