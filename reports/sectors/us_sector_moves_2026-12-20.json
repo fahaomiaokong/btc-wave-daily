@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 113.99,
+      "previous_close": 111.12000274658203,
+      "change_pct": 2.5827908409642664,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 60.05,
+      "previous_close": 58.689998626708984,
+      "change_pct": 2.317262574738077,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 117.67,
+      "previous_close": 115.36000061035156,
+      "change_pct": 2.0024266447872696,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 168.27,
+      "previous_close": 165.47999572753906,
+      "change_pct": 1.6860069763687147,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 165.98,
+      "previous_close": 163.63999938964844,
+      "change_pct": 1.4299686012462676,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 89.14,
+      "previous_close": 88.0199966430664,
+      "change_pct": 1.2724419446132895,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 54.91,
+      "previous_close": 54.25,
+      "change_pct": 1.2165898617511495,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 48.96,
+      "previous_close": 48.470001220703125,
+      "change_pct": 1.0109320547893486,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 42.97,
+      "previous_close": 42.720001220703125,
+      "change_pct": 0.5852031183363415,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 44.3,
+      "previous_close": 44.209999084472656,
+      "change_pct": 0.20357592714574935,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 178.04,
+      "previous_close": 177.8000030517578,
+      "change_pct": 0.1349814083930756,
+      "as_of": "2026-12-18"
+    }
+  ],
+  "news": [
+    {
+      "title": "QQQ Is the Growth Fund Everyone Knows. Fidelity’s Blue Chip Growth ETF Has Averaged About 17.4% a Year Since 2020",
+      "summary": "QQQ follows a rigid rulebook, and that rulebook leaves some of today's biggest growth names on the sidelines. One lesser-known Fidelity fund goes shopping where QQQ can't, but it charges more and carries risks worth knowing first.",
+      "link": "https://247wallst.com/investing/etf/2026/12/19/qqq-is-the-growth-fund-everyone-knows-fidelitys-blue-chip-growth-etf-has-averaged-about-17-4-a-year-since-2020/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-20T00:33:49+00:00"
+    },
+    {
+      "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+      "summary": "An estimated 73,000 people took to the streets, the Interior Ministry said, which earlier announced the deployment of 70,000 police and security forces.",
+      "link": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-19T23:05:22+00:00"
+    },
+    {
+      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+      "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-19T23:00:00+00:00"
+    },
+    {
+      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "summary": "“He’s promised to pay me back in full by the end of March.”",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-19T22:00:00+00:00"
+    },
+    {
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-19T22:00:00+00:00"
+    },
+    {
+      "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
+      "summary": "Vance once again criticized the Republican establishment for cozying up to big business at the expense of everyday Americans.",
+      "link": "https://www.cnbc.com/2026/12/19/vance-young-conservatives.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-19T21:56:50+00:00"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-19T21:30:00+00:00"
+    },
+    {
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "summary": "“I cannot get my head around spending.”",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-19T20:15:00+00:00"
+    },
+    {
+      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+      "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-19T20:00:00+00:00"
+    },
+    {
+      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+      "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-19T19:31:00+00:00"
+    },
+    {
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-19T18:19:58+00:00"
+    },
+    {
+      "title": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk",
+      "summary": "Trump's blunt answer about Lisa Cook may have handed her lawyers the very evidence the Supreme Court said it would need. Meanwhile, bond buyers are watching, and so is every investor holding an S&P 500 index fund.",
+      "link": "https://247wallst.com/investing/2026/12/19/trump-says-hed-like-to-fire-lisa-cook-the-feds-rate-hike-hawk/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-19T16:57:30+00:00"
+    },
+    {
+      "title": "This Alternative S&P 500 Index Fund Is Outperforming SPY This Year and Is Worth a Look",
+      "summary": "Investors might welcome an index fund that isn't pushed around by the volatile tech sector.",
+      "link": "https://www.fool.com/investing/2026/12/19/his-alternative-s-and-p-500-index-is-outperforming-spy-this-year-and-is-worth-a-look/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-19T16:20:02+00:00"
+    },
+    {
+      "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+      "summary": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+      "link": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-19T15:30:01+00:00"
+    },
+    {
+      "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
+      "summary": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything.",
+      "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-19T15:13:00+00:00"
+    },
+    {
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-19T15:00:00+00:00"
+    },
+    {
+      "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
+      "summary": "How to prepare your kids for those pervasive consumer installment loans.",
+      "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-19T15:00:00+00:00"
+    },
+    {
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+      "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-19T14:59:19+00:00"
+    },
+    {
+      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+      "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
+      "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-19T14:30:01+00:00"
+    },
+    {
+      "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
+      "summary": "\"Stabilization in an a abnormal and resilient market\" is the takeaway from the market this week, said Joe Terranova.",
+      "link": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-19T14:17:14+00:00"
+    }
+  ]
+}
