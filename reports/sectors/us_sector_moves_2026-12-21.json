@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 113.99,
+      "previous_close": 111.12000274658203,
+      "change_pct": 2.5827908409642664,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 60.05,
+      "previous_close": 58.689998626708984,
+      "change_pct": 2.317262574738077,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 117.67,
+      "previous_close": 115.36000061035156,
+      "change_pct": 2.0024266447872696,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 168.27,
+      "previous_close": 165.47999572753906,
+      "change_pct": 1.6860069763687147,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 165.98,
+      "previous_close": 163.63999938964844,
+      "change_pct": 1.4299686012462676,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 89.14,
+      "previous_close": 88.0199966430664,
+      "change_pct": 1.2724419446132895,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 54.91,
+      "previous_close": 54.25,
+      "change_pct": 1.2165898617511495,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 48.96,
+      "previous_close": 48.470001220703125,
+      "change_pct": 1.0109320547893486,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 42.97,
+      "previous_close": 42.720001220703125,
+      "change_pct": 0.5852031183363415,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 44.3,
+      "previous_close": 44.209999084472656,
+      "change_pct": 0.20357592714574935,
+      "as_of": "2026-12-18"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 178.04,
+      "previous_close": 177.8000030517578,
+      "change_pct": 0.1349814083930756,
+      "as_of": "2026-12-18"
+    }
+  ],
+  "news": [
+    {
+      "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
+      "summary": "The moves come ahead of a holiday-shortened trading week after the three major averages posted weekly gains.",
+      "link": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-21T06:08:56+00:00"
+    },
+    {
+      "title": "Investors are betting on a bond bounce in 2027. Here's why",
+      "summary": "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
+      "link": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-21T06:00:01+00:00"
+    },
+    {
+      "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+      "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+      "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-21T05:04:04+00:00"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-21T04:30:00+00:00"
+    },
+    {
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-21T04:15:00+00:00"
+    },
+    {
+      "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
+      "summary": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
+      "link": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-21T04:11:00+00:00"
+    },
+    {
+      "title": "Nvidia customer Megaspeed could face further action in Singapore",
+      "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks.",
+      "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-21T03:38:01+00:00"
+    },
+    {
+      "title": "Malaysia's Barisan Nasional coalition withdraws support for prime minister",
+      "summary": "Malaysia's Barisan Nasional coalition will withdraw all its ministers from the government after losing confidence in Prime Minister Anwar Ibrahim.",
+      "link": "https://www.cnbc.com/2026/12/21/malaysia-barisan-nasional-coalition-withdraws-support.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-21T02:45:34+00:00"
+    },
+    {
+      "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+      "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+      "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-21T01:35:58+00:00"
+    },
+    {
+      "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+      "summary": "There are meaningless technical indicators, and there are meaningful ones.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-20T23:45:53+00:00"
+    },
+    {
+      "title": "SpaceX aborts Starship test flight due to fuel leak",
+      "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
+      "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-20T22:39:30+00:00"
+    },
+    {
+      "title": "SPY Holders Pay About $687.4 Million a Year in Fees. SPYM Tracks the Same S&P 500 for Less Than a Quarter of SPY’s Rate",
+      "summary": "Your S&P 500 fund deducts its fee quietly, in up years, down years, and flat ones. State Street sells a near-identical twin that charges far less, so what are SPY holders actually getting for the difference?",
+      "link": "https://247wallst.com/investing/etf/2026/12/20/spy-holders-pay-about-687-4-million-a-year-in-fees-spym-tracks-the-same-sp-500-for-less-than-a-quarter-of-spys-rate/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-20T21:33:46+00:00"
+    },
+    {
+      "title": "Annual defense bill fails for first time in over six decades",
+      "summary": "Senators voted 56-42 on advancing the National Defense Authorization Act, falling short of the 60-vote majority needed to overcome the filibuster.",
+      "link": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-20T20:07:09+00:00"
+    },
+    {
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-20T20:06:14+00:00"
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+      "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-20T19:30:58+00:00"
+    },
+    {
+      "title": "I Looked at the Top Holdings of 4 Popular ETFs. These Consumer Stocks Kept Showing Up.",
+      "summary": "When separated by category, a consensus tends to build around the top stocks.",
+      "link": "https://www.fool.com/investing/2026/12/20/top-holdings-popular-etf-consumer-stocks-kept-showing-up0amzn-wmt-cost-hd/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-20T19:20:02+00:00"
+    },
+    {
+      "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+      "summary": "Israeli police said protesters hurled stones, lit fireworks, and started a fire on the road, injuring six police officers.",
+      "link": "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-20T18:45:41+00:00"
+    },
+    {
+      "title": "3 big things we're watching in the holiday-shortened trading week ahead",
+      "summary": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-20T18:18:35+00:00"
+    },
+    {
+      "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+      "summary": "Disney and Marvel's \"Avengers: Doomsday\" and Warner Bros.' \"Dune: Part Three\" boosted the weekend box office to an estimated record of $460.2 million.",
+      "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-20T18:18:29+00:00"
+    },
+    {
+      "title": "Steve Liesman Says Americans Feel Better Than Any Time Since February. Retirees With $1 Million Should Watch One Number Instead",
+      "summary": "Consumer sentiment just hit its best reading in ten months, and Wall Street is cheering. Retirees living off a seven-figure portfolio should look past the headline to a quieter statistic buried in the same survey, one that shapes what their savings can buy.",
+      "link": "https://247wallst.com/investing/2026/12/20/steve-liesman-says-americans-feel-better-than-any-time-since-february-retirees-with-1-million-should-watch-one-number-instead/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-20T18:07:25+00:00"
+    }
+  ]
+}
