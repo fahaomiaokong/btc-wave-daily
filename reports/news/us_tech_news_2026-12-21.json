@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus",
+    "summary": "Last week, U.S. markets turned green, with the Nasdaq Composite surging 5.51%, while the S&P 500 gained 3.33% and the Dow added more than 1%.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/dow-futures-slip-s-and-p-500-nasdaq-futures-climb-overnight-after-winning-week-on-wall-street-ant-meta-googl-amzn-stocks-in-focus/cNdfvjtRadu?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-21T04:01:33+00:00",
+    "tickers": [
+      "GOOGL",
+      "AMZN",
+      "META"
+    ],
+    "score": 16
+  },
+  {
+    "title": "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",
+    "summary": "SpaceX called off Starship's major test, Nvidia got pulled deeper into Washington's chip fight, and Micron and Oracle served up record numbers with caveats.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/spcx-nvda-tsla-mu-orcl-why-retail-traders-couldnt-take-their-eyes-off-these-stocks-last-week/cNdfsuBRadF?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-21T02:20:58+00:00",
+    "tickers": [
+      "NVDA",
+      "TSLA",
+      "ORCL"
+    ],
+    "score": 16
+  },
+  {
+    "title": "Advanced Micro Devices (AMD) Forms Enterprise AI And Hybrid Cloud Alliance",
+    "summary": "Advanced Micro Devices (NasdaqGS:AMD) and Deloitte LLP announced a new AI and hybrid cloud alliance focused on enterprises. The collaboration combines AMD compute products with Deloitte consulting and integration services for AI and hybrid IT deployments. The alliance targets sectors such as financial services and healthcare that are investing in AI and infrastructure modernization. The AMD and Deloitte AI and hybrid cloud alliance matters, but investors should weigh it alongside AMD's...",
+    "link": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-forms-042151469.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-21T04:21:51+00:00",
+    "tickers": [
+      "AMD"
+    ],
+    "score": 8
+  },
+  {
+    "title": "Jamie Dimon Compared AI Labs to Arsonists — Now Microsoft’s Satya Nadella Warns of a ‘Permanent Tax on the World’",
+    "summary": "Microsoft Corp. (NASDAQ:MSFT) CEO Satya Nadella warned that defenders cannot keep up as artificial intelligence makes cyberattacks cheaper and faster, and called for a structural edge to close the gap. Attackers Move Faster Than Fixes In a post on X Sunday, Nadella pointed to JPMorgan Chase & Co. CEO Jamie Dimon‘s comparison of paying frontier AI labs for cyber defense to “buying a fire extinguisher from the arsonists.” The remark reflects a question that worries him, Nadella said, whether AI is",
+    "link": "https://finance.yahoo.com/technology/ai/articles/jamie-dimon-compared-ai-labs-041327214.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-21T04:13:27+00:00",
+    "tickers": [
+      "MSFT"
+    ],
+    "score": 7
+  },
+  {
+    "title": "Nvidia’s Chips Rental Model Could Offer ‘Substantially More Attractive Economics,’ Bernstein Says – As AI Export Rules Face House Test On Monday",
+    "summary": "Bernstein said Nvidia would see several advantages over cloud players if it rented its own chips.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-chips-rental-model-could-offer-substantially-more-attractive-economics-bernstein-says-as-ai-export-rules-face-house-test-on-monday/cNdfuYSRadM?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-21T03:31:09+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 7
+  },
+  {
+    "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+    "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+    "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+    "source": "Tech",
+    "published": "2026-12-20T20:06:14+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 7
+  },
+  {
+    "title": "Nvidia stock faces an $80 billion question",
+    "summary": "Behind booming chip sales lies one big catch.",
+    "link": "https://www.thestreet.com/investing/stocks/nvidia-stock-faces-an-80-billion-question?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-21T05:03:00+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 6
+  },
+  {
+    "title": "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs",
+    "summary": "Investing.com -- Asian stocks edged higher on Monday, tracking Wall Street’s recovery as renewed optimism around artificial intelligence supported technology shares, while investors largely looked past fresh US efforts to restrict China’s access to advanced chips.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/asian-stocks-rise-ai-optimism-034204998.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-21T03:42:04+00:00",
+    "tickers": [],
+    "score": 6
+  }
+]
