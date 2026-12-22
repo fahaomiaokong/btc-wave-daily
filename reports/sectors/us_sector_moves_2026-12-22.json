@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 115.23,
+      "previous_close": 113.98999786376953,
+      "change_pct": 1.0878166150265267,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 60.55,
+      "previous_close": 60.04999923706055,
+      "change_pct": 0.8326407481964893,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 166.75,
+      "previous_close": 165.97999572753906,
+      "change_pct": 0.4639139006395121,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 168.59,
+      "previous_close": 168.27000427246094,
+      "change_pct": 0.1901680153409524,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 54.95,
+      "previous_close": 54.90999984741211,
+      "change_pct": 0.07284675414140906,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 178.06,
+      "previous_close": 178.0399932861328,
+      "change_pct": 0.01123720210156609,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 117.54,
+      "previous_close": 117.66999816894531,
+      "change_pct": -0.1104769023270169,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 48.85,
+      "previous_close": 48.959999084472656,
+      "change_pct": -0.22467133686597807,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 42.84,
+      "previous_close": 42.970001220703125,
+      "change_pct": -0.3025394857109953,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 43.94,
+      "previous_close": 44.29999923706055,
+      "change_pct": -0.812639375305857,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 87.26,
+      "previous_close": 89.13999938964844,
+      "change_pct": -2.1090412862026064,
+      "as_of": "2026-12-21"
+    }
+  ],
+  "news": [
+    {
+      "title": "Stock futures mixed as investors assess the tech rally's staying power: Live updates",
+      "summary": "On Monday, the S&P 500 posted its best four-day winning stretch since April 2025.",
+      "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-22T06:06:03+00:00"
+    },
+    {
+      "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+      "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience, and long-term preparation.",
+      "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-22T06:00:01+00:00"
+    },
+    {
+      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+      "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+      "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-22T05:53:00+00:00"
+    },
+    {
+      "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
+      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-22T05:35:00+00:00"
+    },
+    {
+      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+      "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
+      "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-22T04:04:18+00:00"
+    },
+    {
+      "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+      "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
+      "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-22T03:10:35+00:00"
+    },
+    {
+      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+      "summary": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+      "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-22T02:53:49+00:00"
+    },
+    {
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+      "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-22T02:48:32+00:00"
+    },
+    {
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-22T01:35:00+00:00"
+    },
+    {
+      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+      "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-22T00:32:05+00:00"
+    },
+    {
+      "title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
+      "summary": "U.S. Senators approved and sent a bipartisan package of artificial intelligence export restrictions to President Donald Trump on Monday.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-22T00:17:46+00:00"
+    },
+    {
+      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+      "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-21T23:45:00+00:00"
+    },
+    {
+      "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
+      "summary": "The S&P 500 closed higher for a fourth straight session on Monday as the tech sector extended its winning run.",
+      "link": "https://www.cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-21T23:33:10+00:00"
+    },
+    {
+      "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+      "summary": "CNBC’s Jim Cramer said Wall Street’s recent rebound was driven by a combination of deeply oversold market conditions and encouraging fundamental developments.",
+      "link": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-21T23:25:01+00:00"
+    },
+    {
+      "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+      "summary": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed",
+      "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-21T23:25:00+00:00"
+    },
+    {
+      "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
+      "summary": "Those pervasive consumer installment loans are a ‘slippery slope’ for young consumers",
+      "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-21T22:47:00+00:00"
+    },
+    {
+      "title": "SpaceX launches Starship in bid for first full rocket recovery",
+      "summary": "SpaceX launched its giant Starship rocket, aiming to pull off an unprecedented feat by returning both stages of the spacecraft to their launch site.",
+      "link": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-21T22:25:09+00:00"
+    },
+    {
+      "title": "Morgan Stanley’s Wilson Is ‘Very’ Bullish On S&P 500, Thinks Bull Market ‘Has Resumed In Earnest’",
+      "summary": "Morgan Stanley’s Mike Wilson argues that a sharp rebound from recent lows signals the end of a months-long pullback and sets up an 8,700 S&P 500 target for 2027.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-s-wilson-is-very-bullish-on-s-and-p-500-thinks-bull-market-has-resumed-in-earnest/cNdQVrVRaEj?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-21T22:17:20+00:00"
+    },
+    {
+      "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers renewed a push to crack down on China's access to advanced AI chips.",
+      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-21T22:08:11+00:00"
+    },
+    {
+      "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+      "summary": "The House approved an export-controls package after the Senate gave its OK over the weekend.",
+      "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-21T22:07:00+00:00"
+    }
+  ]
+}
