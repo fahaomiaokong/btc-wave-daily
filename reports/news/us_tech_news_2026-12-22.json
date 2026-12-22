@@ -1,0 +1,97 @@
+[
+  {
+    "title": "Caught Out By NVIDIA's Fall? Here's What Bears Saw",
+    "summary": "On the surface, NVIDIA’s story over the period looked reassuring. Quarterly figures on record showed revenue at US$115.8b and net income at US$65.3b, with net margin slightly higher than a year earlier. Investors who held NVIDIA from the start of the year are down 24.8%, including dividends. If you were weighing a fresh investment on 1 January 2026, which signals already on file might have justified taking that risk? This theme extends beyond NVIDIA. See which of 54 AI infrastructure stocks...",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/caught-nvidias-fall-heres-bears-051021009.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-22T05:10:21+00:00",
+    "tickers": [
+      "NVDA",
+      "NET"
+    ],
+    "score": 12
+  },
+  {
+    "title": "Michael Burry Vs. Steve Eisman — The ‘Big Short’ Investors Saw Trouble In AI Stocks But Had Very Different NVDA, MU And AAPL Bets In 2026",
+    "summary": "Micron surged 180% in 2026 but fell 23% from the day Burry shorted it and gained 10% after Eisman disclosed ownership.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-steve-eisman-nvidia-micron-apple-2026-stock-bets/cNdh37lRa4R?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-22T06:15:06+00:00",
+    "tickers": [
+      "NVDA",
+      "AAPL"
+    ],
+    "score": 11
+  },
+  {
+    "title": "Opinion: 2027 Will Be “a Show Me Market for Tech.” Microsoft and Meta Have to Deliver, Not Talk",
+    "summary": "Key TakeawaysMicrosoft (MSFT) is already demonstrating earnings growth, with adjusted EPS rising 18% in its fiscal first quarter against analysts’ expectations of 16% growth for the full fiscal year. Meta Platforms (META) has more to prove, with analysts expecting 21% earnings growth in 2027 despite mounting capital expenditures.",
+    "link": "https://www.tikr.com/blog/opinion-2027-will-be-a-show-me-market-for-tech-microsoft-and-meta-have-to-deliver-not-talk?ref=yahoofinance&tlnk=yf-261222-58w7p6v9&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-22T05:56:55+00:00",
+    "tickers": [
+      "MSFT",
+      "META"
+    ],
+    "score": 11
+  },
+  {
+    "title": "Nvidia And Palantir Face Selling From ARK – But Cathie Wood Is Doubling Down On This Beaten-Down Air-Taxi Stock",
+    "summary": "Through its ARK Innovation ETF, Cathie Wood’s asset management firm purchased 570,260 shares in Archer Aviation worth $1.7 million on Monday.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-buys-achr-stock-sells-nvda-meta-pltr-amzn/cNdhTuaRaEw?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-22T04:07:20+00:00",
+    "tickers": [
+      "NVDA",
+      "PLTR"
+    ],
+    "score": 11
+  },
+  {
+    "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+    "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+    "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+    "source": "Tech",
+    "published": "2026-12-22T00:32:05+00:00",
+    "tickers": [
+      "AMZN",
+      "AMD"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+    "summary": "The new models from the leading AI labs come as Anthropic is facing backlash for new safeguards that it announced last week.",
+    "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+    "source": "Tech",
+    "published": "2026-12-21T22:51:35+00:00",
+    "tickers": [
+      "MSFT",
+      "AMZN"
+    ],
+    "score": 9
+  },
+  {
+    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+    "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+    "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "source": "TechCrunch",
+    "published": "2026-12-21T14:52:36+00:00",
+    "tickers": [
+      "AMZN",
+      "AMD"
+    ],
+    "score": 9
+  },
+  {
+    "title": "XE Stock Eyes Best Month Ever — Wall Street Sees Shares Doubling As Another Amazon-Backed Nuclear Project Clears NRC Hurdle",
+    "summary": "According to Koyfin, 12 analysts covering X-Energy have a 12-month average price target of $20.45, implying a potential upside of 96.82% from the last close.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/xe-stock-eyes-best-month-ever-wall-street-sees-shares-doubling-as-another-amazon-backed-nuclear-project-clears-nrc-hurdle/cNdh5QBRa4G?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-22T05:42:34+00:00",
+    "tickers": [
+      "AMZN"
+    ],
+    "score": 8
+  }
+]
