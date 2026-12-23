@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 61.45,
+      "previous_close": 60.04999923706055,
+      "change_pct": 2.331391808037586,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 116.23,
+      "previous_close": 113.98999786376953,
+      "change_pct": 1.9650865674263107,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 55.25,
+      "previous_close": 54.90999984741211,
+      "change_pct": 0.6191953260475502,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 118.08,
+      "previous_close": 117.66999816894531,
+      "change_pct": 0.34843361726413224,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 178.54,
+      "previous_close": 178.0399932861328,
+      "change_pct": 0.2808395488218318,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 43.09,
+      "previous_close": 42.970001220703125,
+      "change_pct": 0.27926175445176504,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 166.44,
+      "previous_close": 165.97999572753906,
+      "change_pct": 0.2771444055318817,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 44.24,
+      "previous_close": 44.29999923706055,
+      "change_pct": -0.1354384607084813,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 48.89,
+      "previous_close": 48.959999084472656,
+      "change_pct": -0.1429719889330161,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 87.96,
+      "previous_close": 89.13999938964844,
+      "change_pct": -1.3237597012878966,
+      "as_of": "2026-12-21"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 164.74,
+      "previous_close": 168.27000427246094,
+      "change_pct": -2.0978214671850792,
+      "as_of": "2026-12-21"
+    }
+  ],
+  "news": [
+    {
+      "title": "U.S. court finds FBI violated domestic surveillance rules",
+      "summary": "U.S. intelligence officials released a court ruling showing that the FBI had violated rules governing a contentious domestic surveillance program.",
+      "link": "https://www.cnbc.com/2026/12/23/us-court-finds-fbi-violated-domestic-surveillance-rules.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-23T06:16:45+00:00"
+    },
+    {
+      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
+      "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-23T06:00:01+00:00"
+    },
+    {
+      "title": "Stock futures fall as release of Fed’s preferred inflation gauge looms: Live updates",
+      "summary": "Investors await fresh inflation data for clues on the Fed's interest rate path after renewed selling pressure in tech stocks",
+      "link": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-23T05:35:56+00:00"
+    },
+    {
+      "title": "Japan’s megabanks are betting billions on India’s credit boom",
+      "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-23T05:07:39+00:00"
+    },
+    {
+      "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+      "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+      "link": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-23T04:45:19+00:00"
+    },
+    {
+      "title": "Trump says 'no immediate plan' for new military action against Iran",
+      "summary": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
+      "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-23T03:11:07+00:00"
+    },
+    {
+      "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+      "summary": "Clint Eastwood, who portrayed characters such as Dirty Harry and \"The Man with No Name\" before becoming an Oscar-winning director, has died at the age of 96.",
+      "link": "https://www.cnbc.com/2026/12/23/clint-eastwood-dies-at-96-hollywood-actor.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-23T02:24:22+00:00"
+    },
+    {
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-23T01:00:00+00:00"
+    },
+    {
+      "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
+      "summary": "S&P downgraded Nvidia’s credit rating to AA-, and cautioned that additional rating cuts may follow over the next two years.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/cNdKPEBRaIi?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-23T00:30:20+00:00"
+    },
+    {
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "summary": "“I cannot get my head around spending.”",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-23T00:30:00+00:00"
+    },
+    {
+      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+      "summary": "“We’re both married, and over the decades we’ve raised children.”",
+      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-23T00:16:00+00:00"
+    },
+    {
+      "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+      "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-23T00:10:00+00:00"
+    },
+    {
+      "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
+      "summary": "The S&P 500 snapped a four-day rally on Tuesday as chip stocks sold off after Congress passed an AI chip export control measure.",
+      "link": "https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-23T00:08:45+00:00"
+    },
+    {
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "summary": "“Her employer does not offer any retirement plan.”",
+      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-23T00:01:00+00:00"
+    },
+    {
+      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+      "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-22T23:56:51+00:00"
+    },
+    {
+      "title": "Cramer's lightning round: Buy IBM",
+      "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
+      "link": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-22T23:55:01+00:00"
+    },
+    {
+      "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+      "summary": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
+      "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-22T23:45:21+00:00"
+    },
+    {
+      "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+      "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
+      "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-22T23:24:32+00:00"
+    },
+    {
+      "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+      "summary": "CNBC’s Jim Cramer identified five stock market “no-fly zones”: athleisure, gambling, discount retailers, data center builders and packaged food.",
+      "link": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-22T23:12:44+00:00"
+    },
+    {
+      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
+      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-22T22:45:00+00:00"
+    }
+  ]
+}
