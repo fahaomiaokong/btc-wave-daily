@@ -1,0 +1,96 @@
+[
+  {
+    "title": "Advanced Micro Devices (AMD) Gets A New AI Software Edge With GPT Ada",
+    "summary": "OpenAI's new GPT-Ada model is reported to improve the efficiency of Advanced Micro Devices (NasdaqGS:AMD) chips for AI workloads. The software release narrows the historical gap between AMD and Nvidia in AI tooling used to run large language models. Enterprise and data center customers now have a new way to deploy AI models on AMD hardware without changing existing AI architectures. GPT-Ada support for AMD hardware is only part of the story, since investors still need to weigh broader AI...",
+    "link": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-060958466.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-24T06:09:58+00:00",
+    "tickers": [
+      "NVDA",
+      "MSFT",
+      "AMD"
+    ],
+    "score": 15
+  },
+  {
+    "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+    "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+    "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+    "source": "Tech",
+    "published": "2026-12-23T12:00:01+00:00",
+    "tickers": [
+      "MSFT",
+      "AMZN",
+      "META"
+    ],
+    "score": 13
+  },
+  {
+    "title": "Micron, Broadcom, CrowdStrike Insiders Cash Out Millions As AI Stocks Regain Momentum",
+    "summary": "Broadcom CEO Hock Tan sold a total of $17.2 million worth of company shares directly and through his trust.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/micron-broadcom-crowd-strike-insiders-cash-out-millions-as-ai-stocks-regain-momentum/cNdk0o8Ra7W?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-24T04:29:09+00:00",
+    "tickers": [
+      "AVGO",
+      "CRWD"
+    ],
+    "score": 12
+  },
+  {
+    "title": "The Zacks Analyst Blog Highlights Amazon, Texas, CrowdStrike, High Roller and Natural Alternatives",
+    "summary": "Amazon, Texas, CrowdStrike, High Roller and Natural Alternatives are included in this Analyst Blog.",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-amazon-051800818.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-24T05:18:00+00:00",
+    "tickers": [
+      "AMZN",
+      "CRWD"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Oracle (ORCL) Stock Fair Value Moves Lower As Analysts Debate AI Cloud Risks",
+    "summary": "Oracle is in focus after its Fair Value Estimate moved from US$233.06 to US$204.25, pointing to a reduced implied upside range in current analyst models. Recent Street research reflects this shift, with bullish and bearish analysts drawing different conclusions from the same cloud and AI related data points and translating those views into a wide spread of price targets. As you read on, you will see how this evolving narrative might shape the way you track Oracle from here. Analyst Price...",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/oracle-orcl-stock-fair-value-042057447.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-24T04:20:57+00:00",
+    "tickers": [
+      "ORCL"
+    ],
+    "score": 9
+  },
+  {
+    "title": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 — Gene Munster Sees Revenue Growth Beating 75%",
+    "summary": "Deepwater’s Gene Munster remains bullish on Nvidia, expecting stronger-than-expected 2027 growth despite China-related risks.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/2027-predictions-gene-munster-mag9-nvda-spacex-tesla-apple-openai/cNdk0avRa7g?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-24T04:14:33+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 7
+  },
+  {
+    "title": "Mark Cuban Compared a Stock With No Dividend to a Baseball Card, Then Called Amazon His Biggest Holding. A 66-Year-Old Living on $1 Million of It Has Sold Shares Every Quarter Since 2022 to Get Paid",
+    "summary": "Mark Cuban once compared a stock with no dividend to a baseball card, then called Amazon his biggest holding. Amazon has never paid one. A retiree living on $1 million of it since 2022 has sold 18% of her shares to match a dividend fund's checks.",
+    "link": "https://247wallst.com/investing/2026/12/23/mark-cuban-compared-a-stock-with-no-dividend-to-a-baseball-card-then-called-amazon-his-biggest-holding-a-66-year-old-living-on-1-million-of-it-has-sold-shares-every-quarter-since-2022-to-get-paid/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2026-12-24T02:47:00+00:00",
+    "tickers": [
+      "AMZN"
+    ],
+    "score": 7
+  },
+  {
+    "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+    "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+    "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+    "source": "Tech",
+    "published": "2026-12-23T21:37:12+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 7
+  }
+]
