@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 168.57,
+      "previous_close": 166.44000244140625,
+      "change_pct": 1.2797389613975696,
+      "as_of": "2026-12-23"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 166.81,
+      "previous_close": 164.74000549316406,
+      "change_pct": 1.2565220576745917,
+      "as_of": "2026-12-23"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 44.64,
+      "previous_close": 44.2400016784668,
+      "change_pct": 0.9041553037008487,
+      "as_of": "2026-12-23"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 49.31,
+      "previous_close": 48.88999938964844,
+      "change_pct": 0.8590726438840735,
+      "as_of": "2026-12-23"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 179.76,
+      "previous_close": 178.5399932861328,
+      "change_pct": 0.6833240504898974,
+      "as_of": "2026-12-23"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 43.35,
+      "previous_close": 43.09000015258789,
+      "change_pct": 0.6033879008851661,
+      "as_of": "2026-12-23"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 55.52,
+      "previous_close": 55.25,
+      "change_pct": 0.48868778280544145,
+      "as_of": "2026-12-23"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 88.37,
+      "previous_close": 87.95999908447266,
+      "change_pct": 0.4661220097712748,
+      "as_of": "2026-12-23"
+    },
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 116.62,
+      "previous_close": 116.2300033569336,
+      "change_pct": 0.3355387006819255,
+      "as_of": "2026-12-23"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 118.39,
+      "previous_close": 118.08000183105469,
+      "change_pct": 0.26253232057773523,
+      "as_of": "2026-12-23"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 61.54,
+      "previous_close": 61.45000076293945,
+      "change_pct": 0.14645929364223154,
+      "as_of": "2026-12-23"
+    }
+  ],
+  "news": [
+    {
+      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-24T06:41:17+00:00"
+    },
+    {
+      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "summary": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+      "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-24T06:07:43+00:00"
+    },
+    {
+      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+      "summary": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+      "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-24T06:00:02+00:00"
+    },
+    {
+      "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
+      "summary": "Investors were encouraged by the extended truce, which is a small thaw in increasingly chilly conditions in the U.S.-China chip trade.",
+      "link": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-24T05:39:35+00:00"
+    },
+    {
+      "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+      "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
+      "link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-24T02:52:00+00:00"
+    },
+    {
+      "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+      "summary": "SK Hynix will invest $10 billion through a managed fund in 2027 to pursue AI and semiconductor opportunities beyond its core chip business.",
+      "link": "https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-24T02:20:30+00:00"
+    },
+    {
+      "title": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows",
+      "summary": "Japan's finance ministry plans to sell $1.04 trillion in government bonds in the fiscal year starting next April.",
+      "link": "https://www.cnbc.com/2026/12/24/japan-to-keep-annual-government-bond-sales-steady-at-1-trillion-in-next-fiscal-year-document-shows.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-24T02:18:09+00:00"
+    },
+    {
+      "title": "Stocks making the biggest moves midday: Hub Group, Disney, Anthropic, FTAI Aviation & more",
+      "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+      "link": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-24T01:01:02+00:00"
+    },
+    {
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "summary": "“Her employer does not offer any retirement plan.”",
+      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-24T00:45:00+00:00"
+    },
+    {
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-24T00:45:00+00:00"
+    },
+    {
+      "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+      "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
+      "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-24T00:40:47+00:00"
+    },
+    {
+      "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+      "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+      "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-24T00:27:47+00:00"
+    },
+    {
+      "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+      "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
+      "link": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-23T23:58:09+00:00"
+    },
+    {
+      "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
+      "summary": "Wall Street is bullish on SpaceX following the space company's successful catch of two parts of one of its rockets, per several new analyst notes.",
+      "link": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-23T23:31:24+00:00"
+    },
+    {
+      "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+      "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+      "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-23T22:19:53+00:00"
+    },
+    {
+      "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+      "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states.",
+      "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-23T22:13:00+00:00"
+    },
+    {
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+      "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-23T22:12:49+00:00"
+    },
+    {
+      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+      "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
+      "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-23T22:03:00+00:00"
+    },
+    {
+      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "summary": "“He’s promised to pay me back in full by the end of March.”",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-23T22:00:00+00:00"
+    },
+    {
+      "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+      "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+      "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-23T21:55:01+00:00"
+    }
+  ]
+}
