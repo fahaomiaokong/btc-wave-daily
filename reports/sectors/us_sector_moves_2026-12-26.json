@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 118.03,
+      "previous_close": 116.62000274658203,
+      "change_pct": 1.2090526669613633,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 45.17,
+      "previous_close": 44.63999938964844,
+      "change_pct": 1.1872773691714356,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 56.1,
+      "previous_close": 55.52000045776367,
+      "change_pct": 1.0446677547806482,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 181.48,
+      "previous_close": 179.75999450683594,
+      "change_pct": 0.9568344157346198,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 62.08,
+      "previous_close": 61.540000915527344,
+      "change_pct": 0.8774765622995062,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 49.73,
+      "previous_close": 49.310001373291016,
+      "change_pct": 0.8517513993347325,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 43.69,
+      "previous_close": 43.349998474121094,
+      "change_pct": 0.7843172730026104,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 89.01,
+      "previous_close": 88.37000274658203,
+      "change_pct": 0.7242245485193477,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 169.66,
+      "previous_close": 168.57000732421875,
+      "change_pct": 0.6466112762781195,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 119.01,
+      "previous_close": 118.38999938964844,
+      "change_pct": 0.5236933977092129,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 167.56,
+      "previous_close": 166.80999755859375,
+      "change_pct": 0.44961480269958276,
+      "as_of": "2026-12-24"
+    }
+  ],
+  "news": [
+    {
+      "title": "Ecuador landslides triggered by heavy rains kill 17",
+      "summary": "Heavy rains triggered deadly landslides in northern Ecuador, killing at least 17 as El Niño brings flooding and widespread damage.",
+      "link": "https://www.cnbc.com/2026/12/26/ecuador-landslides-triggered-by-heavy-rains-kill-17.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-26T06:19:49+00:00"
+    },
+    {
+      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+      "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-26T06:00:01+00:00"
+    },
+    {
+      "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
+      "summary": "Ten of eleven sectors are climbing, yet the index is sinking, and a handful of chip stocks hold the blame. Inside one popular tech fund, the real culprit may not be what most holders think they own.",
+      "link": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-25T21:02:45+00:00"
+    },
+    {
+      "title": "Harry Markowitz Would Win a Nobel Prize for the Math of Investing. For His Own Retirement Account, He Skipped the Math and Split It 50/50",
+      "summary": "He had the formulas that won him a Nobel Prize, yet when his own retirement money was on the line, he reached for something far simpler. His reason had nothing to do with math, and it may explain why your portfolio looks different than you planned.",
+      "link": "https://247wallst.com/personal-finance/2026/12/25/harry-markowitz-would-win-a-nobel-prize-for-the-math-of-investing-for-his-own-retirement-account-he-skipped-the-math-and-split-it-50-50/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-25T20:59:03+00:00"
+    },
+    {
+      "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
+      "summary": "Wall Street's fear gauge has collapsed at a pace not seen on weekly closes in 36 years, and history says stocks usually rally afterward. A few overlooked cases tell a darker story, and a January test looms.",
+      "link": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-25T20:32:44+00:00"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-25T20:30:00+00:00"
+    },
+    {
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "summary": "“Her employer does not offer any retirement plan.”",
+      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-25T20:12:00+00:00"
+    },
+    {
+      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+      "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-25T19:15:00+00:00"
+    },
+    {
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-25T18:33:00+00:00"
+    },
+    {
+      "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+      "summary": "The index just ripped higher in seven sessions, yet one veteran strategist sees a trap forming: rising rates, a stalling economy, and earnings that hinge on two chipmakers. Her case has a surprising twist for 2027.",
+      "link": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-25T18:32:33+00:00"
+    },
+    {
+      "title": "They Quit Work at 38 in 1991 With $500,000. Thirty Years of Retirement Later, They Still Had About $1 Million",
+      "summary": "Billy and Akaisha Kaderli walked away from their jobs with a modest nest egg and a simple formula. Their habits mattered, but one piece of luck may have mattered more, and it is one you cannot copy.",
+      "link": "https://247wallst.com/personal-finance/2026/12/25/they-quit-work-at-38-in-1991-with-500000-thirty-years-of-retirement-later-they-still-had-about-1-million/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-25T16:48:04+00:00"
+    },
+    {
+      "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
+      "summary": "Finland said Friday an object it shot down in its airspace two days ago was highly likely to have been a Russian cruise missile.",
+      "link": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-25T16:38:12+00:00"
+    },
+    {
+      "title": "5 Stocks That Historically Rally After Christmas",
+      "summary": "We analyzed 15 years of data across 434 S&P 500 stocks to identify five that often rally after Christmas and assess their chances heading into 2027.",
+      "link": "https://beincrypto.com/5-stocks-post-christmas-rally-2027-outlook/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-25T16:32:57+00:00"
+    },
+    {
+      "title": "Invesco QQQ in 5 Years: What a $10,000 Stake Could Grow Into",
+      "summary": "How much investors make on the fund over the next five years may depend in part on how well chipmakers hold on to their extraordinary profits.",
+      "link": "https://www.fool.com/investing/2026/12/25/invesco-qqq-in-5-years-what-a-usd10-000-stake-could-grow-into/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-25T14:36:02+00:00"
+    },
+    {
+      "title": "Buy the Dip? Lam Research Is 59% Off Its High at 15 Times Forward Earnings",
+      "summary": "Lam Research has tumbled from its June peak, yet the damage looks very different depending on where you start counting. A record quarter, a looming China tool list, and one unanswered question about service revenue complicate the bargain case.",
+      "link": "https://247wallst.com/investing/2026/12/25/buy-the-dip-lam-research-is-59-off-its-high-at-15-times-forward-earnings/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-25T13:36:04+00:00"
+    },
+    {
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-25T13:30:00+00:00"
+    },
+    {
+      "title": "Why NextEra Energy Could Make Sense To Own Through 3 ETFs",
+      "summary": "If you buy NextEra Energy directly, you carry its company specific issues on your own. Simply Wall St points out that its debt is not well covered by operating cash flow, and that its dividend is not well covered by free cash flows. Owning a fund that holds NextEra Energy alongside many other businesses can dilute how much those pressures, and its upside, move your portfolio at any one time. Fresh news makes that balance worth thinking about again. Ares has agreed to buy XPLR Infrastructure...",
+      "link": "https://finance.yahoo.com/energy/articles/why-nextera-energy-could-sense-121013550.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-25T12:10:13+00:00"
+    },
+    {
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+      "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-25T12:00:01+00:00"
+    },
+    {
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-25T11:30:00+00:00"
+    },
+    {
+      "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
+      "summary": "Apple was the best-performing asset examined, while Ethereum produced the largest loss.",
+      "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-25T11:11:01+00:00"
+    }
+  ]
+}
