@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 118.03,
+      "previous_close": 116.62000274658203,
+      "change_pct": 1.2090526669613633,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 45.17,
+      "previous_close": 44.63999938964844,
+      "change_pct": 1.1872773691714356,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 56.1,
+      "previous_close": 55.52000045776367,
+      "change_pct": 1.0446677547806482,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 181.48,
+      "previous_close": 179.75999450683594,
+      "change_pct": 0.9568344157346198,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 62.08,
+      "previous_close": 61.540000915527344,
+      "change_pct": 0.8774765622995062,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 49.73,
+      "previous_close": 49.310001373291016,
+      "change_pct": 0.8517513993347325,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 43.69,
+      "previous_close": 43.349998474121094,
+      "change_pct": 0.7843172730026104,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 89.01,
+      "previous_close": 88.37000274658203,
+      "change_pct": 0.7242245485193477,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 169.66,
+      "previous_close": 168.57000732421875,
+      "change_pct": 0.6466112762781195,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 119.01,
+      "previous_close": 118.38999938964844,
+      "change_pct": 0.5236933977092129,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 167.56,
+      "previous_close": 166.80999755859375,
+      "change_pct": 0.44961480269958276,
+      "as_of": "2026-12-24"
+    }
+  ],
+  "news": [
+    {
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-27T06:27:00+00:00"
+    },
+    {
+      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+      "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-27T06:00:01+00:00"
+    },
+    {
+      "title": "Billionaire Nelson Peltz’s Firm Slashed One Financial Stock by 83% After Helping Take a Rival Private",
+      "summary": "Trian walked away from nearly all of its Invesco position just as the asset manager posted its strongest margin gain in years. Was Peltz's firm seeing a risk the numbers hide, or simply finishing a campaign that began in 2020?",
+      "link": "https://247wallst.com/investing/2026/12/26/billionaire-nelson-peltzs-firm-slashed-one-financial-stock-by-83-after-helping-take-a-rival-private/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-26T21:35:12+00:00"
+    },
+    {
+      "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+      "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+      "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-26T21:04:40+00:00"
+    },
+    {
+      "title": "If a Recession Is Coming, History Says This Is the Single Best Investing Move to Make Right Now",
+      "summary": "Recessions usually come with bear markets, and the best thing to do is to prepare for both in advance.",
+      "link": "https://www.fool.com/investing/2026/12/26/if-a-recession-is-coming-history-says-this-is-the-single-best-investing-move-to-make-right-now/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-26T20:50:02+00:00"
+    },
+    {
+      "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+      "summary": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
+      "link": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-26T20:05:20+00:00"
+    },
+    {
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-26T19:58:00+00:00"
+    },
+    {
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "summary": "“Her employer does not offer any retirement plan.”",
+      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-26T19:30:00+00:00"
+    },
+    {
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "summary": "“I cannot get my head around spending.”",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-26T19:15:00+00:00"
+    },
+    {
+      "title": "He Swears He’ll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill",
+      "summary": "One rule guided his retirement investing, and an index fund broke it without a single click from him. Before he cashes out in protest, the tax and Medicare consequences of the obvious escape route deserve a hard look.",
+      "link": "https://247wallst.com/personal-finance/2026/12/26/he-swears-hell-never-give-an-ai-company-a-dime-his-900000-401k-just-bought-one-without-asking-him/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-26T19:03:41+00:00"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-26T18:45:00+00:00"
+    },
+    {
+      "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+      "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
+      "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-26T18:38:00+00:00"
+    },
+    {
+      "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+      "summary": "“We’re both married, and over the decades we’ve raised children.”",
+      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-26T18:30:00+00:00"
+    },
+    {
+      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+      "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+      "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-26T18:15:00+00:00"
+    },
+    {
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-26T18:12:00+00:00"
+    },
+    {
+      "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-26T18:00:00+00:00"
+    },
+    {
+      "title": "Regional Bank Stocks Just Hit Their Weakest Point vs. the S&P 500 in KRE’s 20-Year History",
+      "summary": "Bank profits are climbing and loans are growing at the fastest pace in years, yet regional bank shares keep sinking against the market. A flat yield curve, a record losing streak and a failed Indiana lender all play a part in the puzzle.",
+      "link": "https://247wallst.com/investing/2026/12/26/regional-bank-stocks-just-hit-their-weakest-point-vs-the-sp-500-in-kres-20-year-history/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-26T17:43:36+00:00"
+    },
+    {
+      "title": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year",
+      "summary": "A fund holding nothing but three-month government bills quietly embarrassed a huge slice of the market this year, including some of the most celebrated AI and software names. Which famous stocks lost to cash, and can the index still win by Dec. 31?",
+      "link": "https://247wallst.com/investing/2026/12/26/41-of-sp-500-stocks-couldnt-beat-treasury-bills-this-year/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-26T15:08:29+00:00"
+    },
+    {
+      "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
+      "summary": "Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on CNBC Make It \"Decide This for Me!\"",
+      "link": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-26T14:06:01+00:00"
+    },
+    {
+      "title": "Wall Street Loves Disney Again. History Shows What Happens After Blockbuster Rallies.",
+      "summary": "Disney is back in Wall Street's good graces after a record Avengers opening, but the last time a blockbuster powered a rally like this, the stock gave it all back. One detail in the numbers explains why this run may be different.",
+      "link": "https://247wallst.com/investing/2026/12/26/wall-street-loves-disney-again-history-shows-what-happens-after-blockbuster-rallies/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-26T14:03:02+00:00"
+    }
+  ]
+}
