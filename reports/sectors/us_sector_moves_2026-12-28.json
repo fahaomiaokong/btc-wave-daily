@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 118.03,
+      "previous_close": 116.62000274658203,
+      "change_pct": 1.2090526669613633,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 45.17,
+      "previous_close": 44.63999938964844,
+      "change_pct": 1.1872773691714356,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 56.1,
+      "previous_close": 55.52000045776367,
+      "change_pct": 1.0446677547806482,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 181.48,
+      "previous_close": 179.75999450683594,
+      "change_pct": 0.9568344157346198,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 62.08,
+      "previous_close": 61.540000915527344,
+      "change_pct": 0.8774765622995062,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 49.73,
+      "previous_close": 49.310001373291016,
+      "change_pct": 0.8517513993347325,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 43.69,
+      "previous_close": 43.349998474121094,
+      "change_pct": 0.7843172730026104,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 89.01,
+      "previous_close": 88.37000274658203,
+      "change_pct": 0.7242245485193477,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 169.66,
+      "previous_close": 168.57000732421875,
+      "change_pct": 0.6466112762781195,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 119.01,
+      "previous_close": 118.38999938964844,
+      "change_pct": 0.5236933977092129,
+      "as_of": "2026-12-24"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 167.56,
+      "previous_close": 166.80999755859375,
+      "change_pct": 0.44961480269958276,
+      "as_of": "2026-12-24"
+    }
+  ],
+  "news": [
+    {
+      "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+      "summary": "",
+      "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-28T07:21:25+00:00"
+    },
+    {
+      "title": "Stock futures fall ahead of final trading week of 2026: Live updates",
+      "summary": "Inflation worries continue to weigh on the U.S. market, while legislation to tighten tech curbs on China could stoke tensions between the world's top two economies.",
+      "link": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-28T06:07:27+00:00"
+    },
+    {
+      "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
+      "summary": "The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.",
+      "link": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-28T06:00:01+00:00"
+    },
+    {
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+      "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-28T04:04:59+00:00"
+    },
+    {
+      "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-28T03:51:54+00:00"
+    },
+    {
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+      "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-28T02:29:02+00:00"
+    },
+    {
+      "title": "Japan’s megabanks are betting billions on India’s credit boom",
+      "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-28T02:01:54+00:00"
+    },
+    {
+      "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+      "summary": "From a bruising year for farmers to a banner one for K-pop superstar Lisa, we look back at who had it best and worst in Asia in 2026.",
+      "link": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-28T01:54:58+00:00"
+    },
+    {
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-28T01:02:00+00:00"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-28T00:30:00+00:00"
+    },
+    {
+      "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+      "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+      "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-28T00:15:00+00:00"
+    },
+    {
+      "title": "Trump says he will let export-control bill become law without his signature",
+      "summary": "If Trump neither signs the chip export bill nor vetoes it within 10 days of receiving the legislation, the bill automatically becomes law.",
+      "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-27T22:58:31+00:00"
+    },
+    {
+      "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "summary": "For decades, the paycheck got you out of bed. Now, you need a new reason.",
+      "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-27T22:56:00+00:00"
+    },
+    {
+      "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+      "summary": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
+      "link": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-27T22:45:36+00:00"
+    },
+    {
+      "title": "2 big things we're watching in the stock market in the week ahead",
+      "summary": "The Federal Reserve's December meeting minutes are the main event.",
+      "link": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-27T22:30:10+00:00"
+    },
+    {
+      "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+      "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
+      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-27T21:54:00+00:00"
+    },
+    {
+      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+      "summary": "Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.",
+      "link": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-27T19:33:03+00:00"
+    },
+    {
+      "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+      "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
+      "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-27T18:29:00+00:00"
+    },
+    {
+      "title": "BofA lists 5 market opportunities as U.S. demographic shifts accelerate",
+      "summary": "Investing.com -- Bank of America highlighted five market opportunities amid U.S. demographic change, saying slowing population growth creates \"beneficiaries and victims\" across sectors and investment styles.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-lists-5-market-opportunities-180452446.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-27T18:04:52+00:00"
+    },
+    {
+      "title": "Greg Abel’s First Year Running Berkshire Hathaway Has Turned $1,000 Into More Than $1,100, Well Ahead of the S&P 500",
+      "summary": "Greg Abel inherited a legend's empire, then lost the legend himself. Buybacks returned, cash got deployed, and a $10 billion Alphabet bet landed, but one warning sign in insurance could still test whether Berkshire's cheap valuation holds up.",
+      "link": "https://247wallst.com/investing/2026/12/27/greg-abels-first-year-running-berkshire-hathaway-has-turned-1000-into-more-than-1100-well-ahead-of-the-sp-500/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-27T17:34:58+00:00"
+    }
+  ]
+}
