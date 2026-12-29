@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 62.3,
+      "previous_close": 62.08000183105469,
+      "change_pct": 0.35437848333834676,
+      "as_of": "2026-12-28"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 89.29,
+      "previous_close": 89.01000213623047,
+      "change_pct": 0.3145689889334058,
+      "as_of": "2026-12-28"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 49.87,
+      "previous_close": 49.72999954223633,
+      "change_pct": 0.28152113221873165,
+      "as_of": "2026-12-28"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 45.18,
+      "previous_close": 45.16999816894531,
+      "change_pct": 0.022142642152167546,
+      "as_of": "2026-12-28"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 169.66,
+      "previous_close": 169.66000366210938,
+      "change_pct": -2.1584989351453032e-06,
+      "as_of": "2026-12-28"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 181.35,
+      "previous_close": 181.47999572753906,
+      "change_pct": -0.07163088527631922,
+      "as_of": "2026-12-28"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 167.34,
+      "previous_close": 167.55999755859375,
+      "change_pct": -0.13129479696776247,
+      "as_of": "2026-12-28"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 43.63,
+      "previous_close": 43.689998626708984,
+      "change_pct": -0.13732805812518567,
+      "as_of": "2026-12-28"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 55.98,
+      "previous_close": 56.099998474121094,
+      "change_pct": -0.21390102920672005,
+      "as_of": "2026-12-28"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 118.51,
+      "previous_close": 119.01000213623047,
+      "change_pct": -0.42013454941216555,
+      "as_of": "2026-12-28"
+    },
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 117.0,
+      "previous_close": 118.02999877929688,
+      "change_pct": -0.872658468143217,
+      "as_of": "2026-12-28"
+    }
+  ],
+  "news": [
+    {
+      "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+      "summary": "The three major indexes ended Monday's trading lower, beginning a holiday-shortened week in negative territory.",
+      "link": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-29T07:37:01+00:00"
+    },
+    {
+      "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+      "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+      "link": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-29T06:20:47+00:00"
+    },
+    {
+      "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-29T05:30:00+00:00"
+    },
+    {
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+      "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-29T05:17:31+00:00"
+    },
+    {
+      "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+      "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+      "link": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-29T04:42:42+00:00"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-29T04:25:00+00:00"
+    },
+    {
+      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+      "link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-29T03:44:43+00:00"
+    },
+    {
+      "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+      "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+      "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-29T02:47:37+00:00"
+    },
+    {
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-29T01:30:00+00:00"
+    },
+    {
+      "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+      "summary": "“He has given them until March 2027 to move out.”",
+      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-29T01:15:00+00:00"
+    },
+    {
+      "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+      "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+      "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-29T00:50:00+00:00"
+    },
+    {
+      "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus",
+      "summary": "President Donald Trump on Monday directed targeted military strikes against Cuba",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-slip-as-geopolitics-take-centerstage-be-nvda-asml-aapl-ionq-in-focus/cNdwBrIRaaS?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T00:19:50+00:00"
+    },
+    {
+      "title": "The Big Short Investor Steve Eisman Warns You Can Be Right About AI and Still Lose a Lot of Money",
+      "summary": "The internet really did change the world, and plenty of investors still got crushed. Steve Eisman sees the same trap in AI, and it may already be hiding inside the index funds sitting in your retirement accounts.",
+      "link": "https://247wallst.com/investing/2026/12/28/the-big-short-investor-steve-eisman-warns-you-can-be-right-about-ai-and-still-lose-a-lot-of-money/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T00:07:17+00:00"
+    },
+    {
+      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+      "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-28T22:02:35+00:00"
+    },
+    {
+      "title": "Home Depot or Lowe’s? $1,000 in the Smaller Rival Came Out More Than $300 Ahead Over the Past Decade",
+      "summary": "A decade ago, one home improvement giant looked like the clear leader while the other scrambled to keep pace. A CEO overhaul, aggressive buybacks, and a housing slump rewrote that story, and the scoreboard may surprise you.",
+      "link": "https://247wallst.com/investing/2026/12/28/home-depot-or-lowes-1000-in-the-smaller-rival-came-out-more-than-300-ahead-over-the-past-decade/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T21:55:07+00:00"
+    },
+    {
+      "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
+      "summary": "Oil prices ‌dropped on Monday despite a brief spike following the U.S. military strike on Cuba.",
+      "link": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-28T21:22:53+00:00"
+    },
+    {
+      "title": "Sector Update: Consumer Stocks Mixed Late Afternoon",
+      "summary": "Consumer stocks were mixed late Monday afternoon, with the State Street Consumer Staples Select Sect",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-afternoon-210212620.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T21:02:12+00:00"
+    },
+    {
+      "title": "Sector Update: Healthcare Stocks Advance Late Afternoon",
+      "summary": "Healthcare stocks rose late Monday afternoon, with the NYSE Healthcare Index adding 0.2% and the Sta",
+      "link": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-advance-afternoon-210013513.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T21:00:13+00:00"
+    },
+    {
+      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+      "summary": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
+      "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-28T20:59:00+00:00"
+    },
+    {
+      "title": "Sector Update: Tech Stocks Fall Late Afternoon",
+      "summary": "Tech stocks declined late Monday afternoon, with the State Street Technology Select Sector SPDR ETF",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-205820779.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-28T20:58:20+00:00"
+    }
+  ]
+}
