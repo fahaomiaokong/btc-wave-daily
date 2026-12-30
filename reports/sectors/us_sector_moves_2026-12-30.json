@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 63.11,
+      "previous_close": 62.29999923706055,
+      "change_pct": 1.3001617541876342,
+      "as_of": "2026-12-29"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 49.98,
+      "previous_close": 49.869998931884766,
+      "change_pct": 0.2205756376002288,
+      "as_of": "2026-12-29"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 181.71,
+      "previous_close": 181.35000610351562,
+      "change_pct": 0.1985077939721247,
+      "as_of": "2026-12-29"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 55.97,
+      "previous_close": 55.97999954223633,
+      "change_pct": -0.01786270510557575,
+      "as_of": "2026-12-29"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 89.24,
+      "previous_close": 89.29000091552734,
+      "change_pct": -0.055998336896256884,
+      "as_of": "2026-12-29"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 118.42,
+      "previous_close": 118.51000213623047,
+      "change_pct": -0.07594475960519542,
+      "as_of": "2026-12-29"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 43.59,
+      "previous_close": 43.630001068115234,
+      "change_pct": -0.09168248254860512,
+      "as_of": "2026-12-29"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 169.13,
+      "previous_close": 169.66000366210938,
+      "change_pct": -0.3123916366080781,
+      "as_of": "2026-12-29"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 166.3,
+      "previous_close": 167.33999633789062,
+      "change_pct": -0.621487008874233,
+      "as_of": "2026-12-29"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 44.87,
+      "previous_close": 45.18000030517578,
+      "change_pct": -0.6861449824741794,
+      "as_of": "2026-12-29"
+    },
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 116.02,
+      "previous_close": 117.0,
+      "change_pct": -0.8376068376068413,
+      "as_of": "2026-12-29"
+    }
+  ],
+  "news": [
+    {
+      "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+      "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+      "link": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-30T06:44:35+00:00"
+    },
+    {
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+      "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-30T06:44:16+00:00"
+    },
+    {
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
+      "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-30T06:23:11+00:00"
+    },
+    {
+      "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+      "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+      "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-30T06:07:04+00:00"
+    },
+    {
+      "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+      "summary": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
+      "link": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-30T06:00:01+00:00"
+    },
+    {
+      "title": "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+      "summary": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
+      "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-30T05:31:38+00:00"
+    },
+    {
+      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+      "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-30T04:51:27+00:00"
+    },
+    {
+      "title": "QQQ Is Ending 2026 Up 10% — Martin Varsavsky Explains How The Fund Delivered 4.6x Returns In 9 Years",
+      "summary": "Martin Varsavsky, a Google-backed serial entrepreneur, said in a post on X that if an investor had put $1 million into the Invesco QQQ Trust at the start of 2018, it would now be worth $4.6 million, implying around an 18.5% return a year.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/qqq-is-ending-2026-up-10-martin-varsavsky-explains-how-the-fund-delivered-4-6x-returns-in-9-years/cNdynvhRafp?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T04:40:59+00:00"
+    },
+    {
+      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+      "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+      "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-30T04:37:33+00:00"
+    },
+    {
+      "title": "Jim Cramer Sees Weeks of ‘Purgatory’ for Stocks After Death Cross Hits S&P 500 and Dow",
+      "summary": "CNBC host Jim Cramer said investors face more than a month of limbo for some “terrific” stocks after the S&P 500 and Dow Jones Industrial Average flashed a death cross, as top tech CEOs are set to face congressional hearings next year. Warns of ‘Purgatory’ After Death Cross In a post on X Tuesday, Cramer said the “death cross alert is back” and warned investors to expect an “endless jeremiad” of bearish commentary. With Congressional hearings on AI safety also coming, the ‘Mad Money’ host said t",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-sees-weeks-purgatory-033136820.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-30T03:31:36+00:00"
+    },
+    {
+      "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-30T01:45:00+00:00"
+    },
+    {
+      "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+      "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
+      "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-30T01:33:00+00:00"
+    },
+    {
+      "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+      "summary": "“He has given them until March 2027 to move out.”",
+      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-29T23:45:00+00:00"
+    },
+    {
+      "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+      "summary": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
+      "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-29T23:11:00+00:00"
+    },
+    {
+      "title": "Five REIT ETFs worth tracking: yields, returns, and costs compared",
+      "summary": "Investing.com -- A screen of REIT and real estate ETFs returned a clear pattern. Four of the five picks below are US-focused, and one adds global reach. Prices and returns are index snapshots and may lag live quotes. Figures are as of the Dec 29, 2026 screen.",
+      "link": "https://finance.yahoo.com/real-estate/articles/five-reit-etfs-worth-tracking-230905873.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T23:09:05+00:00"
+    },
+    {
+      "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Reuters",
+      "summary": "President Trump received information from Israeli intelligence that indicated Iran had delivered drones to Cuba, which they could use to attack the U.S.",
+      "link": "https://www.cnbc.com/2026/12/29/trump-briefed-israeli-intelligence-cuba-drone-threat.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-29T22:58:16+00:00"
+    },
+    {
+      "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini — NVDA, GOOG, SBUX, SPCX, COIN In Focus",
+      "summary": "The S&P 500 and Nasdaq 100 dropped for the second straight session amid thin year-end trading volumes.",
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T22:53:25+00:00"
+    },
+    {
+      "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+      "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-29T21:53:43+00:00"
+    },
+    {
+      "title": "The S&P 500 Curse? 2026’s New Members Are Down 6% on Average",
+      "summary": "Axiom is about to join the S&P 500, and the index keeps adding stocks right after their biggest runs. Does that timing quietly cost SPY owners, or is the real damage happening somewhere investors rarely look?",
+      "link": "https://247wallst.com/investing/2026/12/29/the-sp-500-curse-2026s-new-members-are-down-6-on-average/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-29T21:32:32+00:00"
+    }
+  ]
+}
