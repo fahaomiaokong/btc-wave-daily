@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 62.74,
+      "previous_close": 62.66999816894531,
+      "change_pct": 0.11169911137698385,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 87.88,
+      "previous_close": 88.0999984741211,
+      "change_pct": -0.24971450389493777,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 48.92,
+      "previous_close": 49.130001068115234,
+      "change_pct": -0.4274395757168481,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 113.92,
+      "previous_close": 114.5,
+      "change_pct": -0.5065502183406068,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 179.66,
+      "previous_close": 180.6999969482422,
+      "change_pct": -0.5755378892120744,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 116.83,
+      "previous_close": 117.68000030517578,
+      "change_pct": -0.7222980140818347,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 42.62,
+      "previous_close": 43.0,
+      "change_pct": -0.8837209302325677,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 54.9,
+      "previous_close": 55.43000030517578,
+      "change_pct": -0.9561614689839626,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 43.7,
+      "previous_close": 44.290000915527344,
+      "change_pct": -1.332131188375063,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 162.99,
+      "previous_close": 165.25,
+      "change_pct": -1.367624810892587,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 165.39,
+      "previous_close": 167.88999938964844,
+      "change_pct": -1.4890698664226654,
+      "as_of": "2026-12-31"
+    }
+  ],
+  "news": [
+    {
+      "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
+      "summary": "The New Year's Eve vote allows Trump's proposal to move forward just before the new Democratic Congress is sworn in",
+      "link": "https://www.cnbc.com/2026/12/31/planning-commission-approves-trumps-dc-golf-course-despite-opposition.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-31T23:47:54+00:00"
+    },
+    {
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-31T23:45:00+00:00"
+    },
+    {
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-31T23:31:00+00:00"
+    },
+    {
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
+      "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-31T23:22:08+00:00"
+    },
+    {
+      "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-31T23:15:00+00:00"
+    },
+    {
+      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+      "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-31T23:07:00+00:00"
+    },
+    {
+      "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "summary": "The FAA announced on Thursday that it's struck a deal with an aviation AI firm to improve air travel and modernize current infrastructure.",
+      "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-31T21:18:13+00:00"
+    },
+    {
+      "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
+      "summary": "Investors are bracing themselves for a rough start to the new year, until they get some clarity on a few fronts.",
+      "link": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-31T21:03:49+00:00"
+    },
+    {
+      "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
+      "summary": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
+      "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-31T20:59:00+00:00"
+    },
+    {
+      "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
+      "summary": "The case marks the first time a prediction markets operator has been sanctioned for violating an injunction to enforce state gambling laws",
+      "link": "https://www.cnbc.com/2026/12/31/kalshi-held-in-contempt-for-violating-washington-state-gambling-law.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-31T20:36:46+00:00"
+    },
+    {
+      "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
+      "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2026-12-31T20:35:00+00:00"
+    },
+    {
+      "title": "Sector Update: Consumer Stocks Lower in Late Afternoon Trading",
+      "summary": "Consumer stocks declined late Thursday afternoon with the State Street Consumer Staples Select Secto",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-lower-afternoon-202026899.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T20:20:26+00:00"
+    },
+    {
+      "title": "Roth Conversions: Your Tax Bracket Is Only A Start",
+      "summary": "If you have stopped working, or will soon, and much of your savings sits in a traditional IRA, the last days of the year decide this year's Roth conversion. What moves before the year ends counts as this year's income. The common advice is to convert up to the top of your tax bracket. That is a start, but the right amount also turns on your low-income years, Medicare, and what your children would pay on an inherited IRA.",
+      "link": "https://www.trefis.com/stock/spy/articles/640824/roth-conversion-sweet-spot-medicare-costs-more-above-218-000/2026-12-31?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T20:15:06+00:00"
+    },
+    {
+      "title": "Sector Update: Financial Stocks Decline Late Afternoon",
+      "summary": "Financial stocks fell in late Thursday afternoon trading with the NYSE Financial Index dropping 1.1%",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-afternoon-201314422.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T20:13:14+00:00"
+    },
+    {
+      "title": "AI Boom Or Bust? Plan $1 Million For Both",
+      "summary": "Say you have $1 million, and you are about to live on it. In 2027, AI stocks could boom or break. Prices could cool or keep rising. No one knows which. So we tested a plain mix of stocks, Treasuries and a little gold.",
+      "link": "https://www.trefis.com/stock/spy/articles/638767/when-tech-stocks-fell-in-2022-stocks-vs-a-mix-with-treasuries-and-gold/2026-12-31?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T20:10:24+00:00"
+    },
+    {
+      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+      "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "source": "US Top News and Analysis",
+      "published": "2026-12-31T20:07:56+00:00"
+    },
+    {
+      "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
+      "summary": "The US economy may be growing at just 0.8% a year, by the Atlanta Fed's latest estimate. You might expect the Fed to cut interest rates. It is raising them. In most past cases like this, stocks fell hard.",
+      "link": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T20:05:12+00:00"
+    },
+    {
+      "title": "How the Mag 7 became the Lag 7 in 2026",
+      "summary": "Investing.com -- An investor who put $1,000 into each of the Magnificent Seven stocks at the start of 2026 would have gone into the year’s final trading day with a $31 loss.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mag-7-became-lag-7-200052088.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T20:00:52+00:00"
+    },
+    {
+      "title": "Sector Update: Energy Stocks Mixed Late Afternoon",
+      "summary": "Energy stocks were mixed late Thursday afternoon with the NYSE Energy Sector Index up 0.1% and the S",
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mixed-afternoon-200037310.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T20:00:37+00:00"
+    },
+    {
+      "title": "$20 Of 'Home Alone' Era Groceries Costs $48 Now",
+      "summary": "In \"Home Alone,\" eight-year-old Kevin buys his own groceries for just under twenty dollars. The film opened in November 1990. Groceries that cost you $20 then cost about $48 today. But the average worker's hourly pay rose even more.",
+      "link": "https://www.trefis.com/stock/spy/articles/638630/20-of-home-alone-era-groceries-costs-48-now/2026-12-31?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-31T20:00:07+00:00"
+    }
+  ]
+}
