@@ -1,0 +1,234 @@
+{
+  "moves": [
+    {
+      "symbol": "XLE",
+      "name": "能源",
+      "price": 62.74,
+      "previous_close": 62.66999816894531,
+      "change_pct": 0.11169911137698385,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLP",
+      "name": "必选消费",
+      "price": 87.88,
+      "previous_close": 88.0999984741211,
+      "change_pct": -0.24971450389493777,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLB",
+      "name": "材料",
+      "price": 48.92,
+      "previous_close": 49.130001068115234,
+      "change_pct": -0.4274395757168481,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLC",
+      "name": "通信服务",
+      "price": 113.92,
+      "previous_close": 114.5,
+      "change_pct": -0.5065502183406068,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLV",
+      "name": "医疗保健",
+      "price": 179.66,
+      "previous_close": 180.6999969482422,
+      "change_pct": -0.5755378892120744,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLY",
+      "name": "可选消费",
+      "price": 116.83,
+      "previous_close": 117.68000030517578,
+      "change_pct": -0.7222980140818347,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLU",
+      "name": "公用事业",
+      "price": 42.62,
+      "previous_close": 43.0,
+      "change_pct": -0.8837209302325677,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLF",
+      "name": "金融",
+      "price": 54.9,
+      "previous_close": 55.43000030517578,
+      "change_pct": -0.9561614689839626,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLRE",
+      "name": "房地产",
+      "price": 43.7,
+      "previous_close": 44.290000915527344,
+      "change_pct": -1.332131188375063,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLK",
+      "name": "科技",
+      "price": 162.99,
+      "previous_close": 165.25,
+      "change_pct": -1.367624810892587,
+      "as_of": "2026-12-31"
+    },
+    {
+      "symbol": "XLI",
+      "name": "工业",
+      "price": 165.39,
+      "previous_close": 167.88999938964844,
+      "change_pct": -1.4890698664226654,
+      "as_of": "2026-12-31"
+    }
+  ],
+  "news": [
+    {
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "source": "US Top News and Analysis",
+      "published": "2027-01-02T07:11:40+00:00"
+    },
+    {
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2027-01-02T02:26:00+00:00"
+    },
+    {
+      "title": "JetBlue flight lands in Florida with nose gear up",
+      "summary": "",
+      "link": "https://www.cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html",
+      "source": "US Top News and Analysis",
+      "published": "2027-01-02T00:01:54+00:00"
+    },
+    {
+      "title": "Invesco QQQ's Unluckiest Buyers Waited Almost 15 Years to Break Even. Here's What $100 a Month Starting the Same Day Is Worth Now.",
+      "summary": "A steady climb would have left an investor buying shares every month with far less money.",
+      "link": "https://www.fool.com/investing/2027/01/01/invesco-qqq-s-unluckiest-buyers-waited-almost-15-years-to-break-even-here-s-what-usd100-a-month-starting-the-same-day-is-worth-now/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2027-01-01T23:40:02+00:00"
+    },
+    {
+      "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
+      "summary": "Iranian state media reported explosions across the nation early Saturday, as tensions between the U.S. and Iran have ratcheted up.",
+      "link": "https://www.cnbc.com/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up.html",
+      "source": "US Top News and Analysis",
+      "published": "2027-01-01T23:13:07+00:00"
+    },
+    {
+      "title": "Laugh at the Shoes All You Want. $1,000 in Crocs a Decade Ago Is Now Worth More Than $17,000",
+      "summary": "Crocs turned a mocked foam clog into one of the market's great comeback stories, yet a closer look at the timeline reveals a stretch where investors barely gained. Where did the momentum go, and is the stock cheap or a trap?",
+      "link": "https://247wallst.com/investing/2027/01/01/laugh-at-the-shoes-all-you-want-1000-in-crocs-a-decade-ago-is-now-worth-more-than-17000/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2027-01-01T21:55:40+00:00"
+    },
+    {
+      "title": "You’re About to Pull Out Your W-2s. $1,000 in H&R Block Five Years Ago Has More Than Doubled",
+      "summary": "H&R Block's stock swung from a spring slump driven by AI fears to a November high, yet one window of returns stands out. Can a tax-prep giant trading at a bargain multiple keep outrunning the market while robots eye its simplest returns?",
+      "link": "https://247wallst.com/investing/2027/01/01/youre-about-to-pull-out-your-w-2s-1000-in-hr-block-five-years-ago-has-more-than-doubled/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2027-01-01T21:33:45+00:00"
+    },
+    {
+      "title": "Why Critical Metals Stock Rocketed 27% Higher This Week",
+      "summary": "As U.S. trade tensions with China escalate, investors found rare-earth stocks especially alluring.",
+      "link": "https://www.fool.com/coverage/market-movers/2027/01/01/why-critical-metals-stock-rocketed-27-higher-this-week/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2027-01-01T21:20:02+00:00"
+    },
+    {
+      "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+      "summary": "“After we married, we both started saving for retirement.”",
+      "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2027-01-01T20:30:00+00:00"
+    },
+    {
+      "title": "The Dow’s 10 Highest Yielders Beat the Magnificent Seven by 18 Points",
+      "summary": "One brutal Nike collapse nearly sank an old-school Wall Street strategy, yet the boring stocks still humbled the market's most celebrated giants. The real surprise is which megacap dragged the leaders down and what the Dogs' next list looks like.",
+      "link": "https://247wallst.com/investing/2027/01/01/the-dows-10-highest-yielders-beat-the-magnificent-seven-by-18-points/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2027-01-01T19:32:54+00:00"
+    },
+    {
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+      "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2027-01-01T18:04:00+00:00"
+    },
+    {
+      "title": "“Safe” Treasury Bonds Lost More Than Cathie Wood’s ARK Fund Over 5 Years",
+      "summary": "The bond fund built for safety has stumbled worse than a fund of wild growth stocks since 2021. Change the starting date, though, and the verdict flips, which reveals what risk actually means for your portfolio.",
+      "link": "https://247wallst.com/investing/2027/01/01/safe-treasury-bonds-lost-more-than-cathie-woods-ark-fund-over-5-years/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2027-01-01T18:02:45+00:00"
+    },
+    {
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2027-01-01T18:00:00+00:00"
+    },
+    {
+      "title": "Five Brothers’ College Fund Was 20,000 Beanie Babies. Their Dad Spent About $100,000 on Them. Years After the Crash, They Were Still in the Garage",
+      "summary": "A Los Angeles actor bet his five sons' tuition on a garage full of plush toys, and the bill came due when the craze died. Here is what he missed, and the accounts built for the job.",
+      "link": "https://247wallst.com/personal-finance/2027/01/01/five-brothers-college-fund-was-20000-beanie-babies-their-dad-spent-about-100000-on-them-years-after-the-crash-they-were-still-in-the-garage/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2027-01-01T17:53:09+00:00"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2027-01-01T17:45:00+00:00"
+    },
+    {
+      "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+      "summary": "Democrats have questioned the threat posed by Cuba after Trump ordered strikes this week against what he called Havana's \"offensive drone and missile program.\"",
+      "link": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+      "source": "US Top News and Analysis",
+      "published": "2027-01-01T17:29:19+00:00"
+    },
+    {
+      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+      "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "source": "US Top News and Analysis",
+      "published": "2027-01-01T17:22:10+00:00"
+    },
+    {
+      "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+      "summary": "“This is a luxury problem, I know.”",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2027-01-01T17:22:00+00:00"
+    },
+    {
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "source": "MarketWatch.com - Top Stories",
+      "published": "2027-01-01T17:15:00+00:00"
+    },
+    {
+      "title": "Ten Winning Years in a Row Have Turned $1,000 in Eli Lilly Into More Than $18,000",
+      "summary": "The last time Lilly strung together ten straight winning years, the eleventh one brought a brutal reversal and the company's first quarterly loss. Now the streak is back, and so are the questions about what could break it.",
+      "link": "https://247wallst.com/investing/2027/01/01/ten-winning-years-in-a-row-have-turned-1000-in-eli-lilly-into-more-than-18000/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2027-01-01T17:01:02+00:00"
+    }
+  ]
+}
