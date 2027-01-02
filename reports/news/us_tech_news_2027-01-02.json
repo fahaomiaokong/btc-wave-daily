@@ -1,0 +1,96 @@
+[
+  {
+    "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+    "summary": "Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX are on New York’s new AI registry. Their individual incident reports won’t be made public.",
+    "link": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2027-01-01T22:37:00+00:00",
+    "tickers": [
+      "MSFT",
+      "GOOGL",
+      "AMZN",
+      "META"
+    ],
+    "score": 17
+  },
+  {
+    "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+    "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
+    "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+    "source": "Tech",
+    "published": "2027-01-01T17:22:10+00:00",
+    "tickers": [
+      "MSFT",
+      "GOOGL",
+      "AMZN",
+      "META"
+    ],
+    "score": 17
+  },
+  {
+    "title": "Dan Ives Says Microsoft Is The ‘Most Underrated’ Big Tech Stock, Sees Shares Soaring Over 53% To $700",
+    "summary": "During an interview with CNBC, Ives said that Microsoft’s Azure cloud business is positioned to benefit as enterprises accelerate their AI adoption.",
+    "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-microsoft-stock-most-underrated-msft-stock-price-target-700/cAuXqXKRaWQ?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2027-01-02T06:33:33+00:00",
+    "tickers": [
+      "MSFT"
+    ],
+    "score": 8
+  },
+  {
+    "title": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
+    "summary": "California voters just drew a line under a high-stakes tax fight, and that matters for some of the most closely watched technology stocks on your screen. With wealth taxes off the table for now and new limits on how future levies can be designed, the risk calculus for big California-linked platforms has shifted. This article unpacks that story and walks through three large-cap tech stocks that look especially exposed to this policy reset. The three stocks covered next are just a starting...",
+    "link": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2027-01-02T00:12:31+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 7
+  },
+  {
+    "title": "Meta (META) Stock Looks Like A Bargain On Earnings",
+    "summary": "Meta Platforms has delivered a strong multi year run while staying at the center of the AI build out and regulatory spotlight, which raises a simple question for you as an investor. Is the current share price mainly reflecting its earnings power or is it leaning more on hope about what those profits could become. Over the past 5 years Meta Platforms has returned 113.7%, putting real weight on whether that share price now lines up with what the business actually earns. Heavy AI and data...",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/meta-meta-stock-looks-bargain-210755065.html?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2027-01-01T21:07:55+00:00",
+    "tickers": [
+      "META"
+    ],
+    "score": 7
+  },
+  {
+    "title": "AMD Was an $11 Stock 10 Years Ago. Here’s What a $1,000 Investment Became",
+    "summary": "Lisa Su bet the company on a turnaround when few believed in it, and patient shareholders got paid far beyond what the market delivered. Now a steep valuation and a quiet portfolio risk raise a harder question about what to do next.",
+    "link": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2027-01-01T23:07:49+00:00",
+    "tickers": [
+      "AMD"
+    ],
+    "score": 6
+  },
+  {
+    "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+    "summary": "Despite the Jensen Huang debacle and concerns over whether Nvidia violated export controls, Nvidia actually raised its forward guidance in November.",
+    "link": "https://www.fool.com/investing/2027/01/01/prediction-nvidia-will-cut-forward-guidance-within-the-first-few-months-of-2027/?.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2027-01-01T22:53:02+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 6
+  },
+  {
+    "title": "Warning for Nvidia Investors: “Not a Single Analyst” Has Cut Its 2028 Revenue Forecast, per Cameron Dawson",
+    "summary": "Key TakeawaysNvidia (NVDA) closed at $134. 85 on December 31.",
+    "link": "https://www.tikr.com/blog/warning-for-nvidia-investors-not-a-single-analyst-has-cut-its-2028-revenue-forecast-per-cameron-dawson?ref=yahoofinance&tlnk=yf-270101-5h2mh6hg&.tsrc=rss",
+    "source": "Yahoo Finance",
+    "published": "2027-01-01T22:50:16+00:00",
+    "tickers": [
+      "NVDA"
+    ],
+    "score": 6
+  }
+]
